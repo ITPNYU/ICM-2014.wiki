@@ -2,7 +2,7 @@
 
 * Each week you must complete two items for your homework.
     * Post documentation of your assignment.  This can be a short blog post with screenshots / video documentation and/or a processing.js implementation of your sketch.   It should include something visual and your source code.
-    * Place a **copy** of your sketch folder in our class' shared dropbox folder.  Contact @shiffman if you do not have access to the folder.
+    * Place a **copy** of your sketch folder in our class' shared dropbox folder.
 
 * A word about JavaScript mode and Processing.js
     * JavaScript mode in Processing is a nice magic trick that allows you to run a Processing sketch in a web browser. However, there are lots of reasons why it may not work from obvious ones like _no third party libraries_ to less obvious ones like _no functions with the same name as a variable_.  To make matters worse, some of Processing's 2.0 API is not implemented for JS.  Use JavaScript mode cautiously and don't let it get in the way of the important stuff like just making what you want to make.
@@ -10,8 +10,35 @@
     * Just to make things even more confusing, we are teaching something called [p5.js](http://p5js.org/). p5.js is a JavaScript library that starts with the original goal of Processing, to make coding accessible for artists, designers, educators, and beginners, and reinterprets this for today’s web.  p5.js is a framework you want to use if you want to write your code natively in JS whereas processing.js is something that will translate your code behind the scenes for you.
 
 ## Week 1
+* SET UP:
+   - [Downloading Processing 3.0](http://www.processing.org/download/) 
+   - Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/group/icm) (also sign up for your section's group)
+   - Sign up for a [Github Account](http://github.com).  You are not required to use github, but you will need an account to edit the wiki here.
+   - Accept invite to share Dropbox folder.
+
+* DO: 
+   - Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke(). Remember to use size() to specify the dimensions of your window.
+
+* READ AND WATCH:
+   - [WATCH VIDEOS](http://icm.shiffman.net/): 0.5 and 3.0 through 4.3 
+
+    - Chapters 1-2 from [Learning Processing](http://www.learningprocessing.com).
+    - Chapters 1-3 from [Getting Started with Processing](http://my.safaribooksonline.com/9781449379827?portal=oreilly&cid=orm-cat-readnow-9781449379827)
+    - [Try Examples](https://github.com/shiffman/LearningProcessing)
+   - Casey Reas [Eyeo 2012 talk](https://vimeo.com/45851523) on Chance Operations.
+
+Contribute at least 1 question below. (Name optional.) 
+
+### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
+* Your question here.
+
+### Add Your Homework
+* Carl Junior -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
+* 
+
+### Links from Class
+* [History of Programming Languages Timeline](http://oreilly.com/news/graphics/prog_lang_poster.pdf)
+* [Shadow Monsters by Phillip Worthington](https://www.youtube.com/watch?v=g0TOQo_7te4)
+* [Robert Hodgin](http://roberthodgin.com/)
 Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke().  Remember to use size() to specify the dimensions of your window.  Feel free to use your prior programming experience using variables, loops, etc. where necessary.  But embrace the constraint of a static drawing for this week.
 
----------------------------
-* Daniel Shiffman -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
-* 
