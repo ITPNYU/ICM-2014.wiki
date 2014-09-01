@@ -36,7 +36,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Links from Class
 * [History of Programming Languages Timeline](http://oreilly.com/news/graphics/prog_lang_poster.pdf)
 
-Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke().  Remember to use size() to specify the dimensions of your window.  Feel free to use your prior programming experience using variables, loops, etc. where necessary.  But embrace the constraint of a static drawing for this week.
+Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke().  Remember to use size() to specify the dimensions of your window.  Embrace the constraint of a static drawing for this week.
 
 ***
 ## Processing on the Web - Javascript
