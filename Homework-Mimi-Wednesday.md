@@ -1,7 +1,7 @@
 ### Guidelines
 * Do your assignment.
 * Contribute a question.
-* Post documentation: Blog post with screenshots, video, or [a web version](#js) of your sketch. Basically something visual + your code.
+* Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch. 
 * Place a **copy** of your sketch folder in our class' shared dropbox folder. (Look for it in email.)
 
 ## Week 1
