@@ -9,8 +9,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 ## Week 1
 * SET UP:
    - [Downloading Processing 3.0](http://www.processing.org/download/) 
-   - Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/group/icm) (also sign up for your section's group)
-   - Sign up for a [Github Account](http://github.com).  You are not required to use github, but you will need an account to edit the wiki here.
+   - Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/group/icm) 
+   - Sign up for our [ICM Section's Google Group](https://groups.google.com/a/itp.nyu.edu/group/icm7-fall-2014)
+   - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
    - Accept invite to share Dropbox folder.
 
 * DO: 
@@ -23,7 +24,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - [Try Examples](https://github.com/shiffman/LearningProcessing)
    - Casey Reas [Eyeo 2012 talk](https://vimeo.com/45851523) on Chance Operations.
 
-Contribute at least 1 question below. (Name optional.) 
+* ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
 
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
 * Your question here.
