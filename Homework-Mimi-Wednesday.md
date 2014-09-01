@@ -1,5 +1,6 @@
 ### Guidelines
 A big part of learning at ITP is learning from each other. So share your work and in exchange you'll get to see everyone else's!
+
 1. Do your assignment.
 2. Contribute a question.
 3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch. 
