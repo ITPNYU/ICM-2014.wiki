@@ -15,14 +15,12 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Accept invite to share Dropbox folder.
 
 * DO: 
-   - Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke(). Remember to use size() to specify the dimensions of your window.
+   - Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke(). Remember to use size() to specify the dimensions of your window.  Embrance the constraint of a static drawing.
+   - The basics of drawing in Processing are covered in [videos 1.0-2.1](http://icm.shiffman.net/1.0/) and in Learning Processing chapters 1 and 2 (see PDF via e-mail).
 
-* READ AND WATCH:
-   - [WATCH VIDEOS](http://icm.shiffman.net/): 0.5 and 3.0 through 4.3 
-   - Chapters 1-2 from [Learning Processing](http://www.learningprocessing.com).
-   - Chapters 1-3 from [Getting Started with Processing](http://my.safaribooksonline.com/9781449379827?portal=oreilly&cid=orm-cat-readnow-9781449379827)
-   - [Try Examples](https://github.com/shiffman/LearningProcessing)
-   - Casey Reas [Eyeo 2012 talk](https://vimeo.com/45851523) on Chance Operations.
+* PREPARE FOR NEXT WEEK:
+  - [videos 3.0-6.1](http://icm.shiffman.net/3.0/) cover variables, conditionals, and loops in Processing.
+  - The same material can be found in chapters 3 - 6 in Learning Processing.
 
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
 
