@@ -24,7 +24,7 @@ Each week you must do the following:
    - Casey Reas' [Eyeo 2012 talk](https://vimeo.com/45851523) on Chance Operations.
 
 ### Add Your Homework Here
-* Dan Shiffman -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
+* Aubrey Graham -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
 * 
 
 
