@@ -2,8 +2,8 @@
 A big part of learning at ITP is learning from each other. So share your work and in exchange you'll get to see everyone else's!
 
 1. Do your assignment.
-2. Contribute a question.
-3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch. 
+2. Contribute a question [here](#quest).
+3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch [here](#hw). 
 4. Place a **copy** of your sketch folder in our class' [Google Drive Folder](https://drive.google.com/a/nyu.edu/?tab=mo#folders/0B8tvs6qSwn3lRlhxZTRsSGpqa0U).
 
 ## Week 1
@@ -28,10 +28,12 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
 * Your question here.
+<a name="quest"></a>
 
 ### Add Your Homework
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
 * 
+<a name="hw"></a>
 
 ***
 ## Processing on the Web - Javascript
