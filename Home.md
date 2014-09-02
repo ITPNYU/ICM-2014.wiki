@@ -2,7 +2,7 @@
 * [[Projects]]
 
 ### Homework documentation
-* [[Homework-Dano-Tuesday]]
+* [[Homework-Dano-Wednesday]]
 * [[Homework-Mimi-Wednesday]]
 * [[Homework-Roopa-Tuesday]]
 * [[Homework-Rozin-Wed-morning]]
