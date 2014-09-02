@@ -12,7 +12,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/group/icm) 
    - Sign up for our [ICM Section's Google Group](https://groups.google.com/a/itp.nyu.edu/group/icm7-fall-2014)
    - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
-   - Accept invite to share Dropbox folder.
+   - Make sure you have permissions to our [Google Drive Folder](https://drive.google.com/a/nyu.edu/?tab=mo#folders/0B8tvs6qSwn3lRlhxZTRsSGpqa0U).  You should have recieved an invitation to collaborate.
 
 * DO: 
    - Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke(). Remember to use size() to specify the dimensions of your window.
