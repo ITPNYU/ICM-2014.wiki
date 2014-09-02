@@ -19,7 +19,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - The basics of drawing in Processing are covered in [videos 1.0-2.1](http://icm.shiffman.net/1.0/) and in Learning Processing chapters 1 and 2 (see PDF via e-mail).
 
 * PREPARE FOR NEXT WEEK:
-  - [videos 3.0-6.1](http://icm.shiffman.net/3.0/) cover variables, conditionals, and loops in Processing.
+  - [Videos 3.0-6.1](http://icm.shiffman.net/3.0/) cover variables, conditionals, and loops in Processing.
   - The same material can be found in chapters 3 - 6 in Learning Processing.
 
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
