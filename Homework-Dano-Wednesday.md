@@ -4,7 +4,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 1. Do your assignment.
 2. Contribute a question.
 3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch. 
-4. Place a **copy** of your sketch folder in our class' shared dropbox folder. (Look for it in email.)
+4. Place a **copy** of your sketch folder in our class' [Google Drive Folder](https://drive.google.com/a/nyu.edu/?tab=mo#folders/0B8tvs6qSwn3lRlhxZTRsSGpqa0U).
 
 ## Week 1
 * SET UP:
