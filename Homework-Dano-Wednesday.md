@@ -26,14 +26,16 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
 
+<a name="quest"></a>
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
 * Your question here.
-<a name="quest"></a>
 
+
+<a name="hw"></a>
 ### Add Your Homework
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
 * 
-<a name="hw"></a>
+
 
 ***
 ## Processing on the Web - Javascript
