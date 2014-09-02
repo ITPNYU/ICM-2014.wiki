@@ -30,12 +30,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Your question here.
 
 ### Add Your Homework
-* Carl Junior -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
+* Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
 * 
-
-### Links from Class
-* [History of Programming Languages Timeline](http://cdn.oreillystatic.com/news/graphics/prog_lang_poster.pdf)
-* [Dwarf Fortress](http://www.nytimes.com/2011/07/24/magazine/the-brilliance-of-dwarf-fortress.html?pagewanted=all&_r=0)
 
 ***
 ## Processing on the Web - Javascript
