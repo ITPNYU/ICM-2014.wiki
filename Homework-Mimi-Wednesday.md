@@ -37,8 +37,6 @@ A big part of learning at ITP is learning from each other. So share your work an
 * [History of Programming Languages Timeline](http://oreilly.com/news/graphics/prog_lang_poster.pdf)
 * [Dwarf Fortress](http://www.nytimes.com/2011/07/24/magazine/the-brilliance-of-dwarf-fortress.html?pagewanted=all&_r=0)
 
-Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke().  Remember to use size() to specify the dimensions of your window.  Embrace the constraint of a static drawing for this week.
-
 ***
 ## Processing on the Web - Javascript
    * JavaScript mode in Processing is a nice magic trick that allows you to run a Processing sketch in a web browser. However, there are lots of reasons why it may not work from obvious ones like _no third party libraries_ to less obvious ones like _no functions with the same name as a variable_.  To make matters worse, some of Processing's 2.0 API is not implemented for JS.  Use JavaScript mode cautiously and don't let it get in the way of the important stuff like just making what you want to make. [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
