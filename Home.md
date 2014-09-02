@@ -4,7 +4,7 @@
 ### Homework documentation
 * [[Homework-Dano-Tuesday]]
 * [[Homework-Mimi-Wednesday]]
-* [[Homework-Roopa-Wednesday]]
+* [[Homework-Roopa-Tuesday]]
 * [[Homework-Rozin-Wed-morning]]
 * [[Homework-Rozin-Wed-afternoon]]
 * [[Homework-Shiffman-Tuesday]]
