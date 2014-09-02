@@ -1,4 +1,4 @@
-### Projects made with Processing
+### Computational Media Projects
 
 * First, you can always look at the [Processing exhibition](http://processing.org/exhibition/)
 * [Camille Utterback](http://camilleutterback.com/) (ITP alum)
