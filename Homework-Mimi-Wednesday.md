@@ -34,7 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * 
 
 ### Links from Class
-* [History of Programming Languages Timeline](http://oreilly.com/news/graphics/prog_lang_poster.pdf)
+* [History of Programming Languages Timeline](http://cdn.oreillystatic.com/news/graphics/prog_lang_poster.pdf)
 * [Dwarf Fortress](http://www.nytimes.com/2011/07/24/magazine/the-brilliance-of-dwarf-fortress.html?pagewanted=all&_r=0)
 
 ***
