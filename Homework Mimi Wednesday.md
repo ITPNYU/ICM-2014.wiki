@@ -19,10 +19,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 * READ AND WATCH:
    - [WATCH VIDEOS](http://icm.shiffman.net/)
-      - Review today's class: 0.5 - 2.1
-      - Prepare for next week: 3.0 through 4.3 
-   - Chapters 1-2 from Learning Processing - See PDF via email.
-   - Chapters 1-3 from [Getting Started with Processing](http://my.safaribooksonline.com/9781449379827?portal=oreilly&cid=orm-cat-readnow-9781449379827)
+      - Basic Drawing: 0.5 - 2.1
+      - Interaction and Variables: 3.0 through 4.3 
+   - Chapters 1-3 from Learning Processing - See PDF via email.
    - [Try Examples](https://github.com/shiffman/LearningProcessing)
    - Casey Reas [Eyeo 2012 talk](https://vimeo.com/45851523) on Chance Operations.
 
