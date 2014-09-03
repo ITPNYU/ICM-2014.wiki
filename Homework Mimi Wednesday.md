@@ -26,6 +26,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Casey Reas [Eyeo 2012 talk](https://vimeo.com/45851523) on Chance Operations.
 
 * LINKS FROM CLASS:
+   - [History of Programming](http://cdn.oreillystatic.com/news/graphics/prog_lang_poster.pdf)
    - Complexity + Surprise + Interactivity: [Dwarf Fortress](http://www.nytimes.com/2011/07/24/magazine/the-brilliance-of-dwarf-fortress.html?pagewanted=all&_r=0) | Precision: [One Perfect Cube](http://florianjenett.de/one-perfect-cube-making-of/) | Scale : [108](http://nilsvoelker.com/content/onehundredandeight/index.html) | 10,000ft view: [Flight404](http://blog.blprnt.com/blog/blprnt/just-landed-processing-twitter-metacarta-hidden-data) | Interactivity: [Body Navigation](https://vimeo.com/2449078) | [Shadow Monsters](https://vimeo.com/22606116) | Complexity: [Case Reas Paintings](https://www.google.com/search?q=casey+reas+paintings&espv=2&source=lnms&tbm=isch&sa=X&ei=na4EVLOID9S0ggT294KACA&ved=0CAYQ_AUoAQ&biw=1215&bih=1026)
 
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
