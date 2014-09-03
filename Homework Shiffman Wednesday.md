@@ -29,7 +29,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Add Your Homework
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
-* 
+* Daniel Shiffman -- [Purple rainbow](http://shiffman.net/homework1/) -- add some comments about how much i liked doing this assignment.
 
 ***
 ## Processing on the Web - Javascript
