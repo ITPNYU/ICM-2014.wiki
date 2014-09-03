@@ -34,7 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 <a name="hw"></a>
 ### Add Your Homework
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
-* 
+* JoJo-- [Bunny](http://itp.nyu.edu/).
 
 
 ***
