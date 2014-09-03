@@ -17,6 +17,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * DO: 
    - Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke(). Remember to use size() to specify the dimensions of your window.
    - The basics of drawing in Processing are covered in [videos 1.0-2.1](http://icm.shiffman.net/1.0/) and in Learning Processing chapters 1 and 2 (see PDF via e-mail).
+   - [Hello Processing](http://hello.processing.org/) This is a one hour introduction to Processing that summarizes the content from the first two weeks of ICM. You might choose this over the other videos this week or wait until the second week and watch. 
 
 * PREPARE FOR NEXT WEEK:
   - [Videos 3.0-4.3](http://icm.shiffman.net/3.0/) cover flow and variables in Processing.
