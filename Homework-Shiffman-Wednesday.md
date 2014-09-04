@@ -25,11 +25,15 @@ A big part of learning at ITP is learning from each other. So share your work an
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
 
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
-* Your question here.
+* When I tried to pull in an image for the background an error told me that the canvas has to be the same size as the image. Can you have the program read the size of the image file and, on run, automatically make the window that size?
+* Is there a way to mouse over and find the location of a pixel? (E.g. The way it works when you do a screen grab on Mac).
+* Can you explain the radian inputs? I.e. PI, HALF_PI, etc...
+* Is there any way to create a novel shape, and then fill it in?
 
 ### Add Your Homework
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
 * Daniel Shiffman -- [Purple rainbow](http://shiffman.net/homework1/) -- add some comments about how much i liked doing this assignment.
+* Cole Orloff -- [Untitled (Self Portrait in Processing)](http://itp.coleorloff.com/untitled-self-portrait-in-processing/) -- This was fun to mess around with. Especially because seeing the code translate into graphics feels a bit like wizardry. I'm excited to start making thinks move and interact. 
 
 ***
 ## Processing on the Web - Javascript
