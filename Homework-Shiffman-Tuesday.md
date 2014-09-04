@@ -33,6 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Will Field -- [Centaur Crab] (http://www.willjfield.com/?p=53).
 * Matt Goral -- [Crystal Generator] (http://www.mattgoral-itp.com/?p=4)
 * Matt Romein -- [Early Computer Art] (http://www.itp-mromein.com/?p=9)
+* Maria Fang -- [Geometric Flower] (http://www.mariafangitp.com/?p=1)
 
 ***
 ## Processing on the Web - Javascript
