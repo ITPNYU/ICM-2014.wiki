@@ -30,6 +30,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
 * Your question here.
 
+Hugo Lucena - How does Processing pics the number on Random function? (I know this may be unimportant but I'm very curious and could not find it on the internet!)
+
 
 <a name="hw"></a>
 ### Add Your Homework
