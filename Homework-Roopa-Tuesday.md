@@ -17,7 +17,7 @@ Each week you must do the following:
    - Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke().  Remember to use size() to specify the dimensions of your window.  Embrace the constraint of a static drawing for this week.
 
 * READ AND WATCH:
-   - [WATCH VIDEOS](http://icm.shiffman.net/): 0.5 and 3.0 through 4.3 
+   - [WATCH VIDEOS](http://icm.shiffman.net/): 0.5 and 3.0 through 4.3 and/or [Hello Processing](http://hello.processing.org/)
    - Chapters 1-2 from [Learning Processing](http://www.learningprocessing.com).
    - Chapters 1-3 from [Getting Started with Processing](http://my.safaribooksonline.com/9781449379827?portal=oreilly&cid=orm-cat-readnow-9781449379827)
    - [Try Examples](https://github.com/shiffman/LearningProcessing)
