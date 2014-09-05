@@ -27,7 +27,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
 * Your question here.
 * Matt Romein -- When using math as the basis for generative visual art what are techniques for presenting the work with a strong personal aesthetic rather than allowing the math to dictate the aesthetics of the work?
-*Dalit Shalom -- I have no idea how I got the arcs to work. :) Can we please go over some brief mathematical concepts that might make the next assignment easier?
+* Dalit Shalom -- I have no idea how I got the arcs to work. :) Can we please go over some brief mathematical concepts that might make the next assignment easier?
 
 ### Add Your Homework
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
