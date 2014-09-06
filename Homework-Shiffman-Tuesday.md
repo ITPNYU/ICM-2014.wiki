@@ -31,6 +31,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Minju Kim -- Yes! Math was the problem. I found some rules so made equations with them but failed to convert it to function. This assignment was quite simple, so it was ok, however, if I had to do more complicated work, it could be a problem. Is there any way to practice it?
 * Kat Sullivan -- Had previously downloaded Processing 2 but I decided I just wanted Processing 3 on my machine to keep things simple, so I deleted Processing 2, downloaded Processing 3 but Processing still shows both versions :-/ I know there's a step I'm missing but I can't remember it!
 * Will Field -- I wrote a function to draw legs but initially forgot that it has to be called inside the draw() function to work. This made me wonder what exactly is going on under the hood when a sketch runs. I understand that setup() initializes the sketch and draw() reevaluates every new frame but is there a specific order that all the functions in a sketch are evaluated in? Is it different in different modes (Python/JavaScript/Android)? How exactly does the machine evaluate "active" and "static" modes differently? How does a sketch run without needing to compile? Also, I second going over math concepts, especially trigonometry.
+* Jingwen Zhu -- Another Math problem. I don't know how to use square root :( I just used 1.732 as square root of three but I believe that there must be a better way.
 
 ### Add Your Homework
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
