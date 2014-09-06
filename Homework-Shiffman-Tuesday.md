@@ -28,6 +28,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Your question here.
 * Matt Romein -- When using math as the basis for generative visual art what are techniques for presenting the work with a strong personal aesthetic rather than allowing the math to dictate the aesthetics of the work?
 * Dalit Shalom -- I have no idea how I got the arcs to work. :) Can we please go over some brief mathematical concepts that might make the next assignment easier?
+* Minju Kim -- Yes! Math was the problem. I found some rules so make equations but I failed to convert it to function. This assignment was quite simple, so it was ok, however, if I had to do more complicated work, it could be a problem. Is there any way to practice it?
 
 ### Add Your Homework
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
@@ -36,6 +37,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Matt Romein -- [Early Computer Art] (http://www.itp-mromein.com/?p=9)
 * Maria Fang -- [Geometric Flower] (http://www.mariafangitp.com/?p=1)
 * Dalit Shalom -- [Processing a Raccoon] (http://www.onmydiskette.com/processing-a-raccoon/)
+* Minju Kim -- [Colorful Coaster] (http://www.mjviviana.com/icm/29)
 
 ***
 ## Processing on the Web - Javascript
