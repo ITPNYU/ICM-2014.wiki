@@ -38,6 +38,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Maria Fang -- [Geometric Flower] (http://www.mariafangitp.com/?p=1)
 * Dalit Shalom -- [Processing a Raccoon] (http://www.onmydiskette.com/processing-a-raccoon/)
 * Minju Kim -- [Colorful Coaster] (http://www.mjviviana.com/icm/29)
+* Louia Minakt -- [Starry Night] (http://www.louisminsky.com/?q=blog/computational-media/homework-1)
 
 ***
 ## Processing on the Web - Javascript
