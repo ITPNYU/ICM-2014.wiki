@@ -32,10 +32,13 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 Hugo - I understand thats better to declare the variables at the top of you code. Bit Is there any difference in efficiency to assigning the values ( x = 100 ) of variables at the end or the beginning of the code? 
 
+Joe - How do you make something repeat? Like a repeating pattern.
+
 <a name="hw"></a>
 ### Add Your Homework
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
 * JoJo-- [Bunny](http://itp.nyu.edu/).
+* Joseph Mango -- [triangles on triangle on ellipse on ellipse on green on green](http://jmangoitp.com/triangles-on-triangle-on-ellipse-on-ellipse-on-green-on-green/)
 
 
 ***
