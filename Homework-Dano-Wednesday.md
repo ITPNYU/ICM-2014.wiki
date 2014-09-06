@@ -30,6 +30,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
 * Your question here.
 
+Hugo - I understand thats better to declare the variables at the top of you code. Bit Is there any difference in efficiency to assigning the values ( x = 100 ) of variables at the end or the beginning of the code? 
 
 <a name="hw"></a>
 ### Add Your Homework
