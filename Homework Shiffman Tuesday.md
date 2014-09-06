@@ -41,6 +41,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Dalit Shalom -- [Processing a Raccoon] (http://www.onmydiskette.com/processing-a-raccoon/)
 * Minju Kim -- [Colorful Coaster] (http://www.mjviviana.com/icm/29)
 * Louis Minsky -- [Starry Night] (http://www.louisminsky.com/?q=blog/computational-media/homework-1)
+* Jingwen Zhu -- [Triangles] (http://www.jingwenzhu.com/2014/09/icm-week1-assignment/)
 
 ***
 ## Processing on the Web - Javascript
