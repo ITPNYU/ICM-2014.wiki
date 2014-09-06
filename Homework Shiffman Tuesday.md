@@ -29,6 +29,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Matt Romein -- When using math as the basis for generative visual art what are techniques for presenting the work with a strong personal aesthetic rather than allowing the math to dictate the aesthetics of the work?
 * Dalit Shalom -- I have no idea how I got the arcs to work. :) Can we please go over some brief mathematical concepts that might make the next assignment easier?
 * Minju Kim -- Yes! Math was the problem. I found some rules so made equations with them but failed to convert it to function. This assignment was quite simple, so it was ok, however, if I had to do more complicated work, it could be a problem. Is there any way to practice it?
+* Kat Sullivan -- Had previously downloaded Processing 2 but I decided I just wanted Processing 3 on my machine to keep things simple, so I deleted Processing 2, downloaded Processing 3 but Processing still shows both versions :-/ I know there's a step I'm missing but I can't remember it!
 
 ### Add Your Homework
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
