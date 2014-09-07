@@ -34,6 +34,8 @@ Hugo - I understand thats better to declare the variables at the top of you code
 
 Joe - How do you make something repeat? Like a repeating pattern.
 
+Brett - Is there an easier method of drawing complex shapes (like stars)? And how can I duplicate a shape and place it elsewhere? Potentially even resize it?
+
 <a name="hw"></a>
 ### Add Your Homework
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
