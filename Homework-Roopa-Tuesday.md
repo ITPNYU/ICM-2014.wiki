@@ -26,7 +26,7 @@ Each week you must do the following:
 ### Add Your Homework Here
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
 * Sehyun Kim (AV) -- [Basic Drawing](http://kimsehyun.kr/2012/itp/basic-drawing-using-2d-primitive-shapes/).
-* 
+* David Cihelna --[Abstract Drawing](http://www.davidcihelna.com/fall2014/basic-2d-drawing-using-processing).
 
 
 ***
