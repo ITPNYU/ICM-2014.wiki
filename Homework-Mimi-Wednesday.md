@@ -40,7 +40,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Changyeon
 * In Young
 * Kareem
-* Luke
+* Luke  -- [Lights](http://www.patientnkind.com/?p=528).
 * Oryan
 * Sergio
 * Teresa
