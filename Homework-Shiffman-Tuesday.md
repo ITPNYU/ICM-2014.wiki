@@ -44,6 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Louis Minsky -- [Starry Night] (http://www.louisminsky.com/?q=blog/computational-media/homework-1)
 * Jingwen Zhu -- [Triangles] (http://www.jingwenzhu.com/2014/09/icm-week1-assignment/)
 * Melissa Kang -- [Paniked Aliens] (http://www.jinumeli.com/?p=16)
+
 ***
 ## Processing on the Web - Javascript
    * JavaScript mode in Processing is a nice magic trick that allows you to run a Processing sketch in a web browser. However, there are lots of reasons why it may not work from obvious ones like _no third party libraries_ to less obvious ones like _no functions with the same name as a variable_.  To make matters worse, some of Processing's 2.0 API is not implemented for JS.  Use JavaScript mode cautiously and don't let it get in the way of the important stuff like just making what you want to make. [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
