@@ -32,6 +32,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Kat Sullivan -- Had previously downloaded Processing 2 but I decided I just wanted Processing 3 on my machine to keep things simple, so I deleted Processing 2, downloaded Processing 3 but Processing still shows both versions :-/ I know there's a step I'm missing but I can't remember it!
 * Will Field -- I wrote a function to draw legs but initially forgot that it has to be called inside the draw() function to work. This made me wonder what exactly is going on under the hood when a sketch runs. I understand that setup() initializes the sketch and draw() reevaluates every new frame but is there a specific order that all the functions in a sketch are evaluated in? Is it different in different modes (Python/JavaScript/Android)? How exactly does the machine evaluate "active" and "static" modes differently? How does a sketch run without needing to compile? Also, I second going over math concepts, especially trigonometry.
 * Jingwen Zhu -- Another Math problem. I don't know how to use square root :( I just used 1.732 as square root of three but I believe that there must be a better way.
+* Ross Goodwin -- Is it possible to get specific line numbers from our .pyde files to show up in the console error messages? I had some issues using the log() function -- discovered it was because I needed to use the Java log() function, not the Python one, even though I was in Python mode. However, the bug would've been easier to fix if I had been able to immediately find the specific, problematic lines in the code I wrote.
 
 ### Add Your Homework
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
@@ -44,6 +45,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Louis Minsky -- [Starry Night] (http://www.louisminsky.com/?q=blog/computational-media/homework-1)
 * Jingwen Zhu -- [Triangles] (http://www.jingwenzhu.com/2014/09/icm-week1-assignment/)
 * Melissa Kang -- [Panicked Aliens] (http://www.jinumeli.com/?p=16)
+* Ross Goodwin -- [Primitive Fractal](http://www.thehypertext.com/2014/09/07/primitive-fractal/)
 
 ***
 ## Processing on the Web - Javascript
