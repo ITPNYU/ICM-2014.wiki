@@ -31,6 +31,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Is there any way to create a novel shape, and then fill it in?
 * Sehwan -- Cannot export my 1st week coding assignment to web for documentation, even though I did according to your directions with using Java script convert. (still trying...)
 * Sehwan -- How can we load fonts to our programming to show on screen?
+* Can you explain the difference between stroke(rgb), stroke(v1, v2, v3) and stroke（gray）? Are stroke(rgb)and stroke(v1,v2,v3) the same?
 
 ### Add Your Homework
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
