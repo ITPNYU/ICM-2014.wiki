@@ -54,6 +54,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Kat -- [Self-portrait] (http://katsully.com/?p=6)
 * Pat -- [Hue Degree Chart] (http://obsesstheprocess.com/icm/week-1-primitives-in-processing/)
 * Yining -- [Oreo cookie] (http://www.yining1023.com/?p=5)
+* Ruudy(Xiaoyu) L -- [Customized Fibonacci Pattern] (http://www.liuruudy.com/icm-week1-assignment/)
 
 ***
 ## Processing on the Web - Javascript
