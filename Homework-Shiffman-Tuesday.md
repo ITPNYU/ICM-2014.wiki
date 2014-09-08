@@ -44,19 +44,19 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Add Your Homework
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
-* Will Field -- [Centaur Crab] (http://www.willjfield.com/?p=53).
-* Matt Goral -- [Crystal Generator] (http://www.mattgoral-itp.com/?p=4)
-* Matt Romein -- [Early Computer Art] (http://www.itp-mromein.com/?p=9)
-* Maria Fang -- [Geometric Flower] (http://www.mariafangitp.com/?p=1)
-* Dalit Shalom -- [Processing a Raccoon] (http://www.onmydiskette.com/processing-a-raccoon/)
-* Minju Kim -- [Colorful Coaster] (http://www.mjviviana.com/icm/29)
-* Louis Minsky -- [Starry Night] (http://www.louisminsky.com/?q=blog/computational-media/homework-1)
-* Jingwen Zhu -- [Triangles] (http://www.jingwenzhu.com/2014/09/icm-week1-assignment/)
-* Melissa Kang -- [Panicked Aliens] (http://www.jinumeli.com/?p=16)
-* Ross Goodwin -- [Primitive Fractal](http://www.thehypertext.com/2014/09/07/primitive-fractal/)
-* Kat Sullivan -- [Self-portrait] (http://katsully.com/?p=6)
-* Pat Shiu -- [Hue Degree Chart] (http://obsesstheprocess.com/icm/week-1-primitives-in-processing/)
-* Yining Shi -- [Oreo cookie] (http://www.yining1023.com/?p=5)
+* Will -- [Centaur Crab] (http://www.willjfield.com/?p=53).
+* Matt G -- [Crystal Generator] (http://www.mattgoral-itp.com/?p=4)
+* Matt R -- [Early Computer Art] (http://www.itp-mromein.com/?p=9)
+* Maria -- [Geometric Flower] (http://www.mariafangitp.com/?p=1)
+* Dalit -- [Processing a Raccoon] (http://www.onmydiskette.com/processing-a-raccoon/)
+* Minju -- [Colorful Coaster] (http://www.mjviviana.com/icm/29)
+* Louis -- [Starry Night] (http://www.louisminsky.com/?q=blog/computational-media/homework-1)
+* Jingwen -- [Triangles] (http://www.jingwenzhu.com/2014/09/icm-week1-assignment/)
+* Melissa -- [Panicked Aliens] (http://www.jinumeli.com/?p=16)
+* Ross -- [Primitive Fractal](http://www.thehypertext.com/2014/09/07/primitive-fractal/)
+* Kat -- [Self-portrait] (http://katsully.com/?p=6)
+* Pat -- [Hue Degree Chart] (http://obsesstheprocess.com/icm/week-1-primitives-in-processing/)
+* Yining -- [Oreo cookie] (http://www.yining1023.com/?p=5)
 
 ***
 ## Processing on the Web - Javascript
