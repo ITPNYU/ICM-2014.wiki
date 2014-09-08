@@ -29,6 +29,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Is there a way to mouse over and find the location of a pixel? (E.g. The way it works when you do a screen grab on Mac).
 * Can you explain the radian inputs? I.e. PI, HALF_PI, etc...
 * Is there any way to create a novel shape, and then fill it in?
+* Sehwan -- Cannot export my 1st week coding assignment to web for documentation, even though I did according to your directions with using Java script convert.
+* Sehwan -- How can we load fonts to our programming to show on screen?
 
 ### Add Your Homework
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
