@@ -36,6 +36,8 @@ Joe - How do you make something repeat? Like a repeating pattern.
 
 Brett - Is there an easier method of drawing complex shapes (like stars)? And how can I duplicate a shape and place it elsewhere? Potentially even resize it?
 
+Ashley - Is there a way to create things in a ratio sense against a background? That is, instead of picking a pointed position for one object, is there a way to code it in such a way that if the background changes the item remains the same relative position and size?
+
 <a name="hw"></a>
 ### Add Your Homework
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
