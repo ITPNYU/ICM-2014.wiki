@@ -37,6 +37,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
 * Daniel Shiffman -- [Purple rainbow](http://shiffman.net/homework1/) -- add some comments about how much i liked doing this assignment.
 * Cole Orloff -- [Untitled (Self Portrait in Processing)](http://itp.coleorloff.com/untitled-self-portrait-in-processing/) -- This was fun to mess around with. Especially because seeing the code translate into graphics feels a bit like wizardry. I'm excited to start making thinks move and interact. 
+* Yingjie Bei -- [Moon Phases](http://www.yingjiebei.com/?p=34) -- Interesting progress for drawing graphics through typing codes. Also need to pick up the maths which has been forgotten for a long time. 
 
 ***
 ## Processing on the Web - Javascript
