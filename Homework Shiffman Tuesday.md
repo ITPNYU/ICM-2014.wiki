@@ -34,6 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jingwen Zhu -- Another Math problem. I don't know how to use square root :( I just used 1.732 as square root of three but I believe that there must be a better way.
 * Ross Goodwin -- Is it possible to get specific line numbers from our .pyde files to show up in the console error messages? I had some issues using the log() function -- discovered it was because I needed to use the Java log() function, not the Python one, even though I was in Python mode. However, the bug would've been easier to fix if I had been able to immediately find the specific, problematic lines in the code I wrote.
 * Louis Minsky -- I was wondering what effects the speed of the "void draw()" loop. I use it to draw a few hundred shapes in my program and I sort of like the effect of how they appear, but I was wondering if there was a way to speed it up or slow it down.
+*Melissa Kang -- Does anybody know online graph paper or program I can download for free? I thought the work would have been easier if I had known some software offering grid and coordinates. 
 
 ### Add Your Homework
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
