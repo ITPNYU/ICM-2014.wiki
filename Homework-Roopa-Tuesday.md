@@ -19,7 +19,6 @@ Each week you must do the following:
 * READ AND WATCH:
    - [WATCH VIDEOS](http://icm.shiffman.net/): 0.5 and 3.0 through 4.3 and/or [Hello Processing](http://hello.processing.org/)
    - Chapters 1-2 from [Learning Processing](http://www.learningprocessing.com).
-   - Chapters 1-3 from [Getting Started with Processing](http://my.safaribooksonline.com/9781449379827?portal=oreilly&cid=orm-cat-readnow-9781449379827)
    - [Try Examples](https://github.com/shiffman/LearningProcessing)
    - Casey Reas' [Eyeo 2012 talk](https://vimeo.com/45851523) on Chance Operations.
 
