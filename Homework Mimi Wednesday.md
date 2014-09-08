@@ -39,7 +39,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Add Your Homework
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
-* Catherine
+* Catherine -- [Sun Down] (https://catherine-rehwinkel.squarespace.com/itp-nyu/2014/9/8/sun-down-processing-sketch-1).
 * Changyeon
 * In Young
 * Kareem
