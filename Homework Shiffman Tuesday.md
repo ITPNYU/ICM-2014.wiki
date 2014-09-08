@@ -34,12 +34,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jingwen Zhu -- Another Math problem. I don't know how to use square root :( I just used 1.732 as square root of three but I believe that there must be a better way.
 * Ross Goodwin -- Is it possible to get specific line numbers from our .pyde files to show up in the console error messages? I had some issues using the log() function -- discovered it was because I needed to use the Java log() function, not the Python one, even though I was in Python mode. However, the bug would've been easier to fix if I had been able to immediately find the specific, problematic lines in the code I wrote.
 * Louis Minsky -- I was wondering what effects the speed of the "void draw()" loop. I use it to draw a few hundred shapes in my program and I sort of like the effect of how they appear, but I was wondering if there was a way to speed it up or slow it down.
-
 * Melissa Kang -- Does anybody know where I can get nice online graph paper? I thought the work would have been easier if I had known some website or software offering grid and coordinates. 
 * Maria Fang -- I'm not very good at math and I'd like to know What area of math I can study to help create more complicated processing projects? For example, to create the same effect of how angry birds fly and move when they hit other objects.
-
 * Pat Shiu -- `createShape` seems to have [broken js web export](http://obsesstheprocess.com/wp-content/uploads/2014/09/Processing_JavaScript_Mode_Error.png). Any way to fix this? 
-
 * Yining Shi -- I found my drawing is not clear, is there anyway to make it in higher pixel rates？ Does this have anything to do with "strokeWeight()"?  
 
 ### Add Your Homework
