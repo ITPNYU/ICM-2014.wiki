@@ -38,7 +38,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Maria Fang -- I'm not very good at math and I'd like to know What area of math I can study to help create more complicated processing projects? For example, to create the same effect of how angry birds fly and move when they hit other objects.
 * Pat Shiu -- `createShape` seems to have [broken js web export](http://obsesstheprocess.com/wp-content/uploads/2014/09/Processing_JavaScript_Mode_Error.png). Any way to fix this? 
 * Yining Shi -- I found my drawing is not clear, is there anyway to make it in higher pixel rates？ Does this have anything to do with "strokeWeight()"?  
-* Ruudy(Xiaoyu) Liu -- What's the default smoothing level for smooth()? And what's name of the class that contains void setup and void draw?  
+* Ruudy(Xiaoyu) Liu -- 1.What's the default smoothing level for smooth()? 2.And what's name of the class that contains void setup and void draw? 3. When we edit the content in Github, would there be a conflict if two people try to save page at the same time?
 
 ### Add Your Homework
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
