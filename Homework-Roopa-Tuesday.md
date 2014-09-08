@@ -28,6 +28,7 @@ Each week you must do the following:
 * David Cihelna --[Abstract Drawing](http://www.davidcihelna.com/fall2014/basic-2d-drawing-using-processing).
 * (http://www.crispythought.com/?p=7).
 * Edson Soares --[Greek Facade](https://medium.com/@edsonsoares/2d-drawing-w-processing-c1be145350b2).
+* Supreet Mahanti -- [The face of something new] (http://www.sm-itp.com/?p=8).
 
 
 ***
