@@ -40,6 +40,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 * Pat Shiu -- `createShape` seems to have [broken js web export](http://obsesstheprocess.com/wp-content/uploads/2014/09/Processing_JavaScript_Mode_Error.png). Any way to fix this? 
 
+* Yining Shi -- I found my drawing is not clear, is there anyway to make it in higher pixel rates？ Does this have anything to do with "strokeWeight()"?  
+
 ### Add Your Homework
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
 * Will Field -- [Centaur Crab] (http://www.willjfield.com/?p=53).
@@ -54,6 +56,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ross Goodwin -- [Primitive Fractal](http://www.thehypertext.com/2014/09/07/primitive-fractal/)
 * Kat Sullivan -- [Self-portrait] (http://katsully.com/?p=6)
 * Pat Shiu -- [Hue Degree Chart] (http://obsesstheprocess.com/icm/week-1-primitives-in-processing/)
+* Yining Shi -- [Oreo cookie] (http://www.yining1023.com/?p=5)
 
 ***
 ## Processing on the Web - Javascript
