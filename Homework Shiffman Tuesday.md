@@ -46,6 +46,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jingwen Zhu -- [Triangles] (http://www.jingwenzhu.com/2014/09/icm-week1-assignment/)
 * Melissa Kang -- [Panicked Aliens] (http://www.jinumeli.com/?p=16)
 * Ross Goodwin -- [Primitive Fractal](http://www.thehypertext.com/2014/09/07/primitive-fractal/)
+* Kat Sullivan -- [Self-portrait] (http://katsully.com/?p=6)
 
 ***
 ## Processing on the Web - Javascript
