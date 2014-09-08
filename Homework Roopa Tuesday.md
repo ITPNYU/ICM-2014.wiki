@@ -27,6 +27,7 @@ Each week you must do the following:
 * Sehyun Kim (AV) -- [Basic Drawing](http://kimsehyun.kr/2012/itp/basic-drawing-using-2d-primitive-shapes/).
 * David Cihelna --[Abstract Drawing](http://www.davidcihelna.com/fall2014/basic-2d-drawing-using-processing).
 * (http://www.crispythought.com/?p=7).
+* Edson Soares --[Greek Facade](https://medium.com/@edsonsoares/2d-drawing-w-processing-c1be145350b2).
 
 
 ***
