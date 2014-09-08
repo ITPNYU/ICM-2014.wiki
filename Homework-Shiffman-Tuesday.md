@@ -38,6 +38,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Melissa Kang -- Does anybody know where I can get nice online graph paper? I thought the work would have been easier if I had known some website or software offering grid and coordinates. 
 * Maria Fang -- I'm not very good at math and I'd like to know What area of math I can study to help create more complicated processing projects? For example, to create the same effect of how angry birds fly and move when they hit other objects.
 
+* Pat Shiu -- `createShape` seems to have [broken js web export](http://obsesstheprocess.com/wp-content/uploads/2014/09/Processing_JavaScript_Mode_Error.png). Any way to fix this? 
+
 ### Add Your Homework
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
 * Will Field -- [Centaur Crab] (http://www.willjfield.com/?p=53).
