@@ -36,6 +36,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Louis Minsky -- I was wondering what effects the speed of the "void draw()" loop. I use it to draw a few hundred shapes in my program and I sort of like the effect of how they appear, but I was wondering if there was a way to speed it up or slow it down.
 
 * Melissa Kang -- Does anybody know where I can get nice online graph paper? I thought the work would have been easier if I had known some website or software offering grid and coordinates. 
+* Maria Fang -- I'm not very good at math and I'd like to know What area of math I can study to help create more complicated processing projects? For example, to create the same effect of how angry birds fly and move when they hit other objects.
 
 ### Add Your Homework
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
