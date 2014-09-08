@@ -34,7 +34,7 @@ Hugo - I understand thats better to declare the variables at the top of you code
 
 Joe - How do you make something repeat? Like a repeating pattern.
 
-Brett - Is there an easier method of drawing complex shapes (like stars)? And how can I duplicate a shape and place it elsewhere? Potentially even resize it?
+Brett - Is there an easier method of drawing complex shapes (like stars)? And how can I duplicate a shape and place it elsewhere? Potentially even resize it? Can an image made elsewhere (Illustrator) can be imported?
 
 Ashley - Is there a way to create things in a ratio sense against a background? That is, instead of picking a pointed position for one object, is there a way to code it in such a way that if the background changes the item remains the same relative position and size?
 
