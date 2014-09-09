@@ -66,7 +66,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Marcelo Cespedes -- [ITP Logo] (http://www.marcesp.com/?p=8)
 * Abhishek --
 * Manxue Wang --[Astrology](http://www.manxuew.com/?p=5)
-* Paul --
+* Paul -- [tubes] (http://www.pshiam-projects.net/itp/?p=6)
 * Seth -- [Cat] (http://www.skranzler.com/blog/2014/9/4/cat)
 
 ***
