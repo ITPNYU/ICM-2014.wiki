@@ -42,6 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Sehwan Park -- [Re-generated my work](http://thinkingclay.com/index.php/1-weeks/) -- I re-generated one of my art-pieces.  I choose to describe my poster which is designed in 2005,’Typo Janchi’.
 * Soni Hahn -- [A reptile](http://www.sonihahn.com/icm/w1/) -- I tried to draw a couple of different things to get used to processing. I was really excited that I can draw with code, but I struggled a little bit with using arc(), rotate(), etc. 
 * Martin Romero -- [Skyhigh ITP] (http://www.martsromero.com/?page_id=12) -- I had a lot of fun doing the homework but this really epitomized what Shiffman said in one of his videos, "The Philosophy of Incremental Development." I came with a plan but then had to reorganize everything.
+*Tommy Payne -- [Mondrian] (http://www.tommypayne.org/?p=86)
 
 ***
 ## Processing on the Web - Javascript
