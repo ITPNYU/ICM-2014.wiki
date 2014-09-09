@@ -64,7 +64,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Sam Sadtler -- [Radial Curves] (http://www.itp-sadtler.com/screen-drawings-in-processing/)
 * Marcelo Cespedes -- [ITP Logo] (http://www.marcesp.com/?p=8)
 * Abhishek --
-* Manxue --
+* Manxue Wang --[Astrology](http://www.manxuew.com/?p=5)
 * Paul --
 * Seth --
 
