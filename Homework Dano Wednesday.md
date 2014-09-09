@@ -53,6 +53,7 @@ Gabriel- I wanted to know if we could play with opacity with alpha in background
 * Melissa Felderman -- [Kanye](http://www.feldiblog.com/?p=34)
 * Crystal Brusch -- [Triangles](http://www.playlevelone.com/?p=41)
 * Gabriel Andrade -- [The dude](http://www.gandradep.com/?p=15)
+
 ***
 ## Processing on the Web - Javascript
    * JavaScript mode in Processing is a nice magic trick that allows you to run a Processing sketch in a web browser. However, there are lots of reasons why it may not work from obvious ones like _no third party libraries_ to less obvious ones like _no functions with the same name as a variable_.  To make matters worse, some of Processing's 2.0 API is not implemented for JS.  Use JavaScript mode cautiously and don't let it get in the way of the important stuff like just making what you want to make. [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
