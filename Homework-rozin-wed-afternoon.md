@@ -15,3 +15,4 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 ---------------------------
 * Daniel Shiffman -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
 * Danara Sarioglu -- [The Cheshire Cat](http://www.danaras.com/ICM/Week1/).
+* Justin Peake -- [Malevolent Space Ogre in His Natural Habitat](http://www.justinpeake.com/ICM/wk1).
