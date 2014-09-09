@@ -33,6 +33,7 @@ Each week you must do the following:
 * Atacama's giant -- `nataliasicmbabysteps.tumblr.com`
 * Michael's first portrait: http://www.imtheonewhodocs.com/?p=12
 * Jaclyn Wickham -- [Minion Drawing] (http://www.jaclynwickham.com/?p=67)
+* David Belin -- [Primitive 2D] (https://plus.google.com/photos/107388563591677104970/albums/6057065451507031233?authkey=CLmO6NmqgMGPfA)
 
 ***
 ## Processing on the Web - Javascript
