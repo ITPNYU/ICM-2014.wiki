@@ -42,6 +42,8 @@ Melissa - How do I make ameba-like shapes? Does everything need to be broken dow
 
 Crystal - How can I create a static triangle using the theta, sin, cos features?
 
+Gabriel- I wanted to know if we could play with opacity with alpha in background colors so if at the last of the code we put background (R,G,B,alpha) we can create an atmosphere, like water?
+
 <a name="hw"></a>
 ### Add Your Homework
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
@@ -50,7 +52,7 @@ Crystal - How can I create a static triangle using the theta, sin, cos features?
 * Ashley Cortez -- [Hangin'](http://www.ashleyaplomb.com/?p=8)
 * Melissa Felderman -- [Kanye](http://www.feldiblog.com/?p=34)
 * Crystal Brusch -- [Triangles](http://www.playlevelone.com/?p=41)
-
+* Gabriel Andrade -- [The dude](http://www.gandradep.com/?p=15)
 ***
 ## Processing on the Web - Javascript
    * JavaScript mode in Processing is a nice magic trick that allows you to run a Processing sketch in a web browser. However, there are lots of reasons why it may not work from obvious ones like _no third party libraries_ to less obvious ones like _no functions with the same name as a variable_.  To make matters worse, some of Processing's 2.0 API is not implemented for JS.  Use JavaScript mode cautiously and don't let it get in the way of the important stuff like just making what you want to make. [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
