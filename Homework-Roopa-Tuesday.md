@@ -27,7 +27,7 @@ Each week you must do the following:
 * Joanna Wrzaszczyk -- [Autoportret?](http://www.iamjoanna.com/blog/?p=5).
 * Sehyun Kim (AV) -- [Basic Drawing](http://kimsehyun.kr/2012/itp/basic-drawing-using-2d-primitive-shapes/).
 * David Cihelna --[Abstract Drawing](http://www.davidcihelna.com/fall2014/basic-2d-drawing-using-processing).
-* (http://www.crispythought.com/?p=7).
+* Caroline Chiu --[Primitive 2D Experience] (http://www.crispythought.com/primitive-2d-experience/).
 * Edson Soares --[Greek Facade](https://medium.com/@edsonsoares/2d-drawing-w-processing-c1be145350b2).
 * Supreet Mahanti -- [The face of something new] (http://www.sm-itp.com/?p=8).
 * Atacama's giant -- `nataliasicmbabysteps.tumblr.com`
