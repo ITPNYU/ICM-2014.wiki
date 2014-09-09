@@ -40,6 +40,8 @@ Ashley - Is there a way to create things in a ratio sense against a background? 
 
 Melissa - How do I make ameba-like shapes? Does everything need to be broken down into simple quads, triangles, and ellipses? 
 
+Crystal - How can I create a static triangle using the theta, sin, cos features?
+
 <a name="hw"></a>
 ### Add Your Homework
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
@@ -47,6 +49,7 @@ Melissa - How do I make ameba-like shapes? Does everything need to be broken dow
 * Brett Stiller -- [Down Under](http://brettstiller.xyz/?p=68)
 * Ashley Cortez -- [Hangin'](http://www.ashleyaplomb.com/?p=8)
 * Melissa Felderman -- [Kanye](http://www.feldiblog.com/?p=34)
+* Crystal Brusch -- [Triangles](http://www.playlevelone.com/?p=41)
 
 ***
 ## Processing on the Web - Javascript
