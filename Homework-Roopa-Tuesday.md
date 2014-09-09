@@ -30,7 +30,7 @@ Each week you must do the following:
 * (http://www.crispythought.com/?p=7).
 * Edson Soares --[Greek Facade](https://medium.com/@edsonsoares/2d-drawing-w-processing-c1be145350b2).
 * Supreet Mahanti -- [The face of something new] (http://www.sm-itp.com/?p=8).
-
+* Atacama's giant -- nataliasicmbabysteps.tumblr.com
 
 ***
 ## Processing on the Web - Javascript
