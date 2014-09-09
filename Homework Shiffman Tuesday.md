@@ -62,6 +62,10 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ruudy(Xiaoyu) L -- [Customized Fibonacci Pattern] (http://www.liuruudy.com/icm-week1-assignment/)
 * Sam Sadtler -- [Radial Curves] (http://www.itp-sadtler.com/screen-drawings-in-processing/)
 * Marcelo Cespedes -- [ITP Logo] (http://www.marcesp.com/?p=8)
+* Abhishek --
+* Manxue --
+* Paul --
+* Seth --
 
 ***
 ## Processing on the Web - Javascript
