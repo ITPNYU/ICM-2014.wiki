@@ -25,9 +25,9 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 
 ## Week 2 pairs
 * "Ainsley O'Connell" <aeo224@nyu.edu>,"Craig Pickard" <csp364@nyu.edu>,
-*"Daria Bojko" <drb401@nyu.edu>,"Isabel Paez" <imp252@nyu.edu>,
-*"Jacob Wasserman" <jrw458@nyu.edu>,"Joao Costa" <jmc1148@nyu.edu>,
-*"Jonathan Han" <jh4618@nyu.edu>,"Jordan Backhus" <jb3163@nyu.edu>,
-*"Kaini Zhou" <kz528@nyu.edu>,"Maya Tal" <mmt440@nyu.edu>,
-*"Renata Kuba" <rk2739@nyu.edu>,"Xi Gao" <xg500@nyu.edu>,
-*"Xiaolong Mou" <xm425@nyu.edu>,"Yurika Mulase" <ym1233@nyu.edu>
+* "Daria Bojko" <drb401@nyu.edu>,"Isabel Paez" <imp252@nyu.edu>,
+* "Jacob Wasserman" <jrw458@nyu.edu>,"Joao Costa" <jmc1148@nyu.edu>,
+* "Jonathan Han" <jh4618@nyu.edu>,"Jordan Backhus" <jb3163@nyu.edu>,
+* "Kaini Zhou" <kz528@nyu.edu>,"Maya Tal" <mmt440@nyu.edu>,
+* "Renata Kuba" <rk2739@nyu.edu>,"Xi Gao" <xg500@nyu.edu>,
+* "Xiaolong Mou" <xm425@nyu.edu>,"Yurika Mulase" <ym1233@nyu.edu>
