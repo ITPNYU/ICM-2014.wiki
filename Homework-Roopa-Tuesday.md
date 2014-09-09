@@ -1,11 +1,30 @@
-``### Guidelines
+### Guidelines
 Each week you must do the following:
 
 1. Complete the assignment.
 2. Post documentation of your work. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch. 
 3. Place a **copy** of your sketch folder in our class' shared dropbox folder. (I will send a link via email.)
 
-## Week 1
+### Week 2
+*READ AND WATCH:
+   - Videos [5.0-6.6](http://icm.shiffman.net)
+   - Chapters 3 & 4 in [Learning Processing](http://www.learningprocessing.com)
+   - Try the examples from Learning Processing [here](https://github.com/shiffman/LearningProcessing)
+*DO:
+   - Create a animated application. Start over from scratch and build something with a very simple design. Focus on the logic of variables and avoid using hard-coded values. Play with mouseX and mouseY. Start by working in pairs (according to list below). You can post together or break off and complete the assignment individually.
+   - Post a question below about this week's content or assignment.
+
+##Add your homework here:
+*Edson & Jaclyn
+*Joanna & Supreet
+*David B. & Natalia
+*Caroline & Michael
+*David C. & AV
+
+## Post your question here:
+*Your name (optional) -- Your question
+
+### Week 1
 * SET UP:
    - [Downloading Processing 3.0](http://www.processing.org/download/) 
    - Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/group/icm) 
