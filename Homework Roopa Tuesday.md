@@ -32,6 +32,7 @@ Each week you must do the following:
 * Supreet Mahanti -- [The face of something new] (http://www.sm-itp.com/?p=8).
 * Atacama's giant -- `nataliasicmbabysteps.tumblr.com`
 * Michael's first portrait: http://www.imtheonewhodocs.com/?p=12
+* Jaclyn Wickham -- [Minion Drawing] (http://www.jaclynwickham.com/?p=67)
 
 ***
 ## Processing on the Web - Javascript
