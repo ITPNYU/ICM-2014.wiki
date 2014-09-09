@@ -27,6 +27,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
 * Your question here.
 * Matt Romein -- When using math as the basis for generative visual art what are techniques for presenting the work with a strong personal aesthetic rather than allowing the math to dictate the aesthetics of the work?
+* Seth Kranzler -- Is there any way to draw a line or arc by specifying the start point and length? Can you create points along a curve at specified distances?
 * Dalit Shalom -- I have no idea how I got the arcs to work. :) Can we please go over some brief mathematical concepts that might make the next assignment easier?
 * Minju Kim -- Yes! Math was the problem. I found some rules so made equations with them but failed to convert it to function. This assignment was quite simple, so it was ok, however, if I had to do more complicated work, it could be a problem. Is there any way to practice it?
 * Kat Sullivan -- Had previously downloaded Processing 2 but I decided I just wanted Processing 3 on my machine to keep things simple, so I deleted Processing 2, downloaded Processing 3 but Processing still shows both versions :-/ I know there's a step I'm missing but I can't remember it!
@@ -57,6 +58,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Yining -- [Oreo cookie] (http://www.yining1023.com/?p=5)
 * Ruudy(Xiaoyu) L -- [Customized Fibonacci Pattern] (http://www.liuruudy.com/icm-week1-assignment/)
 * Paul Hiam -- [Pipes and dots] (http://www.pshiam-projects.net/itp/?p=6)
+* Seth Kranzler -- [Fat cat] (http://www.onmydiskette.com/processing-a-raccoon/)
 
 ***
 ## Processing on the Web - Javascript
