@@ -38,6 +38,8 @@ Brett - Is there an easier method of drawing complex shapes (like stars)? And ho
 
 Ashley - Is there a way to create things in a ratio sense against a background? That is, instead of picking a pointed position for one object, is there a way to code it in such a way that if the background changes the item remains the same relative position and size?
 
+Melissa - How do I make ameba-like shapes? Does everything need to be broken down into simple quads, triangles, and ellipses? 
+
 <a name="hw"></a>
 ### Add Your Homework
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
