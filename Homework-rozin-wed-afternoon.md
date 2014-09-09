@@ -25,10 +25,10 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 
 ## Week 2 pairs
 Create a animated application. Start over from scratch and build something with a very simple design. Focus on the logic of variables and avoid using hard-coded values. Play with mouseX and mouseY. Start by working in pairs (according to list below). You can post together or break off and complete the assignment individually
-* "Ainsley O'Connell" <aeo224@nyu.edu>,"Craig Pickard" <csp364@nyu.edu>,
-* "Daria Bojko" <drb401@nyu.edu>,"Isabel Paez" <imp252@nyu.edu>,
-* "Jacob Wasserman" <jrw458@nyu.edu>,"Joao Costa" <jmc1148@nyu.edu>,
-* "Jonathan Han" <jh4618@nyu.edu>,"Jordan Backhus" <jb3163@nyu.edu>,
-* "Kaini Zhou" <kz528@nyu.edu>,"Maya Tal" <mmt440@nyu.edu>,
-* "Renata Kuba" <rk2739@nyu.edu>,"Xi Gao" <xg500@nyu.edu>,
-* "Xiaolong Mou" <xm425@nyu.edu>,"Yurika Mulase" <ym1233@nyu.edu>
+* "Boram Kim" <bk1560@nyu.edu>,"Chang Liu" <cl3387@nyu.edu>,
+* "Danara Sarioglu" <ds4489@nyu.edu>,"Rubin Huang" <hh1390@nyu.edu>,
+* "Hubert Uy" <hhu203@nyu.edu>,"Jessica Wilson" <jw1599@nyu.edu>,
+* "Justin Peake" <jrp505@nyu.edu>,"Karthik Patanjali" <knp275@nyu.edu>,
+* "Koen Holtkamp" <kh2212@nyu.edu>,"Namira Hafil Putri" <nhp251@nyu.edu>,
+* "Nicholas Bratton" <nrb338@nyu.edu>,"Shaun Axani" <swa242@nyu.edu>,
+* "Tanya Campbell" <tc1886@nyu.edu>,"Thea Rae" <trd282@nyu.edu>,"Yilei Zhang" <yz1184@nyu.edu>
