@@ -56,9 +56,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Kat -- [Self-portrait] (http://katsully.com/?p=6)
 * Pat -- [Hue Degree Chart] (http://obsesstheprocess.com/icm/week-1-primitives-in-processing/)
 * Yining -- [Oreo cookie] (http://www.yining1023.com/?p=5)
-* Ruudy(Xiaoyu) L -- [Customized Fibonacci Pattern] (http://www.liuruudy.com/icm-week1-assignment/)
-* Paul Hiam -- [Pipes and dots] (http://www.pshiam-projects.net/itp/?p=6)
-* Seth Kranzler -- [Fat cat] (http://www.onmydiskette.com/processing-a-raccoon/)
+* Ruudy(Xiaoyu) -- [Customized Fibonacci Pattern] (http://www.liuruudy.com/icm-week1-assignment/)
+* Paul -- [Pipes and dots] (http://www.pshiam-projects.net/itp/?p=6)
+* Seth -- [Fat cat] (http://www.onmydiskette.com/processing-a-raccoon/)
 
 ***
 ## Processing on the Web - Javascript
