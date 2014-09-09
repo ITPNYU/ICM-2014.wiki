@@ -43,7 +43,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Sam S -- how do I imbed my code into my web post from github so it can be easily copied and shared?
 * Paul H -- I had the same question as Sam. Wordpress seems to be geared towards people who don't want to write code so why would a user blog about code?
 * Marcelo -- 1. Is there a way to get predefined shapes, such as letters of the alphabet?
-* Seth -- Is there any way to draw a line or arc by specifying start conditions and length? Also, is there any way to draw lines along a curve at specified intervals
+* Seth -- Is there any way to draw a line by specifying start conditions and length? Also, is there any way to draw lines along a curve at specified intervals
 
 
 ### Add Your Homework
