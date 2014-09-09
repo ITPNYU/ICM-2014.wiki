@@ -44,6 +44,7 @@ Ashley - Is there a way to create things in a ratio sense against a background? 
 * Joseph Mango -- [triangles on triangle on ellipse on ellipse on green on green](http://jmangoitp.com/triangles-on-triangle-on-ellipse-on-ellipse-on-green-on-green/)
 * Brett Stiller -- [Down Under](http://brettstiller.xyz/?p=68)
 * Ashley Cortez -- [Hangin'](http://www.ashleyaplomb.com/?p=8)
+* Melissa Felderman -- [Kanye](http://www.feldiblog.com/?p=34)
 
 ***
 ## Processing on the Web - Javascript
