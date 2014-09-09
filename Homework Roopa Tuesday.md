@@ -8,7 +8,7 @@ Each week you must do the following:
 ### Week 2
 * READ AND WATCH:
    - Videos [5.0-6.6](http://icm.shiffman.net)
-   - Chapters 3 & 4 in [Learning Processing](http://www.learningprocessing.com)
+   - Chapters 5 & 6 in [Learning Processing](http://www.learningprocessing.com)
    - Try the examples from Learning Processing [here](https://github.com/shiffman/LearningProcessing)
 * DO:
    - Create a animated application. Start over from scratch and build something with a very simple design. Focus on the logic of variables and avoid using hard-coded values. Play with mouseX and mouseY. Start by working in pairs (according to list below). You can post together or break off and complete the assignment individually. If you are stuck, here are some ideas.
