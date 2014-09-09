@@ -16,14 +16,14 @@ Each week you must do the following:
      - Use random() to create a painting system. [Here are some examples](https://github.com/ITPNYU/ICM-2013/tree/master/examples/week2-exercises/random%20paintings).
    - Post a question below about this week's content or assignment.
 
-## Add your homework here:
+#### Add your homework here:
 * Edson & Jaclyn
 * Joanna & Supreet
 * David B. & Natalia
 * Caroline & Michael
 * David C. & AV
 
-## Post your question here:
+#### Post your question here:
 * Your name (optional) -- Your question
 
 ### Week 1
