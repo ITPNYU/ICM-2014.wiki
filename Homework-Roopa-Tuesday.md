@@ -7,9 +7,9 @@ Each week you must do the following:
 
 ### Week 2
 * READ AND WATCH:
-   - Videos [5.0-6.6](http://icm.shiffman.net)
-   - Chapters 5 & 6 in [Learning Processing](http://www.learningprocessing.com)
-   - Try the examples from Learning Processing [here](https://github.com/shiffman/LearningProcessing)
+   - Chapters 3 & 4 in [Learning Processing](http://www.learningprocessing.com): Reviews this week. Try the examples from the book [here](https://github.com/shiffman/LearningProcessing).
+   - Videos [5.0-6.6](http://icm.shiffman.net): Previews next week's content.
+
 * DO:
    - Create a animated application. Start over from scratch and build something with a very simple design. Focus on the logic of variables and avoid using hard-coded values. Play with mouseX and mouseY. Start by working in pairs (according to list below). You can post together or break off and complete the assignment individually. If you are stuck, here are some ideas.
      - Experiment with motion using a single simple shape. Can you create a randomly jittering "nervous" square? ([Here is a sample](https://github.com/ITPNYU/ICM-2013/blob/master/examples/week2-exercises/motion/nervous_square/nervous_square.pde)). A circle that spirals around the window? How could user interaction affect the shape's motion?
