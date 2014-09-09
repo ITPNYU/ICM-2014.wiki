@@ -59,6 +59,11 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ruudy(Xiaoyu) -- [Customized Fibonacci Pattern] (http://www.liuruudy.com/icm-week1-assignment/)
 * Paul -- [Pipes and dots] (http://www.pshiam-projects.net/itp/?p=6)
 * Seth -- [Fat cat] (http://www.onmydiskette.com/processing-a-raccoon/)
+* Abhishek -- 
+* Jin Woo -- 
+* Manxue -- 
+* Marcelo --
+* Sam -- 
 
 ***
 ## Processing on the Web - Javascript
