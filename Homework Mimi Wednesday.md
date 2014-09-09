@@ -49,7 +49,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Teresa
 * Tigran
 * Yang
-* Yifan -- [SUPERMAN](http://www.yifanhunyc.com/wp-content/uploads/2014/09/SUPERMAN.png)
+* Yifan -- [SUPERMAN](http://www.yifanhunyc.com/?p=28)
 * Zhen
 
 ***
