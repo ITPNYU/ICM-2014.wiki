@@ -24,6 +24,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 
 
 ## Week 2 pairs
+Create a animated application. Start over from scratch and build something with a very simple design. Focus on the logic of variables and avoid using hard-coded values. Play with mouseX and mouseY. Start by working in pairs (according to list below). You can post together or break off and complete the assignment individually
 * "Ainsley O'Connell" <aeo224@nyu.edu>,"Craig Pickard" <csp364@nyu.edu>,
 * "Daria Bojko" <drb401@nyu.edu>,"Isabel Paez" <imp252@nyu.edu>,
 * "Jacob Wasserman" <jrw458@nyu.edu>,"Joao Costa" <jmc1148@nyu.edu>,
