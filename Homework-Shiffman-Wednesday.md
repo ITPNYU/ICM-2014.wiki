@@ -41,6 +41,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Yingjie Bei -- [Moon Phases](http://www.yingjiebei.com/?p=34) -- Interesting progress for drawing graphics through typing codes. Also need to pick up the maths which has been forgotten for a long time. 
 * Sehwan Park -- [Re-generated my work](http://thinkingclay.com/index.php/1-weeks/) -- I re-generated one of my art-pieces.  I choose to describe my poster which is designed in 2005,’Typo Janchi’.
 * Soni Hahn -- [A reptile](http://www.sonihahn.com/icm/w1/) -- I tried to draw a couple of different things to get used to processing. I was really excited that I can draw with code, but I struggled a little bit with using arc(), rotate(), etc. 
+* Martin Romero -- [Skyhigh ITP] (http://www.martsromero.com/?page_id=12) -- I had a lot of fun doing the homework but this really epitomized what Shiffman said in one of his videos, "The Philosophy of Incremental (Development)(?)". Sorry I couldn't remember the last word.
 
 ***
 ## Processing on the Web - Javascript
