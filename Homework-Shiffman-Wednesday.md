@@ -32,6 +32,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Sehwan -- Cannot export my 1st week coding assignment to web for documentation, even though I did according to your directions with using Java script convert. (still trying...)
 * Sehwan -- How can we load fonts to our programming to show on screen?
 * Can you explain the difference between stroke(rgb), stroke(v1, v2, v3) and stroke（gray）? Are stroke(rgb)and stroke(v1,v2,v3) the same?
+* How can we automate generation of a shape or pattern that changes based on set increments, e.g. the size of an ellipse increased by 10 pixels each time it is redrawn by the sketch?
 
 ### Add Your Homework
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
