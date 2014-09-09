@@ -12,8 +12,8 @@ Each week you must do the following:
    - Try the examples from Learning Processing [here](https://github.com/shiffman/LearningProcessing)
 * DO:
    - Create a animated application. Start over from scratch and build something with a very simple design. Focus on the logic of variables and avoid using hard-coded values. Play with mouseX and mouseY. Start by working in pairs (according to list below). You can post together or break off and complete the assignment individually. If you are stuck, here are some ideas.
-     - Experiment with motion using a single simple shape. Can you create a randomly jittering "nervous" square? (Here is a sample). A circle that spirals around the window? How could user interaction affect the shape's motion?
-     - Use random() to create a painting system. Here are some examples.
+     - Experiment with motion using a single simple shape. Can you create a randomly jittering "nervous" square? ([Here is a sample](https://github.com/ITPNYU/ICM-2013/blob/master/examples/week2-exercises/motion/nervous_square/nervous_square.pde)). A circle that spirals around the window? How could user interaction affect the shape's motion?
+     - Use random() to create a painting system. [Here are some examples](https://github.com/ITPNYU/ICM-2013/tree/master/examples/week2-exercises/random%20paintings).
    - Post a question below about this week's content or assignment.
 
 ## Add your homework here:
