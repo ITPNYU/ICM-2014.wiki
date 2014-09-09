@@ -66,7 +66,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Abhishek --
 * Manxue Wang --[Astrology](http://www.manxuew.com/?p=5)
 * Paul --
-* Seth --
+* Seth -- [Cat] (http://www.skranzler.com/blog/2014/9/4/cat)
 
 ***
 ## Processing on the Web - Javascript
