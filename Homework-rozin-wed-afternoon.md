@@ -18,7 +18,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Justin Peake -- [Omnimalevolent Space Ogre in His Natural Habitat](http://www.justinpeake.com/ICM/wk1).
 * Shaun Axani - [My Starry Night] (http://shaunaxani.com/ICM/week1/)
 * Rubin Huang - [How Do U Draw A Mac?] (http://www.rubinhuang.com/ICMassignment/week1/week1.html)
-
+* Nick Bratton - [Bacon Machine] (http://nickbratton.com/itp/computational-media/bacon-machine-ver-1/)
 
 
 
