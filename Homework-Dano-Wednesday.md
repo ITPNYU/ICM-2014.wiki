@@ -46,7 +46,7 @@ Gabriel- I wanted to know if we could play with opacity with alpha in background
 
 Ava - I really don't get the idea of curve/bezier. For now I'm just trying random values and adjusting it with the result on canvas. I can't expect the outcome when trying to give the value. I guess I'm missing somewhere in between anchor/control point and the slant things.
 
-Jia (Jiashan) - What are some math formulas we can use in Processing to create more organic looking patterns? 
+Jia (Jiashan) - What are some math formulas we can use in Processing to create more organic looking patterns? What's the best way to create gradience?
 
 <a name="hw"></a>
 ### Add Your Homework
