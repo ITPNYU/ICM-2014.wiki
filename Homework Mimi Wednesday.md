@@ -40,7 +40,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 * Is it possible to rotate shapes around a center point, or any other specific point? (Sergio)
 
-* I there a way to have ALL distances proportionally to the sheet AFTER the sketch is done? If not what is the right method of doing it? (Oryan)
+* Is there a way to have ALL distances proportionally to the sheet AFTER the sketch is done? If not what is the right method of doing it? (Oryan)
 
 * What's the right way to post .edp/.js on the internet? (Oryan)
 
