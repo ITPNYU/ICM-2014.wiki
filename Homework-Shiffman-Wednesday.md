@@ -34,6 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Can you explain the difference between stroke(rgb), stroke(v1, v2, v3) and stroke（gray）? Are stroke(rgb)and stroke(v1,v2,v3) the same?
 * How can we automate generation of a shape or pattern that changes based on set increments, e.g. the size of an ellipse increased by 10 pixels each time it is redrawn by the sketch?
 *Same question #2, Or is there a way to put a grid with coordinates on the screen?
+* Song: How can we simultaneously scale the size of the Processing screen and any sketch elements proportionately? (i.e. making the screen x larger and making any elements x larger).
 
 ### Add Your Homework
 * Cole -- [Untitled (Self Portrait in Processing)](http://itp.coleorloff.com/untitled-self-portrait-in-processing/) -- This was fun to mess around with. Especially because seeing the code translate into graphics feels a bit like wizardry. I'm excited to start making thinks move and interact. I went for round 2 and made this guy too. [Untitled (Self Portrait in Processing 2)](http://itp.coleorloff.com/untitled-2-self-portrait-in-processing/).
