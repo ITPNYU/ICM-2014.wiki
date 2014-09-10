@@ -6,6 +6,35 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch [here](#hw). 
 4. Place a **copy** of your sketch folder in our class' [Google Drive Folder](https://drive.google.com/a/nyu.edu/?tab=mo#folders/0B8tvs6qSwn3lRlhxZTRsSGpqa0U).
 
+### Week 2
+* READ AND WATCH:
+   - Chapters 3 & 4 in [Learning Processing](http://www.learningprocessing.com): Reviews this week. Try the examples from the book [here](https://github.com/shiffman/LearningProcessing).
+   - Videos [5.0-6.6](http://icm.shiffman.net): Previews next week's content.
+
+* DO:
+   - Create a animated application. Start over from scratch and build something with a very simple design. Focus on the logic of variables and avoid using hard-coded values. Play with mouseX and mouseY. Start by working in pairs (according to list below). You can post together or break off and complete the assignment individually. If you are stuck, here are some ideas.
+     - Experiment with motion using a single simple shape. Can you create a randomly jittering "nervous" square? ([Here is a sample](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week2-variables/motion/nervous_square)). A circle that spirals around the window? How could user interaction affect the shape's motion?
+     - Use random() to create a painting system. [Here are some examples](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week2-variables/random%20paintings).
+   - Post a question below about this week's content or assignment. [Here are some examples](https://github.com/ITPNYU/ICM-2014/wiki/Examples-Questions) of how to ask or phrase questions!
+
+#### Add your homework here:
+* Brett Stiller -- 
+* Ashley Cortez -- 
+* Melissa Felderman -- 
+* Crystal Brusch -- 
+* Gabriel Andrade --
+* Andy Sahlstrom -- 
+* Francisco Ramirez --  
+* Ava Huang --  
+* Greg Housset --  
+* Jiashan Wu --
+* Hugo  --
+* Magdalena --
+* Nikolaj --
+
+#### Post your question here:
+* Your name (optional) -- Your question
+
 ## Week 1
 * SET UP:
    - [Download Processing 3.0](http://www.processing.org/download/) - Scroll down to get 3.0a3.
