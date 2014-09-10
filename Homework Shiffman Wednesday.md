@@ -25,10 +25,10 @@ A big part of learning at ITP is learning from each other. So share your work an
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
 
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
-* When I tried to pull in an image for the background an error told me that the canvas has to be the same size as the image. Can you have the program read the size of the image file and, on run, automatically make the window that size?
-* Is there a way to mouse over and find the location of a pixel? (E.g. The way it works when you do a screen grab on Mac).
-* Can you explain the radian inputs? I.e. PI, HALF_PI, etc...
-* Is there any way to create a novel shape, and then fill it in?
+* Cole: When I tried to pull in an image for the background an error told me that the canvas has to be the same size as the image. Can you have the program read the size of the image file and, on run, automatically make the window that size?
+* Cole: Is there a way to mouse over and find the location of a pixel? (E.g. The way it works when you do a screen grab on Mac).
+* Cole: Can you explain the radian inputs? I.e. PI, HALF_PI, etc...
+* Cole: Is there any way to create a novel shape, and then fill it in?
 * Sehwan -- Cannot export my 1st week coding assignment to web for documentation, even though I did according to your directions with using Java script convert. (still trying...)
 * Sehwan -- How can we load fonts to our programming to show on screen?
 * Can you explain the difference between stroke(rgb), stroke(v1, v2, v3) and stroke（gray）? Are stroke(rgb)and stroke(v1,v2,v3) the same?
@@ -38,7 +38,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Add Your Homework
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
 * Daniel Shiffman -- [Purple rainbow](http://shiffman.net/homework1/) -- add some comments about how much i liked doing this assignment.
-* Cole Orloff -- [Untitled (Self Portrait in Processing)](http://itp.coleorloff.com/untitled-self-portrait-in-processing/) -- This was fun to mess around with. Especially because seeing the code translate into graphics feels a bit like wizardry. I'm excited to start making thinks move and interact. 
+* Cole Orloff -- [Untitled (Self Portrait in Processing)](http://itp.coleorloff.com/untitled-self-portrait-in-processing/) -- This was fun to mess around with. Especially because seeing the code translate into graphics feels a bit like wizardry. I'm excited to start making thinks move and interact. I went for round 2 and made this guy too. [Untitled (Self Portrait in Processing 2)](http://itp.coleorloff.com/untitled-2-self-portrait-in-processing/).
 * Yingjie Bei -- [Moon Phases](http://www.yingjiebei.com/?p=34) -- Interesting progress for drawing graphics through typing codes. Also need to pick up the maths which has been forgotten for a long time. 
 * Sehwan Park -- [Re-generated my work](http://thinkingclay.com/index.php/1-weeks/) -- I re-generated one of my art-pieces.  I choose to describe my poster which is designed in 2005,’Typo Janchi’.
 * Soni Hahn -- [A reptile](http://www.sonihahn.com/icm/w1/) -- I tried to draw a couple of different things to get used to processing. I was really excited that I can draw with code, but I struggled a little bit with using arc(), rotate(), etc. 
