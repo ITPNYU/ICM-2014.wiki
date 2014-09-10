@@ -20,7 +20,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Rubin Huang - [How Do U Draw A Mac?] (http://www.rubinhuang.com/ICMassignment/week1/week1.html)
 * Nick Bratton - [Bacon Machine] (http://nickbratton.com/itp/computational-media/bacon-machine-ver-1/)
 * Karthik Patanjali - [Android](http://www.karthikpatanjali.com/Blogs/?p=30)
-
+* Jessica Wilson - [[self portrait 1](http://127.0.0.1:61851/)] http://www.feelsmore.com/?cat=4
 
 
 
