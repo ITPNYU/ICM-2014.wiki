@@ -17,6 +17,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Danara Sarioglu -- [The Cheshire Cat](http://www.danaras.com/ICM/Week1/).
 * Justin Peake -- [Omnimalevolent Space Ogre in His Natural Habitat](http://www.justinpeake.com/ICM/wk1).
 * Shaun Axani - [My Starry Night] (http://shaunaxani.com/ICM/week1/)
+* Rubin Huang - [How Do U Draw A Mac?] (http://www.rubinhuang.com/ICMassignment/week1/week1.html)
 
 
 
