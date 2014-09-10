@@ -45,7 +45,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Kareem
 * Luke  -- [Lights](http://www.patientnkind.com/?p=528).
 * Oryan -- [Pac-Man](http://www.oryan1.com/icm/)
-* Sergio
+* Sergio -- [Beetle](http://itp.smorad.com/2014/09/icm-01-beetle/)
 * Teresa
 * Tigran
 * Yang
