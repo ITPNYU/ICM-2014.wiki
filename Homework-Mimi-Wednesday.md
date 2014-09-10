@@ -49,7 +49,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
 * Catherine -- [Sun Down] (https://catherine-rehwinkel.squarespace.com/itp-nyu/2014/9/8/sun-down-processing-sketch-1).
 * Changyeon -- [One Strange Night](http://www.changyeonlee.com/itp/2014/9/8/icmassignment1)
-* In Young
+* In Young -- [Forest] (http://lisaisong.com/ICM-assignment-1)
 * Kareem
 * Luke  -- [Lights](http://www.patientnkind.com/?p=528).
 * Oryan -- [Pac-Man](http://www.oryan1.com/icm/)
