@@ -43,6 +43,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Is there a way to have ALL distances proportionally to the sheet AFTER the sketch is done? If not what is the right method of doing it? (Oryan)
 
 * What's the right way to post .edp/.js on the internet? (Oryan)
+* Same as Zhen, How to draw the curve?
 
 
 ### Add Your Homework
