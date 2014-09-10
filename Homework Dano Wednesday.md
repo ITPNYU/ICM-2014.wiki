@@ -63,11 +63,11 @@ Jia (Jiashan) - What are some math formulas we can use in Processing to create m
 * Greg Housset --  [Buck Teeth Sun With Shades] (http://www.madebygreg.co/first-attempt-at-processing/)
 * Jiashan Wu --  [MineSweeper] (http://itp.fromjia.com/?p=27)
 * Stream Gao -- [Staff] (http://streamgao.com/?page_id=13)
-*Hugo  --
-*Ava  --
-*Magdalena --
-*Melissa  --
-*Nikolaj --
+* Hugo  --
+* Ava  --
+* Magdalena --
+* Melissa  --
+* Nikolaj --
 
 ***
 ## Processing on the Web - Javascript
