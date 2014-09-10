@@ -45,7 +45,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 *Tommy Payne -- [Mondrian] (http://www.tommypayne.org/?p=86)
 
-* Andrew J. LeVine -- I had fun working with different 2D shapes to create a character, I can't wait to keep moving on these! :) <a href="http://ajlevine.com/itp/2014/09/10/assignment-1-a-ninja-in-processing/">Check it out</a>
+* Andrew J. LeVine -- [Night Ninja] (http://ajlevine.com/itp/2014/09/10/assignment-1-a-ninja-in-processing/) I had fun working with different 2D shapes to create a character, I can't wait to keep moving on these! :)
 
 ***
 ## Processing on the Web - Javascript
