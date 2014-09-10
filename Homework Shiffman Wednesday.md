@@ -36,19 +36,14 @@ A big part of learning at ITP is learning from each other. So share your work an
 *Same question #2, Or is there a way to put a grid with coordinates on the screen?
 
 ### Add Your Homework
-* Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
-* Daniel Shiffman -- [Purple rainbow](http://shiffman.net/homework1/) -- add some comments about how much i liked doing this assignment.
-* Cole Orloff -- [Untitled (Self Portrait in Processing)](http://itp.coleorloff.com/untitled-self-portrait-in-processing/) -- This was fun to mess around with. Especially because seeing the code translate into graphics feels a bit like wizardry. I'm excited to start making thinks move and interact. I went for round 2 and made this guy too. [Untitled (Self Portrait in Processing 2)](http://itp.coleorloff.com/untitled-2-self-portrait-in-processing/).
-* Yingjie Bei -- [Moon Phases](http://www.yingjiebei.com/?p=34) -- Interesting progress for drawing graphics through typing codes. Also need to pick up the maths which has been forgotten for a long time. 
-* Sehwan Park -- [Re-generated my work](http://thinkingclay.com/index.php/1-weeks/) -- I re-generated one of my art-pieces.  I choose to describe my poster which is designed in 2005,’Typo Janchi’.
-* Soni Hahn -- [A reptile](http://www.sonihahn.com/icm/w1/) -- I tried to draw a couple of different things to get used to processing. I was really excited that I can draw with code, but I struggled a little bit with using arc(), rotate(), etc. 
-* Martin Romero -- [Skyhigh ITP] (http://www.martsromero.com/?page_id=12) -- I had a lot of fun doing the homework but this really epitomized what Shiffman said in one of his videos, "The Philosophy of Incremental Development." I came with a plan but then had to reorganize everything.
-
-*Tommy Payne -- [Mondrian] (http://www.tommypayne.org/?p=86)
-
-* Andrew J. LeVine -- [Night Ninja] (http://ajlevine.com/itp/2014/09/10/assignment-1-a-ninja-in-processing/) I had fun working with different 2D shapes to create a character, I can't wait to keep moving on these! :)
-
-* Nick Hubbard -- [Values] (http://www.ndhubbard.com/itp/?p=16) I wanted to start exploring depictions of light within Processing, and try to play with texture.  I'm positive I did this the hard way.
+* Cole -- [Untitled (Self Portrait in Processing)](http://itp.coleorloff.com/untitled-self-portrait-in-processing/) -- This was fun to mess around with. Especially because seeing the code translate into graphics feels a bit like wizardry. I'm excited to start making thinks move and interact. I went for round 2 and made this guy too. [Untitled (Self Portrait in Processing 2)](http://itp.coleorloff.com/untitled-2-self-portrait-in-processing/).
+* Yingjie -- [Moon Phases](http://www.yingjiebei.com/?p=34) -- Interesting progress for drawing graphics through typing codes. Also need to pick up the maths which has been forgotten for a long time. 
+* Sehwan -- [Re-generated my work](http://thinkingclay.com/index.php/1-weeks/) -- I re-generated one of my art-pieces.  I choose to describe my poster which is designed in 2005,’Typo Janchi’.
+* Soni -- [A reptile](http://www.sonihahn.com/icm/w1/) -- I tried to draw a couple of different things to get used to processing. I was really excited that I can draw with code, but I struggled a little bit with using arc(), rotate(), etc. 
+* Martin -- [Skyhigh ITP] (http://www.martsromero.com/?page_id=12) -- I had a lot of fun doing the homework but this really epitomized what Shiffman said in one of his videos, "The Philosophy of Incremental Development." I came with a plan but then had to reorganize everything.
+* Tommy -- [Mondrian] (http://www.tommypayne.org/?p=86)
+* Andrew -- [Night Ninja] (http://ajlevine.com/itp/2014/09/10/assignment-1-a-ninja-in-processing/) I had fun working with different 2D shapes to create a character, I can't wait to keep moving on these! :)
+* Nick -- [Values](http://www.ndhubbard.com/itp/?p=16) I wanted to start exploring depictions of light within Processing, and try to play with texture.  I'm positive I did this the hard way.
 
 ***
 ## Processing on the Web - Javascript
