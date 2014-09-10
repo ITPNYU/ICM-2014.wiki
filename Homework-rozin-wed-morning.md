@@ -20,3 +20,4 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Daria Bojko -- [scared cat] (http://dariarosedesigns.com/icm-hw-1/)
 * Yurika Mulase -- [Pineapple Hat] (http://www.yurikamulase.com/?p=31)
 * Craig Pickard -- [Bat Signal] (http://www.craigwentdigital.com/ICM/Week 1/bat signal) & [Escher's Triangle] (http://www.craigwentdigital.com/ICM/Week 1/escher)
+* Jonathan Han –– [Framing Dissonance] (http://www.jonathanhanitp.com/framing-dissonance-week-1/)
