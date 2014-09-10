@@ -62,7 +62,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Oryan -- [Pac-Man](http://www.oryan1.com/icm/)
 * Sergio -- [Beetle](http://itp.smorad.com/2014/09/icm-01-beetle/)
 * Teresa
-* Tigran
+* Tigran [Solar System](http://itp.openthy.com/?page_id=4)
 * Yang -- [Swag](http://www.shilohyangzhao.com/icm-week-1-swag/)
 * Yifan -- [SUPERMAN](http://www.yifanhunyc.com/?p=28)
 * Zhen
