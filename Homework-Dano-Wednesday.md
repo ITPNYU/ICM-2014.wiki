@@ -44,6 +44,8 @@ Crystal - How can I create a static triangle using the theta, sin, cos features?
 
 Gabriel- I wanted to know if we could play with opacity with alpha in background colors so if at the last of the code we put background (R,G,B,alpha) we can create an atmosphere, like water?
 
+Ava - I really don't get the idea of curve/bezier. For now I'm just trying random values and adjusting it with the result on canvas. I can't expect the outcome when trying to give the value. I guess I'm missing somewhere in between anchor/control point and the slant things.
+
 <a name="hw"></a>
 ### Add Your Homework
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
