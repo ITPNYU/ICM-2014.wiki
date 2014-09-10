@@ -12,12 +12,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Videos [5.0-6.6](http://icm.shiffman.net): Previews next week's content.
 
 * DO:
-   - Create a animated application. Start over from scratch and build something with a very simple design. Focus on the logic of variables and avoid using hard-coded values. Play with mouseX and mouseY. Start by working in pairs (according to list below). You can post together or break off and complete the assignment individually. If you are stuck, here are some ideas.
-     - Experiment with motion using a single simple shape. Can you create a randomly jittering "nervous" square? ([Here is a sample](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week2-variables/motion/nervous_square)). A circle that spirals around the window? How could user interaction affect the shape's motion?
-     - Use random() to create a painting system. [Here are some examples](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week2-variables/random%20paintings).
-   - Post a question below about this week's content or assignment. [Here are some examples](https://github.com/ITPNYU/ICM-2014/wiki/Examples-Questions) of how to ask or phrase questions!
-
-####Work Shoulder To Shoulder for a While
+   -Work Shoulder To Shoulder for a While  (you can continue to work together on a single project if you choose).
 * Melissa and Joe
 * Magdalena  and  Nikolaj 
 * Andy and Crystal
@@ -25,6 +20,12 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ashley and  Brett
 * Gabriel and Francisco
 * Jiashan and Hugo 
+
+   - Create a animated application. Start over from scratch and build something with a very simple design. Focus on the logic of variables and avoid using hard-coded values. Play with mouseX and mouseY. Start by working in pairs (according to list below). You can post together or break off and complete the assignment individually. If you are stuck, here are some ideas.
+     - Experiment with motion using a single simple shape. Can you create a randomly jittering "nervous" square? ([Here is a sample](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week2-variables/motion/nervous_square)). A circle that spirals around the window? How could user interaction affect the shape's motion?
+     - Use random() to create a painting system. [Here are some examples](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week2-variables/random%20paintings).
+   - Post a question below about this week's content or assignment. [Here are some examples](https://github.com/ITPNYU/ICM-2014/wiki/Examples-Questions) of how to ask or phrase questions!
+
 
 #### Add your homework here:
 * Brett Stiller -- 
