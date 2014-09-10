@@ -14,6 +14,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 
 ---------------------------
 * Daniel Shiffman -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
+* Renata -- [lunch time] (http://www.renatakuba.com/?p=27).
 
 
 
