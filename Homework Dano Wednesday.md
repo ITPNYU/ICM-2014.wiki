@@ -56,6 +56,7 @@ Gabriel- I wanted to know if we could play with opacity with alpha in background
 * Andy Sahlstrom --  [Phases] (http://www.abstract-assembly.com/?p=8)
 * Francisco Ramirez --  [Untitled] (http://www.fracoix.com/icm/2014/9/9/1-primitives)
 * Ava Huang --  [Dr. Owl Strange] (http://www.imavahuang.com/?p=4)
+* Greg Housset --  [Buck Teeth Sun With Shades] (http://www.madebygreg.co/first-attempt-at-processing/)
 
 ***
 ## Processing on the Web - Javascript
