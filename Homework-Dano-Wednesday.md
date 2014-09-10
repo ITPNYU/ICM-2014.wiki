@@ -79,6 +79,9 @@ Ava - I really don't get the idea of curve/bezier. For now I'm just trying rando
 
 Jia (Jiashan) - What are some math formulas we can use in Processing to create more organic looking patterns? What's the best way to create gradience?
 
+Nikolaj - In what kind of professions is processing currently used? E.g. Webdesign, visual design. Any good examples out there?
+
+
 <a name="hw"></a>
 ### Add Your Homework
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
