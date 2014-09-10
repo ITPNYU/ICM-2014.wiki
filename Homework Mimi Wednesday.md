@@ -45,6 +45,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 * What's the right way to post .edp/.js on the internet? (Oryan)
 * Same as Zhen, How to draw the curve? (Yang)
 
+*How can I draw polygons with more than 4 sides?(Teresa)
+How does rotation work? Where is the axis, and how can I better control the rotation?(Teresa)
+Is there a simple way to make and edit an evenly spaced grid?(Teresa)
 
 ### Add Your Homework
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
