@@ -17,6 +17,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Renata -- [lunch time] (http://www.renatakuba.com/?p=27).
 * Jacob Riley-Wasserman [Crate: Anticipation/Uncertainty] (http://www.jacobinthe.house/projects/ICM/week1/)
 * Joao Costa -- [Brazil] (http://costajoao.com/ICM/week1/)
+* Maya Tal -- [Pikachu] (http://mayamoosh.com/projects/ICM_week1/web-export/)
 
 
 ## Week 2 pairs
