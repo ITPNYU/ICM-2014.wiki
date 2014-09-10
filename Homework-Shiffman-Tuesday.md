@@ -6,6 +6,46 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch. 
 4. Place a **copy** of your sketch folder in our class' shared dropbox folder. (Look for it in email.)
 
+## Week 2
+
+- DO: In general this week, you should work with rule-based animation, motion, and interaction.  You can choose one of the suggestions below or invent your own assignment.
+    - Experiment with motion using a single simple shape.  Create a bouncing ball or a randomly jittering "nervous" square.  Can you invent your own physics?
+    - Create an algorithmic design with simple parameters.  A good model is 10PRINT based on the [examples provided here](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week3-control/10print).  There is also a [nice discussion on the Processing forum](https://forum.processing.org/topic/challenge-processing-variations-of-10-print-chr-205-5-rnd-1-goto-10).  You can also read the [10 Print book online as a PDF](http://10print.org/).
+    - As an exercise, try making a rollover, button, or slider from scratch.  Compare your code to the [examples on github](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week3-control/Traditional%20GUI).  Moving beyond the exercise, can you invent new GUI elements beyond buttons, sliders, rollovers, etc.?
+    - Consider tying the above two together and have a GUI control your 10PRINT visualization or motion sketch.
+    - Invent your own exercise related to animation and interaction.
+
+* PREPARE FOR NEXT WEEK:
+  - [Videos 7.0-7.3](http://icm.shiffman.net/7.0/)
+  - The same material can be found in chapter 7 in Learning Processing.
+
+* ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
+
+### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
+* Your question here.
+
+### Add Your Homework
+* Will --
+* Matt G --
+* Matt R --
+* Maria --
+* Dalit --
+* Minju --
+* Louis --
+* Jingwen --
+* Melissa --
+* Ross --
+* Kat --
+* Pat --
+* Yining --
+* Rudy --
+* Sam --
+* Marcelo --
+* Abhishek --
+* Manxue Wang --
+* Paul -- 
+* Seth --
+
 ## Week 1
 * SET UP:
    - [Download Processing 3.0](http://www.processing.org/download/) - Scroll down to get 3.0a3.
