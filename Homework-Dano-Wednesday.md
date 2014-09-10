@@ -17,7 +17,14 @@ A big part of learning at ITP is learning from each other. So share your work an
      - Use random() to create a painting system. [Here are some examples](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week2-variables/random%20paintings).
    - Post a question below about this week's content or assignment. [Here are some examples](https://github.com/ITPNYU/ICM-2014/wiki/Examples-Questions) of how to ask or phrase questions!
 
-
+####Work Shoulder To Shoulder for a While
+* Melissa and Joe
+* Magdalena  and  Nikolaj 
+* Andy and Crystal
+* Ava and Greg
+* Ashley and  Brett
+* Gabriel and Francisco
+* Jiashan and Hugo 
 
 #### Add your homework here:
 * Brett Stiller -- 
