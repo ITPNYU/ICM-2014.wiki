@@ -43,7 +43,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Soni -- [A reptile](http://www.sonihahn.com/icm/w1/) -- I tried to draw a couple of different things to get used to processing. I was really excited that I can draw with code, but I struggled a little bit with using arc(), rotate(), etc. 
 * Martin -- [Skyhigh ITP] (http://www.martsromero.com/?page_id=12) -- I had a lot of fun doing the homework but this really epitomized what Shiffman said in one of his videos, "The Philosophy of Incremental Development." I came with a plan but then had to reorganize everything.
 * Tommy -- [Mondrian] (http://www.tommypayne.org/?p=86)
-* Andrew -- [Night Ninja] (http://ajlevine.com/itp/2014/09/10/assignment-1-a-ninja-in-processing/) I had fun working with different 2D shapes to create a character, I can't wait to keep moving on these! :)
+* Andrew -- [Night Ninja] (http://ajlevine.com/itp/2014/09/09/assignment-1-a-ninja-in-processing/) I had fun working with different 2D shapes to create a character, I can't wait to keep moving on these! :)
 * Nick -- [Values](http://www.ndhubbard.com/itp/?p=16) I wanted to start exploring depictions of light within Processing, and try to play with texture.  
 * Song -- [Processing Sketch 138] (http://www.songhitp.com/?p=22)
 * Xi--[line monster](http://www.ellenxiliu.com/?p=9)
