@@ -16,3 +16,4 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Daniel Shiffman -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
 * Jacob Riley-Wasseraman -- [Crate:Anticipation/Uncertainty](http://www.jacobinthe.house/projects/ICM/week1/)
 * Xiaolong Mou -- [UFC](http://xiaolongmou.com/wp-content/uploads/ICMWeek1/index.html)
+* Joao Costa -- [Brazil] (http://blog.costajoao.com/subs/icm/icm-first-assignment/)
