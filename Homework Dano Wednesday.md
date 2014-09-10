@@ -98,7 +98,7 @@ Nikolaj - In what kind of professions is processing currently used? E.g. Webdesi
 * Jiashan Wu --  [MineSweeper] (http://itp.fromjia.com/?p=27)
 * Hugo  --
 * Magdalena --
-* Nikolaj --
+* Nikolaj -- [Baby JAVA steps] (http://nikolajpetersen.com/?page_id=2)
 * Stream Gao -- [Staff] (http://streamgao.com/?page_id=13)
 
 ***
