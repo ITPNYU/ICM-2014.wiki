@@ -45,6 +45,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 *Tommy Payne -- [Mondrian] (http://www.tommypayne.org/?p=86)
 
+* Andrew J. LeVine -- I had fun working with different 2D shapes to create a character, I can't wait to keep moving on these! :) <a href="http://ajlevine.com/itp/2014/09/10/assignment-1-a-ninja-in-processing/">Check it out</a>
+
 ***
 ## Processing on the Web - Javascript
    * JavaScript mode in Processing is a nice magic trick that allows you to run a Processing sketch in a web browser. However, there are lots of reasons why it may not work from obvious ones like _no third party libraries_ to less obvious ones like _no functions with the same name as a variable_.  To make matters worse, some of Processing's 2.0 API is not implemented for JS.  Use JavaScript mode cautiously and don't let it get in the way of the important stuff like just making what you want to make. [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
