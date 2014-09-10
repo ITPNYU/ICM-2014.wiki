@@ -46,6 +46,8 @@ Gabriel- I wanted to know if we could play with opacity with alpha in background
 
 Ava - I really don't get the idea of curve/bezier. For now I'm just trying random values and adjusting it with the result on canvas. I can't expect the outcome when trying to give the value. I guess I'm missing somewhere in between anchor/control point and the slant things.
 
+Jia (Jiashan) - What are some math formulas we can use in Processing to create more organic looking patterns? 
+
 <a name="hw"></a>
 ### Add Your Homework
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
@@ -59,6 +61,7 @@ Ava - I really don't get the idea of curve/bezier. For now I'm just trying rando
 * Francisco Ramirez --  [Untitled] (http://www.fracoix.com/icm/2014/9/9/1-primitives)
 * Ava Huang --  [Dr. Owl Strange] (http://www.imavahuang.com/?p=4)
 * Greg Housset --  [Buck Teeth Sun With Shades] (http://www.madebygreg.co/first-attempt-at-processing/)
+* Jiashan Wu --  [MineSweeper] (http://itp.fromjia.com/?p=27)
 
 ***
 ## Processing on the Web - Javascript
