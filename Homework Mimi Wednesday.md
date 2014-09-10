@@ -34,10 +34,11 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
 * how can I make the line I draw appear on the screen one by one instead of all at once? (Luke)
 
-
 * Is it possible (or maybe totally unnecessary) to have a pixel location grid overlay so that pixel locations are more concrete/guessable? (Catherine)
 
 * How to draw a curve I want? (Zhen)
+
+* Is it possible to rotate shapes around a center point, or any other specific point? (Sergio)
 
 ### Add Your Homework
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
