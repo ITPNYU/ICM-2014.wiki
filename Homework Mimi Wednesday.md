@@ -6,6 +6,36 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch. 
 4. Place a **copy** of your sketch folder in our class' shared dropbox folder. (Look for it in email.)
 
+## Week 2
+* DO
+   - Create a animated application that moves and changes over time. 
+   - Make it interactive with mouseX and mouseY. Try dist().
+   - Play with random()
+
+* READ & WATCH
+   - Chapters 3-4 from Learning Processing.
+   - Chapters 4-5 from Getting Started with Processing
+   - [WATCH VIDEOS 5.0-6.6](http://icm.shiffman.net/)
+
+* ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
+
+### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
+
+### Add Your Homework
+* Your Name -- [Link Here](http://itp.nyu.edu/~dts204/icm2011/week1/).
+* Catherine 
+* Changyeon 
+* In Young 
+* Luke  
+* Lutfiadi
+* Oryan 
+* Sergio 
+* Teresa 
+* Tigran 
+* Shiloh 
+* Yifan 
+* Zhen
+
 ## Week 1
 * SET UP:
    - [Download Processing 3.0](http://www.processing.org/download/) - Scroll down to get 3.0a3.
