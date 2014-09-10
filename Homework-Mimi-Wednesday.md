@@ -82,6 +82,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * How to figure out the right way to rotate? (Tigran)
 * How to achieve gradients? (Tigran)
 
+* How do I offset shapes?
+
 ### Add Your Homework
 * Your Name -- [A Red Square](http://itp.nyu.edu/~dts204/icm2011/week1/).
 * Catherine -- [Sun Down] (https://catherine-rehwinkel.squarespace.com/itp-nyu/2014/9/8/sun-down-processing-sketch-1).
