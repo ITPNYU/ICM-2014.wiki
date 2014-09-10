@@ -49,6 +49,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Xi--[line monster](http://www.ellenxiliu.com/?p=9)
 * Marc -- [Jazzper](https://marcabbey.squarespace.com/blog/2014/9/9/jazzper)
 * Rebecca -- [Pizza Pizza](http://www.peachriot.com/pizza-pizza/) I had a lot of fun with this assignment, though arc() is still incredibly confusing to me. Also found visualizing the coordinate system and placement was a bit difficult for my brain, maybe will take some better planning next time.
+* Upasana -- 
+* Binyao --
 
 ***
 ## Processing on the Web - Javascript
