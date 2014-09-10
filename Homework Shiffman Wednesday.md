@@ -47,6 +47,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Nick -- [Values](http://www.ndhubbard.com/itp/?p=16) I wanted to start exploring depictions of light within Processing, and try to play with texture.  
 * Song -- [Processing Sketch 138] (http://www.songhitp.com/?p=22)
 * Xi--[line monster](http://www.ellenxiliu.com/?p=9)
+* Marc -- [Jazzper](https://marcabbey.squarespace.com/blog/2014/9/9/jazzper)
 
 ***
 ## Processing on the Web - Javascript
