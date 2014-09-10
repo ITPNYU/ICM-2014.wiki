@@ -44,6 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Tommy -- [Mondrian] (http://www.tommypayne.org/?p=86)
 * Andrew -- [Night Ninja] (http://ajlevine.com/itp/2014/09/10/assignment-1-a-ninja-in-processing/) I had fun working with different 2D shapes to create a character, I can't wait to keep moving on these! :)
 * Nick -- [Values](http://www.ndhubbard.com/itp/?p=16) I wanted to start exploring depictions of light within Processing, and try to play with texture.  
+* Song -- [Processing Sketch 138] (http://www.songhitp.com/?p=22)
 
 ***
 ## Processing on the Web - Javascript
