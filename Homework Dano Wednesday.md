@@ -104,7 +104,7 @@ Nikolaj - In what kind of professions is processing currently used? E.g. Webdesi
 * Ava Huang --  [Dr. Owl Strange] (http://www.imavahuang.com/?p=4)
 * Greg Housset --  [Buck Teeth Sun With Shades] (http://www.madebygreg.co/first-attempt-at-processing/)
 * Jiashan Wu --  [MineSweeper] (http://itp.fromjia.com/?p=27)
-* Hugo  -- [The nervous bowling man] http://hugoluc.com/?p=1
+* Hugo  -- [The nervous bowling man] (http://hugoluc.com/?p=1)
 * Magdalena --[Picasso Lego ] (http://www.magdalenakovarik-itp.com/?page_id=17)
 * Nikolaj -- [Baby JAVA steps] (http://nikolajpetersen.com/?page_id=2)
 * Stream Gao -- [Staff] (http://streamgao.com/?page_id=13)
