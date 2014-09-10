@@ -57,7 +57,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Sergio -- [Beetle](http://itp.smorad.com/2014/09/icm-01-beetle/)
 * Teresa
 * Tigran
-* Yang -- [Swag](http://www.shilohyangzhao.com/icm-week-1-swag/‎)
+* Yang -- [Swag](http://www.shilohyangzhao.com/icm-week-1-swag/)
 * Yifan -- [SUPERMAN](http://www.yifanhunyc.com/?p=28)
 * Zhen
 
