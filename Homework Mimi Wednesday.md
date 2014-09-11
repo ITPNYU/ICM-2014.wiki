@@ -13,13 +13,14 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Play with random()
 
 * READ & WATCH
-   - Chapters 3-4 from Learning Processing.
-   - Chapters 4-5 from Getting Started with Processing
+   - Chapter 5 from Learning Processing.
    - [WATCH VIDEOS 5.0-6.6](http://icm.shiffman.net/)
-
+   - [RUN + REVIEW EXAMPLES](https://github.com/shiffman/LearningProcessing/tree/master/chp05_conditionals)
+   
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
 
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
+* Name: Question
 
 ### Add Your Homework
 * Your Name -- [Link Here](http://itp.nyu.edu/~dts204/icm2011/week1/).
