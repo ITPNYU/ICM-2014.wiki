@@ -8,12 +8,12 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## Week 2
 * DO: Create a animated application. You could build off of your first week's assignment or start over from scratch and build something with a very simple design.  In general though I would suggest simplifying what you are drawing so you can focus on the dynamic elements.  Focus on the logic of variables and avoid using hard-coded values. Play with mouseX and mouseY.  Here are some ideas if you are feeling stuck.
-     * Experiment with motion using a single simple shape. Can you create a randomly jittering "nervous" square? ([Here is a sample](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week2-variables/motion/nervous_square)). A circle that spirals around the window?  How could user interaction affect the shape's motion?
-    * Use [random()](http://processing.org/reference/random_.html) to create a painting system.  [Here are some examples](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week2-variables/random%20paintings).  
+  * Experiment with motion using a single simple shape. Can you create a randomly jittering "nervous" square? ([Here is a sample](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week2-variables/motion/nervous_square)). A circle that spirals around the window?  How could user interaction affect the shape's motion?
+  * Use [random()](http://processing.org/reference/random_.html) to create a painting system.  [Here are some examples](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week2-variables/random%20paintings).  
 
 * PREPARE FOR NEXT WEEK
   * [Videos 5.0-6.6](http://icm.shiffman.net/5.0/) cover conditionals and loops in Processing.
-  - The same material can be found in chapters 5-6 in Learning Processing.
+  * The same material can be found in chapters 5-6 in Learning Processing.
 
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
 
