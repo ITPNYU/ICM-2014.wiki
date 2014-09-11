@@ -95,7 +95,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Sergio -- [Beetle](http://itp.smorad.com/2014/09/icm-01-beetle/)
 * Teresa -- [Ursa Minor](http://flourlamb.tumblr.com/post/97168225737/first-sketch-in-processing-ursa-minor)
 * Tigran [Solar System](http://itp.openthy.com/?page_id=4)
-* Shiloh -- [Swag](http://www.shilohyangzhao.com/icm-week-1-swag/)
+* Shiloh -- [Swag](http://www.shilohyangzhao.com/icm/week1/)
 * Yifan -- [SUPERMAN](http://www.yifanhunyc.com/?p=28)
 * Zhen
 
