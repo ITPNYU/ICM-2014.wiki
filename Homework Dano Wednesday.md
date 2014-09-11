@@ -110,7 +110,7 @@ Nikolaj - In what kind of professions is processing currently used? E.g. Webdesi
 * Stream Gao -- [Staff] (http://streamgao.com/?page_id=13)
 * Xiaolong Mou -- [UFC](http://xiaolongmou.com/icm-week-1/).
 ***
-## Processing on the Web - Javascript
+### Processing on the Web - Javascript
    * JavaScript mode in Processing is a nice magic trick that allows you to run a Processing sketch in a web browser. However, there are lots of reasons why it may not work from obvious ones like _no third party libraries_ to less obvious ones like _no functions with the same name as a variable_.  To make matters worse, some of Processing's 2.0 API is not implemented for JS.  Use JavaScript mode cautiously and don't let it get in the way of the important stuff like just making what you want to make. [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
    * Just to make things even more confusing, we are also teaching something at ITP called [p5.js](http://p5js.org/).  If you take Commlab: Network Media, you'll encounter this. p5.js is a JavaScript library that starts with the original goal of Processing, to make coding accessible for artists, designers, educators, and beginners, and reinterprets this for today’s web.  p5.js is a framework you want to use if you want to write your code natively in JS whereas processing.js is something that will translate your code behind the scenes for you.
 <a name="js"></a>
