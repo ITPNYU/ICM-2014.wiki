@@ -28,7 +28,6 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Changyeon 
 * In Young 
 * Luke  
-* Lutfiadi
 * Oryan 
 * Sergio 
 * Teresa 
