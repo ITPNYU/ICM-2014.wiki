@@ -97,7 +97,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Tigran [Solar System](http://itp.openthy.com/?page_id=4)
 * Shiloh -- [Swag](http://www.shilohyangzhao.com/icm/week1/)
 * Yifan -- [SUPERMAN](http://www.yifanhunyc.com/?p=28)
-* Zhen
+* Zhen -- [Simpson](http://www.kathsome.com/itp2014/files/icm/week1/)
 
 ***
 ## Processing on the Web - Javascript
