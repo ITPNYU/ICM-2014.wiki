@@ -32,7 +32,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Sergio 
 * Teresa 
 * Tigran 
-* Shiloh 
+* Shiloh -- [RunningMan]http://www.shilohyangzhao.com/icm/week2/
 * Yifan 
 * Zhen
 
