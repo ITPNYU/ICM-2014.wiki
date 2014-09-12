@@ -21,6 +21,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 * Nick Bratton - [Bacon Machine] (http://nickbratton.com/itp/computational-media/bacon-machine-ver-1/)
 * Karthik Patanjali - [Android](http://www.karthikpatanjali.com/Blogs/ICM/week1/)
 * Jessica Wilson - [[self portrait 1](http://127.0.0.1:61851/)] http://www.feelsmore.com/?cat=4
+* Boram Kim - [Go High](http://www.openprocessing.org/sketch/160159)
 
 
 
