@@ -104,7 +104,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ruudy(Xiaoyu) L -- [Customized Fibonacci Pattern] (http://www.liuruudy.com/icm-week1-assignment/)
 * Sam Sadtler -- [Radial Curves] (http://www.itp-sadtler.com/screen-drawings-in-processing/)
 * Marcelo Cespedes -- [ITP Logo] (http://www.marcesp.com/?p=8)
-* Abhishek --
+* Abhishek -- [Hello Sampras](http://shek.it/post/97346026762/hello-world-hello-sampras)
 * Manxue Wang --[Astrology](http://www.manxuew.com/?p=5)
 * Paul -- [tubes] (http://www.pshiam-projects.net/itp/?p=6)
 * Seth -- [Cat] (http://www.skranzler.com/blog/2014/9/4/cat)
