@@ -18,7 +18,7 @@ Each week you must do the following:
 
 #### Add your homework here:
 * Edson & Jaclyn
-* Joanna & Supreet
+* Supreet
 * Joanna- "Day/Night"- http://www.iamjoanna.com/blog/?p=33
 * David B. & Natalia
 * Caroline & Michael
