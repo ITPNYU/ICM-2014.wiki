@@ -23,6 +23,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
 * Your question here.
+* Ross -- Is there a way to get Processing to "ignore" shapes that are being generated outside its field of reference? Also, is it possible to pipe together processing sketches and python scripts?
 
 ### Add Your Homework
 * Will --
@@ -34,7 +35,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Louis --
 * Jingwen --
 * Melissa --
-* Ross --
+* Ross -- [Primitive Fractal, Part II](http://www.thehypertext.com/2014/09/14/primitive-fractal-part-ii/)
 * Kat --
 * Pat --
 * Yining --
