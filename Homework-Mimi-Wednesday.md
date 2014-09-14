@@ -21,6 +21,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
 * Name: Question
+* Oryan: Since random allows use of one parameter and color has three (RGB), is there a way to random colors in one row of code? 
 
 ### Add Your Homework
 * Your Name -- [Link Here](http://itp.nyu.edu/~dts204/icm2011/week1/).
