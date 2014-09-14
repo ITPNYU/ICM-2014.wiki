@@ -28,7 +28,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 
 #### Add your homework here:
-* Brett Stiller -- 
+* Brett Stiller -- [Diamante](http://www.brettstiller.xyz/ICM/Week2/)
 * Ashley Cortez -- 
 * Melissa Felderman -- 
 * Crystal Brusch -- 
