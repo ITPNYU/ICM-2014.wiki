@@ -32,7 +32,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Matt R --
 * Maria --
 * Dalit --
-* Minju -- [Coaster Animation] (http://mjviviana.com/icm/81)
+* Minju -- [Multiple Coasters] (http://mjviviana.com/icm/81)
 * Louis --
 * Jingwen --
 * Melissa --
