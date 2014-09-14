@@ -44,6 +44,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Post your question here:
 * Your name (optional) -- Your question
+* Brett - How can you restrict randomization, so that say, only shades of Blue are used?
+          How would you mobilize an entire shape made from different components?
 
 ## Week 1
 * SET UP:
