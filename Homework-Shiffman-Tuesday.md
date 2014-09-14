@@ -24,6 +24,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
 * Your question here.
 * Ross -- Is there a way to get Processing to "ignore" shapes that are being generated outside its field of reference? Also, is it possible to pipe together processing sketches and python scripts?
+* Minju -- I wanted to make new coaster when I click the window but I couldn't. I made them but they disappeared as soon as I released mouse. How can I add new coaster when user click the window?
 
 ### Add Your Homework
 * Will --
@@ -31,7 +32,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Matt R --
 * Maria --
 * Dalit --
-* Minju --
+* Minju -- [Coaster Animation] (http://mjviviana.com/icm/81)
 * Louis --
 * Jingwen --
 * Melissa --
