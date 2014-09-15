@@ -45,7 +45,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Rudy --
 * Sam --
 * Marcelo --
-* Abhishek --
+* Abhishek -- [Bubble Painter] (http://shek.it/post/97546484832/bubbles)
 * Manxue Wang --
 * Paul -- 
 * Seth --
