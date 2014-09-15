@@ -30,3 +30,5 @@ Create a animated application. Start over from scratch and build something with 
 * "Kaini Zhou" <kz528@nyu.edu>,"Maya Tal" <mmt440@nyu.edu>,
 * "Renata Kuba" <rk2739@nyu.edu>,"Stream Gao" <xg500@nyu.edu>,
 * "Xiaolong Mou" <xm425@nyu.edu>,"Yurika Mulase" <ym1233@nyu.edu>
+
+• Renata Kuba -- [Fireworks] (http://renatakuba.com/ICM/web-export/)
