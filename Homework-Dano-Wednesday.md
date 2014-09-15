@@ -46,6 +46,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Your name (optional) -- Your question
 * Brett - How can you restrict randomization, so that say, only shades of Blue are used?
           How would you mobilize an entire shape made from different components?
+* Ashley - In "Learning Processing" Shiffman talk about changing a float to an int (in regards to random), what does this actually do? Is one just moving at a more clearly defined path? (one that can contain locations with decimal points?) What would be an example of a time when something like this becomes necessary to use?
 
 ## Week 1
 * SET UP:
