@@ -30,7 +30,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jingwen -- What's the best way to add rotation to a shape that is drew with rotation?
 
 ### Add Your Homework
-* Will --
+* Will -- [Surface Tension] (http://www.willjfield.com/?p=87)
 * Matt G --
 * Matt R -- [Symmetrical Variations] (http://www.itp-mromein.com/?p=46)
 * Maria --
@@ -47,7 +47,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Sam --
 * Marcelo --
 * Abhishek -- [Bubble Painter] (http://shek.it/post/97546484832/bubbles)
-* Manxue Wang --
+* Manxue Wang -- 
 * Paul -- 
 * Seth --
 
