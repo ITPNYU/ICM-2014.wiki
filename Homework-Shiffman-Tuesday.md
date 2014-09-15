@@ -26,6 +26,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ross -- Is there a way to get Processing to "ignore" shapes that are being generated outside its field of reference? Also, is it possible to pipe together processing sketches and python scripts?
 * Minju -- I wanted to make new coaster when I click the window but I couldn't. I made them but they disappeared as soon as I released mouse. How can I add new coaster when user click the window?
 * Matt R. -- What's the best way to use Arrays and ArrayLists w/ Classes?
+* Abhishek -- While trying to generate a random fill with random alpha values, for some reason nothing shows up. I used float a = random(0,1) to get a random alpha value and fill(r,g,b,a) to set the fill. If I remove alpha however it starts to work. 
 
 ### Add Your Homework
 * Will --
