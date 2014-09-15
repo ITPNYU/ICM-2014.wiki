@@ -27,6 +27,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Minju -- I wanted to make new coaster when I click the window but I couldn't. I made them but they disappeared as soon as I released mouse. How can I add new coaster when user click the window?
 * Matt R. -- What's the best way to use Arrays and ArrayLists w/ Classes?
 * Abhishek -- While trying to generate a random fill with random alpha values, for some reason nothing shows up. I used float a = random(0,1) to get a random alpha value and fill(r,g,b,a) to set the fill. If I remove alpha however it starts to work. 
+* Jingwen -- What's the best way to add rotation to a shape that is drew with rotation?
 
 ### Add Your Homework
 * Will --
@@ -36,7 +37,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Dalit --
 * Minju -- [Multiple Coasters] (http://mjviviana.com/icm/81)
 * Louis --
-* Jingwen --
+* Jingwen -- [Rotating Triangles] (http://www.jingwenzhu.com/2014/09/icm-week2-assignment/)
 * Melissa --
 * Ross -- [Primitive Fractal, Part II](http://www.thehypertext.com/2014/09/14/primitive-fractal-part-ii/)
 * Kat --
