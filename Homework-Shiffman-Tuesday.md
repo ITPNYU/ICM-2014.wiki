@@ -31,7 +31,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Add Your Homework
 * Will --
 * Matt G --
-* Matt R --
+* Matt R -- [Symmetrical Variations] (http://www.itp-mromein.com/?p=46)
 * Maria --
 * Dalit --
 * Minju -- [Multiple Coasters] (http://mjviviana.com/icm/81)
