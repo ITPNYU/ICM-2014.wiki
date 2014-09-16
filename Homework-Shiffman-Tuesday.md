@@ -32,6 +32,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Louis -- What other data structures are built into Processing? Can we talk a bit about what the best time to use each one would be?
 * Marce -- Is there a simple way to export it and share on a website? I tried many times and it doesn't work
 * Melissa -- At first I tried to figure out how to transform specific shapes into another using slider, but it was too challenging because original shapes were made of more than two shapes. Is there any function to group multiple shapes and make them into one single image(object)?
+* Ruudy -- 1, Why I got an incorrect framerate when I run my program in Javascript mode? 2, Is there a way to add glow effects without heavily affecting the performance? Filter(Blur) is too expensive to use in real-time circumstances.
   
 ### Add Your Homework
 * Will -- [Surface Tension] (http://www.willjfield.com/?p=87)
