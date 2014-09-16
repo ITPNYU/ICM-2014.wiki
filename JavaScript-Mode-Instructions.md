@@ -72,7 +72,7 @@ Once this is completed you can move onto step 4 and upload the three files to th
     - Danny, Wednesday [Morning Section Homework](https://github.com/ITPNYU/ICM-2014/wiki/Homework-Rozin-Wed_Morning) [Afternoon Section Homework](https://github.com/ITPNYU/ICM-2014/wiki/Homework-Rozin-Wed-afternoon)
     - Dano, [Tuesday Homework](https://github.com/ITPNYU/ICM-2014/wiki/Homework-Dano-Tuesday), 
     - Mimi, [Wednesday Homework](https://github.com/ITPNYU/ICM-2014/wiki/Homework-Mimi-Wednesday)
-    - Roopa, [Wednesday Homework](https://github.com/ITPNYU/ICM-2014/wiki/Homework-Roopa-Wednesday)
+    - Roopa, [Tuesday Homework](https://github.com/ITPNYU/ICM-2014/wiki/Homework-Roopa-Tuesday)
     - Shiffman, [Tuesday Homework](https://github.com/ITPNYU/ICM-2014/wiki/Homework-Shiffman-Tuesday), [Wednesday Homework](https://github.com/ITPNYU/ICM-2014/wiki/Homework-Shiffman-Wednesday)
 
 Edit the page, entering the URL path of the applet we just made, the format is:
