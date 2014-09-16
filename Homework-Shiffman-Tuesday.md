@@ -62,7 +62,7 @@ ________________
 * Jingwen -- [Rotating Triangles] (http://www.jingwenzhu.com/2014/09/icm-week2-assignment/)
 * Melissa -- [Happy Aliens] (http://www.jinumeli.com/?p=86), [Random Woven] (http://www.jinumeli.com/?p=141)
 * Ross -- [Primitive Fractal, Part II](http://www.thehypertext.com/2014/09/14/primitive-fractal-part-ii/)
-* Kat --
+* Kat -- [Mr. Star] (http://katsully.com/wp-admin/post.php?post=41&action=edit&message=6)
 * Pat -- [Recursion & Chance] (http://obsesstheprocess.com/icm/week-2-interaction-recursion-chance/)
 * Yining --
 * Ruudy -- http://www.liuruudy.com/category/f14/icm/
