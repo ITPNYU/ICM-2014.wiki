@@ -35,7 +35,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ruudy -- 1, Why I got an incorrect framerate when I run my program in Javascript mode? 2, Is there a way to add glow effects without heavily affecting the performance? Filter(Blur) is too expensive to use in real-time circumstances.
 * Pat -- What are some limitations / quirks we should take note of when using p5.js?
 * Dalit -- How can objects be "flipped" when they get to the end of the screen (example: a fish in a fishtank)?
-* Paul -- Are there limitations to random() and there other ways to achieve a similar effect?
+* Paul -- Are there limitations to random() and are there other ways to achieve a similar effect? In my sketch, 'randomly' placed circles congregate around the x and y axies, probably an coding error but one suggestion I got was not to trust random.
 * Kat -- Can we go over the relationship between rotation an translation in further depth?
 * Abhishek -- How do you subtract a shape from another shape - similar to "minus front" in Illustrator. For example, How will I make the border of a Picture Frame(like below) that is transparent in the center? 
 * Sam -- Working with video and facial recognition is very taxing on my computer, what are some techniques in terms of coding to reduce the amount of memory required to run these type and other programs?
