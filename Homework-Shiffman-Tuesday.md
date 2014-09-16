@@ -39,7 +39,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Will -- [Surface Tension] (http://www.willjfield.com/?p=87)
 * Matt G --
 * Matt R -- [Symmetrical Variations] (http://www.itp-mromein.com/?p=46)
-* Maria --
+* Maria -- [Flower in Motion] (http://www.mariafangitp.com/2014/09/icm-w2-in-motion/)
 * Dalit --
 * Minju -- [Multiple Coasters] (http://mjviviana.com/icm/81)
 * Louis -- [Orbiting Constellations] (http://www.louisminsky.com/?q=blog/computational-media/homework2)
