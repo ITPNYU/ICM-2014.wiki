@@ -46,7 +46,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Add Your Homework
 * Will -- [Surface Tension] (http://www.willjfield.com/?p=87)
-* Matt G --
+* Matt G --[Slinky] (http://www.mattgoral-itp.com/?p=21)
 * Matt R -- [Symmetrical Variations] (http://www.itp-mromein.com/?p=46)
 * Maria -- [Flower in Motion] (http://www.mariafangitp.com/2014/09/icm-w2-in-motion/)
 * Dalit -- [Stop the Fish] (http://www.onmydiskette.com/stop-the-fish/)
