@@ -6,6 +6,44 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch. 
 4. Place a **copy** of your sketch folder in our class' shared dropbox folder. (Look for it in email.)
 
+## Week 3
+
+- DO: In general this week, you should feel free to design your own assignment taking a step forward with your work with Processing.  If you are following the fundamentals of programming steps then this week it's time to work with functions.  The goal over the next couple weeks is to practice organizing your code into modular and reusable parts.  If you are experienced with object-oriented programming, you might just start by creating a program with classes.  However, if this is new to you it's often a good idea to just start by playing with functions.  Some exercise ideas for you to pick from:
+    - Take a previous assignment with code in `setup()` and `draw()` and break everything out into separate function.
+    - Take the idea for a design and break it out into its own function.   Add parameters to the function so the design can be drawn differently based on the selected parameters. Draw three or more instances of the design on the screen to show the differences possible by changing the parameters.  [Here is the Robot example referred to in class](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week4-functions/modularize_drawing)
+    - Create a design from a recursive function.  How could you animate or change this design over time?  Can you make it interactive or have it controlled by `noise()`?  [Here are some samples as demonstrated in class](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week4-functions/recursion).
+
+* PREPARE FOR NEXT WEEK:
+  - [Videos 8.0-8.7](http://icm.shiffman.net/8.0/)
+  - The same material can be found in chapter 8 in Learning Processing.
+
+* ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
+
+### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
+* Your question here.
+
+### Add Your Homework
+* Will --
+* Matt G --
+* Matt R --
+* Maria --
+* Dalit --
+* Minju --
+* Louis --
+* Jingwen --
+* Melissa --
+* Ross --
+* Kat --
+* Pat --
+* Yining --
+* Ruudy --
+* Sam --
+* Marcelo --
+* Abhishek --
+* Manxue -- 
+* Paul --
+* Seth -- 
+
 ## Week 2
 
 - DO: In general this week, you should work with rule-based animation, motion, and interaction.  You can choose one of the suggestions below or invent your own assignment.
