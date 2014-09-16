@@ -41,6 +41,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Seth -- Can you discuss using the vectors, particularly vectors and 2D arrays? There seems to be a variety of ways to implement them.
 * Abhishek -- How is height different from displayHeight?
 * Yining -- I'm trying to draw another bouncing bubble after the last bubble is stuck in a smaller rectangle. I tried many ways, but they didn't work out. How should I think the logic of this problem?
+* Abhishek - Can you explain bezierVertex()
 
 
 ### Add Your Homework
