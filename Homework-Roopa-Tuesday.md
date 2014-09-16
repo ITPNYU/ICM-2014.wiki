@@ -19,7 +19,7 @@ Each week you must do the following:
 #### Add your homework here:
 * Edson & Jaclyn - [Edson](https://medium.com/@edsonsoares/strobe-ball-an-animation-w-processing-39a72a034838) ; [Jaclyn] (http://www.jaclynwickham.com/?p=127) 
 * Supreet & Joanna - http://www.iamjoanna.com/blog/?p=33
-* David B. & Natalia - [Natalia] (http://nataliasicmbabysteps.tumblr.com/post/97620017488/week-2-assignment-so-they-idea-david-and-i-got); [David] (https://plus.google.com/photos/107388563591677104970/albums/6057065451507031233)
+* David B. & Natalia - [Natalia] (http://nataliasicmbabysteps.tumblr.com/post/97620017488/week-2-assignment-so-they-idea-david-and-i-got); [David] (https://plus.google.com/photos/107388563591677104970/albums/6057065451507031233?sort=4)
 * Caroline & Michael - Caroline's blog post (http://www.crispythought.com/icm-animation/)
 * David C. & AV - [David's Blog Post](http://www.davidcihelna.com/fall2014/solar_system/){Asks for password, I'm trying to fix that} & [AV's Blog post] (http://kimsehyun.kr/2012/itp/solar-system-processing-case-study/)
 
