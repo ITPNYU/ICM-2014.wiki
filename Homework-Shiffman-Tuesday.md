@@ -47,7 +47,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Kat --
 * Pat -- [Recursion & Chance] (http://obsesstheprocess.com/icm/week-2-interaction-recursion-chance/)
 * Yining --
-* Rudy --
+* Ruudy -- http://www.liuruudy.com/category/f14/icm/
 * Sam --
 * Marcelo -- [The Bouncer](http://www.marcesp.com/icm-homework-week-2-the-bouncer/)
 * Abhishek -- [Bubble Painter] (http://shek.it/post/97546484832/bubbles)
