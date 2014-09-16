@@ -17,7 +17,7 @@ Each week you must do the following:
    - Post a question below about this week's content or assignment. [Here are some examples](https://github.com/ITPNYU/ICM-2014/wiki/Examples-Questions) of how to ask or phrase questions!
 
 #### Add your homework here:
-* Edson & Jaclyn
+* Edson & Jaclyn - [Edson](https://medium.com/@edsonsoares/strobe-ball-an-animation-w-processing-39a72a034838) ; 
 * Supreet & Joanna - http://www.iamjoanna.com/blog/?p=33
 * David B. & Natalia
 * Caroline & Michael
@@ -27,6 +27,7 @@ Each week you must do the following:
 * AV -- When I exported from processing to javascript for embedding it into web, the output's quality is changed to bad quality. Performance is also going bad (ex. framedrop..). I want to know why and how I improve quality when I upload it into web. 
 * Joanna -- is there a simple way to make a stationary object rotate around its center (without using trigonometry)?
 * Supreet -- how to make an object move across the screen diagonally? 
+* Edson -- How to put boundaries on diferent "if" funcionts (such as increasing size and speed) and avoid the shape to escape the screen?
 * Your name (optional) -- Your question
 
 ### Week 1
