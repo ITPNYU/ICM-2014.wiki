@@ -50,7 +50,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Marcelo --
 * Abhishek -- [Bubble Painter] (http://shek.it/post/97546484832/bubbles)
 * Manxue Wang -- 
-* Paul -- 
+* Paul -- [simple driving] (http://pshiam-projects.net/ICM/wk2/) | [color w/ arrows] (https://www.dropbox.com/home/icm2014-shiffman-tues/week2_homework/Paul%20Hiam)
 * Seth --
 
 ## Week 1
