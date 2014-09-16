@@ -24,6 +24,7 @@ Each week you must do the following:
 * David C. & AV
 
 #### Post your question here:
+* AV -- When I exported from processing to javascript for embedding it into web, the output's quality is changed to bad quality. Performance is also going bad (ex. framedrop..). I want to know why and how I improve quality when I upload it into web. 
 * Your name (optional) -- Your question
 
 ### Week 1
