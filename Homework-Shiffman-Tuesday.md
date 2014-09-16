@@ -45,7 +45,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Melissa -- [Happy Aliens] (http://www.jinumeli.com/?p=86), [Random Woven] (http://www.jinumeli.com/?p=141)
 * Ross -- [Primitive Fractal, Part II](http://www.thehypertext.com/2014/09/14/primitive-fractal-part-ii/)
 * Kat --
-* Pat --
+* Pat -- [Recursion & Chance] (http://obsesstheprocess.com/icm/week-2-interaction-recursion-chance/)
 * Yining --
 * Rudy --
 * Sam --
