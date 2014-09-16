@@ -48,6 +48,8 @@ ________________
 | |__________| |
 ________________
 
+* Abhishek -- How is height different from displayHeight?
+
 
 ### Add Your Homework
 * Will -- [Surface Tension] (http://www.willjfield.com/?p=87)
