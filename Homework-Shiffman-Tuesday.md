@@ -31,7 +31,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Will -- I have an animation that is driven by a counter but a new animation can't be started until the first one ends. In this situation, I don't see what the best way is to work around this. Can I get a new animation to begin before the previous one has ended if they're both being driven by the same counter?
 * Louis -- What other data structures are built into Processing? Can we talk a bit about what the best time to use each one would be?
 * Marce -- Is there a simple way to export it and share on a website? I tried many times and it doesn't work
-
+* Melissa -- At first I tried to figure out how to transform specific shapes into another using slider, but it was challenging because original shapes were too complex. Is there any function to group multiple shapes and make them into one single shape(object)?
+  
 ### Add Your Homework
 * Will -- [Surface Tension] (http://www.willjfield.com/?p=87)
 * Matt G --
