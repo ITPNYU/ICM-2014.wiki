@@ -17,7 +17,7 @@ Each week you must do the following:
    - Post a question below about this week's content or assignment. [Here are some examples](https://github.com/ITPNYU/ICM-2014/wiki/Examples-Questions) of how to ask or phrase questions!
 
 #### Add your homework here:
-* Edson & Jaclyn - [Edson](https://medium.com/@edsonsoares/strobe-ball-an-animation-w-processing-39a72a034838) ; 
+* Edson & Jaclyn - [Edson](https://medium.com/@edsonsoares/strobe-ball-an-animation-w-processing-39a72a034838) ; [Jaclyn] (http://www.jaclynwickham.com/?p=127) 
 * Supreet & Joanna - http://www.iamjoanna.com/blog/?p=33
 * David B. & Natalia - (http://nataliasicmbabysteps.tumblr.com/post/97620017488/week-2-assignment-so-they-idea-david-and-i-got)
 * Caroline & Michael - Caroline's blog post (http://www.crispythought.com/icm-animation/)
