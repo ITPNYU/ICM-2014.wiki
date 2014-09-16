@@ -21,7 +21,7 @@ Each week you must do the following:
 * Supreet & Joanna - http://www.iamjoanna.com/blog/?p=33
 * David B. & Natalia - (http://nataliasicmbabysteps.tumblr.com/post/97620017488/week-2-assignment-so-they-idea-david-and-i-got)
 * Caroline & Michael
-* David C. & AV
+* David C. & AV - [David's Blog Post](http://www.davidcihelna.com/fall2014/solar_system/){Asks for password, I'm trying to fix that}
 
 #### Post your question here:
 * AV -- When I exported from processing to javascript for embedding it into web, the output's quality is changed to bad quality. Performance is also going bad (ex. framedrop..). I want to know why and how I improve quality when I upload it into web. 
