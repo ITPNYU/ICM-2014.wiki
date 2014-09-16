@@ -72,7 +72,7 @@ ________________
 * Abhishek -- [Bubble Painter] (http://shek.it/post/97546484832/bubbles)
 * Manxue Wang -- 
 * Paul -- [simple driving] (http://pshiam-projects.net/ICM/wk2/) | [color w/ arrows] (https://www.dropbox.com/home/icm2014-shiffman-tues/week2_homework/Paul%20Hiam)
-* Seth -- [Crowded dots] http://www.skranzler.com/blog/?category=ICM
+* Seth -- [Crowded dots] (http://www.skranzler.com/blog/?category=ICM)
 
 ## Week 1
 * SET UP:
