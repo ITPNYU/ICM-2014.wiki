@@ -42,7 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Minju -- [Multiple Coasters] (http://mjviviana.com/icm/81)
 * Louis -- [Orbiting Constellations] (http://www.louisminsky.com/?q=blog/computational-media/homework2)
 * Jingwen -- [Rotating Triangles] (http://www.jingwenzhu.com/2014/09/icm-week2-assignment/)
-* Melissa --
+* Melissa -- [Happy Aliens] (http://www.jinumeli.com/?p=86), [Random Woven] (http://www.jinumeli.com/?p=141)
 * Ross -- [Primitive Fractal, Part II](http://www.thehypertext.com/2014/09/14/primitive-fractal-part-ii/)
 * Kat --
 * Pat --
