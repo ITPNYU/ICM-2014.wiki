@@ -26,7 +26,6 @@ Each week you must do the following:
 #### Post your question here:
 * AV -- When I exported from processing to javascript for embedding it into web, the output's quality is changed to bad quality. Performance is also going bad (ex. framedrop..). I want to know why and how I improve quality when I upload it into web. 
 * Joanna -- is there a simple way to make a stationary object rotate around its center (without using trigonometry)?
-* Supreet -- how to make an object move across the screen diagonally? 
 * Edson -- How to put boundaries on diferent "if" funcionts (such as increasing size and speed) and avoid the shape to escape the screen?
 * David -- Please explain object classes, I don't understand them.
 * Michael - Is it possible to create a "Draw" program inside of a "mousePressed" function? For example, telling Processing to begin drawing something over and over, but only after I click my mouse?
