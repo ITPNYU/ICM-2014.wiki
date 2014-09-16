@@ -29,6 +29,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Abhishek -- While trying to generate a random fill with random alpha values, for some reason nothing shows up. I used float a = random(0,1) to get a random alpha value and fill(r,g,b,a) to set the fill. If I remove alpha however it starts to work. 
 * Jingwen -- What's the best way to add rotation to a shape that is drew with rotation?
 * Will -- I have an animation that is driven by a counter but a new animation can't be started until the first one ends. In this situation, I don't see what the best way is to work around this. Can I get a new animation to begin before the previous one has ended if they're both being driven by the same counter?
+* Louis -- What other data structures are built into Processing? Can we talk a bit about what the best time to use each one would be?
 
 ### Add Your Homework
 * Will -- [Surface Tension] (http://www.willjfield.com/?p=87)
@@ -37,7 +38,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Maria --
 * Dalit --
 * Minju -- [Multiple Coasters] (http://mjviviana.com/icm/81)
-* Louis --
+* Louis -- [Orbiting Constellations] (http://www.louisminsky.com/?q=blog/computational-media/homework2)
 * Jingwen -- [Rotating Triangles] (http://www.jingwenzhu.com/2014/09/icm-week2-assignment/)
 * Melissa --
 * Ross -- [Primitive Fractal, Part II](http://www.thehypertext.com/2014/09/14/primitive-fractal-part-ii/)
