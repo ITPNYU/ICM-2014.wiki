@@ -28,6 +28,7 @@ Each week you must do the following:
 * Joanna -- is there a simple way to make a stationary object rotate around its center (without using trigonometry)?
 * Supreet -- how to make an object move across the screen diagonally? 
 * Edson -- How to put boundaries on diferent "if" funcionts (such as increasing size and speed) and avoid the shape to escape the screen?
+* David -- Please explain object classes, I don't understand them.
 * Your name (optional) -- Your question
 
 ### Week 1
