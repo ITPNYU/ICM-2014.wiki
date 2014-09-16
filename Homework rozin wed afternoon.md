@@ -28,7 +28,7 @@ Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. 
 ## Week 2 pairs
 Create a animated application. Start over from scratch and build something with a very simple design. Focus on the logic of variables and avoid using hard-coded values. Play with mouseX and mouseY. Start by working in pairs (according to list below). You can post together or break off and complete the assignment individually
 * "Boram Kim" <bk1560@nyu.edu>,"Chang Liu" <cl3387@nyu.edu>, 
-  → Project: [Chinese Fortune Teller](http://www.aboutboram.com/projects/week2icm)
+  *  Project: [Chinese Fortune Teller](http://www.aboutboram.com/projects/week2icm)
 * "Danara Sarioglu" <ds4489@nyu.edu>,"Rubin Huang" <hh1390@nyu.edu>,
 * "Hubert Uy" <hhu203@nyu.edu>,"Jessica Wilson" <jw1599@nyu.edu>,
 * "Justin Peake" <jrp505@nyu.edu>,"Karthik Patanjali" <knp275@nyu.edu>,
