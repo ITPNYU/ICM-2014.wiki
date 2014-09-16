@@ -50,6 +50,7 @@ ________________
 ________________
 
 * Abhishek -- How is height different from displayHeight?
+* Yining -- I'm trying to draw another bouncing bubble after the last bubble is stuck in a smaller rectangle. I tried many ways, but they didn't work out. How should I think the logic of this problem?
 
 
 ### Add Your Homework
@@ -65,7 +66,7 @@ ________________
 * Ross -- [Primitive Fractal, Part II](http://www.thehypertext.com/2014/09/14/primitive-fractal-part-ii/)
 * Kat -- [Mr. Star] (http://katsully.com/and-now-a-little-action/)
 * Pat -- [Recursion & Chance] (http://obsesstheprocess.com/icm/week-2-interaction-recursion-chance/)
-* Yining --
+* Yining -- [catch bubble]http://www.yining1023.com/?p=74
 * Ruudy -- http://www.liuruudy.com/category/f14/icm/
 * Sam --
 * Marcelo -- [The Bouncer](http://www.marcesp.com/icm-homework-week-2-the-bouncer/)
