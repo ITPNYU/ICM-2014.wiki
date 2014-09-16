@@ -26,7 +26,6 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ross -- Is there a way to get Processing to "ignore" shapes that are being generated outside its field of reference? Also, is it possible to pipe together processing sketches and python scripts?
 * Minju -- I wanted to make new coaster when I click the window but I couldn't. I made them but they disappeared as soon as I released mouse. How can I add new coaster when user click the window?
 * Matt R. -- What's the best way to use Arrays and ArrayLists w/ Classes?
-* Abhishek -- While trying to generate a random fill with random alpha values, for some reason nothing shows up. I used float a = random(0,1) to get a random alpha value and fill(r,g,b,a) to set the fill. If I remove alpha however it starts to work. 
 * Jingwen -- What's the best way to add rotation to a shape that is drew with rotation?
 * Will -- I have an animation that is driven by a counter but a new animation can't be started until the first one ends. In this situation, I don't see what the best way is to work around this. Can I get a new animation to begin before the previous one has ended if they're both being driven by the same counter?
 * Louis -- What other data structures are built into Processing? Can we talk a bit about what the best time to use each one would be?
@@ -40,15 +39,6 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Abhishek -- How do you subtract a shape from another shape - similar to "minus front" in Illustrator. For example, How will I make the border of a Picture Frame(like below) that is transparent in the center? 
 * Sam -- Working with video and facial recognition is very taxing on my computer, what are some techniques in terms of coding to reduce the amount of memory required to run these type and other programs?
 * Seth -- Can you discuss using the vectors, particularly vectors and 2D arrays? There seems to be a variety of ways to implement them.
-________________
-________________
-| |          | | 
-| |          | |
-| |  No fill | |
-| |          | |
-| |__________| |
-________________
-
 * Abhishek -- How is height different from displayHeight?
 * Yining -- I'm trying to draw another bouncing bubble after the last bubble is stuck in a smaller rectangle. I tried many ways, but they didn't work out. How should I think the logic of this problem?
 
