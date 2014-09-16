@@ -23,7 +23,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Add Your Homework
 * Cole --
 * Yingjie -- 
-* Sehwan -- 
+* Sehwan -- [A tree] (http://thinkingclay.com/index.php/week2_-a-animated-application/)
 * Soni -- 
 * Martin -- 
 * Tommy -- 
