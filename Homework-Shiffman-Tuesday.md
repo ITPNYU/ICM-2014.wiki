@@ -37,7 +37,17 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Dalit -- How can objects be "flipped" when they get to the end of the screen (example: a fish in a fishtank)?
 * Paul -- Are there limitations to random() and there other ways to achieve a similar effect?
 * Kat -- Can we go over the relationship between rotation an translation in further depth?
-  
+* Abhishek -- How do you subtract a shape from another shape - similar to "minus front" in Illustrator. For example, How will I make the border of a Picture Frame(like below) that is transparent in the center? 
+________________
+________________
+| |          | | 
+| |          | |
+| |  No fill | |
+| |          | |
+| |__________| |
+________________
+
+
 ### Add Your Homework
 * Will -- [Surface Tension] (http://www.willjfield.com/?p=87)
 * Matt G --
