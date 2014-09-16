@@ -36,6 +36,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Pat -- What are some limitations / quirks we should take note of when using p5.js?
 * Dalit -- How can objects be "flipped" when they get to the end of the screen (example: a fish in a fishtank)?
 * Paul -- Are there limitations to random() and there other ways to achieve a similar effect?
+* Kat -- Can we go over the relationship between rotation an translation in further depth?
   
 ### Add Your Homework
 * Will -- [Surface Tension] (http://www.willjfield.com/?p=87)
