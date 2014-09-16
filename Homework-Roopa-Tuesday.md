@@ -5,6 +5,29 @@ Each week you must do the following:
 2. Post documentation of your work. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch. 
 3. Place a **copy** of your sketch folder in our class' shared dropbox folder. (I will send a link via email.)
 
+### Week 3
+* READ AND WATCH:
+   - Chapters 5-6 from [Learning Processing](http://www.learningprocessing.com). Reviews this week. Try the book examples [here](https://github.com/shiffman/LearningProcessing).
+   - [Videos 7.0-7.3](http://icm..shiffman.net). Previews next week's content (functions & objects, part 1).
+
+* DO:
+   - Homework: In general this week, you should work with rule-based animation, motion, and interaction. You can use the ideas below or invent your own assignment. Start by working in pairs according to the wiki. Can you divide an idea into two parts and combine those parts? Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually. Some ideas:
+     - Continue your GUI elements from in class this week
+     - Create an algorithmic design with simple parameters. A good model is 10PRINT based on the examples provided here. There is also a nice discussion on the Processing forum. You can also read the 10 Print book online as a PDF.
+     - Consider tying the above two together and have a GUI control your 10PRINT visualization or motion sketch.
+Invent your own exercise related to animation and interaction.
+   - Post a question below about this week's content or assignment. [Here are some examples](https://github.com/ITPNYU/ICM-2014/wiki/Examples-Questions) of how to ask or phrase questions!
+
+#### Post your homework here:
+   - Natalia & Michael
+   - Edson & Supreet
+   - Jaclyn & Kim
+   - Joanna & David C.
+   - David B. & Caroline
+
+#### Post a question here:
+   - Your name (optional) -- Your question.
+
 ### Week 2
 * READ AND WATCH:
    - Chapters 3 & 4 in [Learning Processing](http://www.learningprocessing.com): Reviews this week. Try the examples from the book [here](https://github.com/shiffman/LearningProcessing).
