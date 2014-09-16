@@ -34,13 +34,14 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Melissa -- At first I tried to figure out how to transform specific shapes into another using slider, but it was too challenging because original shapes were made of more than two shapes. Is there any function to group multiple shapes and make them into one single image(object)?
 * Ruudy -- 1, Why I got an incorrect framerate when I run my program in Javascript mode? 2, Is there a way to add glow effects without heavily affecting the performance? Filter(Blur) is too expensive to use in real-time circumstances.
 * Pat -- What are some limitations / quirks we should take note of when using p5.js?
+* Dalit -- How can objects be "flipped" when they get to the end of the screen (example: a fish in a fishtank)?
   
 ### Add Your Homework
 * Will -- [Surface Tension] (http://www.willjfield.com/?p=87)
 * Matt G --
 * Matt R -- [Symmetrical Variations] (http://www.itp-mromein.com/?p=46)
 * Maria -- [Flower in Motion] (http://www.mariafangitp.com/2014/09/icm-w2-in-motion/)
-* Dalit --
+* Dalit -- [Stop the Fish] (http://www.onmydiskette.com/stop-the-fish/)
 * Minju -- [Multiple Coasters] (http://mjviviana.com/icm/81)
 * Louis -- [Orbiting Constellations] (http://www.louisminsky.com/?q=blog/computational-media/homework2)
 * Jingwen -- [Rotating Triangles] (http://www.jingwenzhu.com/2014/09/icm-week2-assignment/)
