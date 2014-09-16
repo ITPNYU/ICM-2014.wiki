@@ -29,6 +29,7 @@ Each week you must do the following:
 * Edson -- How to put boundaries on diferent "if" funcionts (such as increasing size and speed) and avoid the shape to escape the screen?
 * David -- Please explain object classes, I don't understand them.
 * Michael - Is it possible to create a "Draw" program inside of a "mousePressed" function? For example, telling Processing to begin drawing something over and over, but only after I click my mouse?
+
 *Jaclyn -Can we go over best practices fo embedding code in blog posts? I was also having trouble exporting from processing to javascript.
 * Your name (optional) -- Your question
 
