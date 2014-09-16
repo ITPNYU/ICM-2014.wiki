@@ -19,7 +19,7 @@ Each week you must do the following:
 #### Add your homework here:
 * Edson & Jaclyn - [Edson](https://medium.com/@edsonsoares/strobe-ball-an-animation-w-processing-39a72a034838) ; 
 * Supreet & Joanna - http://www.iamjoanna.com/blog/?p=33
-* David B. & Natalia
+* David B. & Natalia - (http://nataliasicmbabysteps.tumblr.com/post/97620017488/week-2-assignment-so-they-idea-david-and-i-got)
 * Caroline & Michael
 * David C. & AV
 
