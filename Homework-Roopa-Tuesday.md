@@ -13,7 +13,7 @@ Each week you must do the following:
 
 * DO:
    - Homework: In general this week, you should work with rule-based animation, motion, and interaction. You can use the ideas below or invent your own assignment. Start by working in pairs according to the wiki. Can you divide an idea into two parts and combine those parts? Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually. Some ideas:
-     - Recreate Pong. Start by thinking about all of the small elements you need in order to make the game.
+     - Recreate [Pong](http://en.wikipedia.org/wiki/Pong). Remember, start by thinking about all of the small elements you need in order to make the game and only combine them into a larger program when you have each part working.
      - Continue your GUI elements from in class this week. [Examples on Github here.](https://github.com/ITPNYU/ICM-2013/tree/master/examples/week3-exercises/Traditional%20GUI)
      - Create an algorithmic design with simple parameters. A good model is 10PRINT based on the [examples provided here](https://github.com/ITPNYU/ICM-2013/tree/master/examples/week3-exercises/10print). There is also a [nice discussion on the Processing forum](https://forum.processing.org/topic/challenge-processing-variations-of-10-print-chr-205-5-rnd-1-goto-10). You can also read the [10 Print book online as a PDF](http://10print.org/).
      - Consider tying the above two together and have a GUI control your 10PRINT visualization or motion sketch.
