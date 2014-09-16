@@ -39,6 +39,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Kat -- Can we go over the relationship between rotation an translation in further depth?
 * Abhishek -- How do you subtract a shape from another shape - similar to "minus front" in Illustrator. For example, How will I make the border of a Picture Frame(like below) that is transparent in the center? 
 * Sam -- Working with video and facial recognition is very taxing on my computer, what are some techniques in terms of coding to reduce the amount of memory required to run these type and other programs?
+* Seth -- Can you discuss using the vectors, particularly vectors and 2D arrays? There seems to be a variety of ways to implement them.
 ________________
 ________________
 | |          | | 
@@ -71,7 +72,7 @@ ________________
 * Abhishek -- [Bubble Painter] (http://shek.it/post/97546484832/bubbles)
 * Manxue Wang -- 
 * Paul -- [simple driving] (http://pshiam-projects.net/ICM/wk2/) | [color w/ arrows] (https://www.dropbox.com/home/icm2014-shiffman-tues/week2_homework/Paul%20Hiam)
-* Seth --
+* Seth -- [Crowded dots] http://www.skranzler.com/blog/?category=ICM
 
 ## Week 1
 * SET UP:
