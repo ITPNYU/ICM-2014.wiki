@@ -76,7 +76,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Melissa Felderman -- [Kaleidoscope](http://www.feldiblog.com/?p=80)
 * Crystal Brusch -- 
 * Gabriel Andrade -- [call the night](http://www.gandradep.com/?p=35)
-* Andy Sahlstrom -- 
+* Andy Sahlstrom -- [Andy Sahlstrom](http://www.abstract-assembly.com/)
 * Francisco Ramirez --  
 * Ava Huang -- [Space Cruise](http://www.imavahuang.com/?p=45) 
 * Greg Housset -- [Space Cannon](http://www.madebygreg.co/animated-app-space-cannon/)
