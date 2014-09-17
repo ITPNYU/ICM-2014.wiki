@@ -24,6 +24,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * It's weird that when I change JavaScript mode and run the sketch, I couldn't see my sketch on the web browser. It's gray and show nothing.
 *How can an animated fill be given a custom direction (instead of either from the corners or from the center)?
 * I’m running into [some wacky layering stuff] (http://www.peachriot.com/wp-content/uploads/2014/09/Screen-Shot-2014-09-16-at-2.46.57-PM-1024x851.png) with my pizza when I try to change the size of the pepperoni using mousePressed().  I know it’s because of something to do with the setup vs draw and where the background is, but I can’t figure it out exactly. how do I get the new pepperoni to overwrite the old ones altogether so that the cheese is always being drawn underneath? (Rebecca)
+* For drawing cheese (or anything for that matter), is there a way to set where the mouse starts instead of 0,0? Also, how do i restrict the area in which i can draw the lines? Let’s say i just want to draw cheese on the surface of the pizza but not anywhere else? (Rebecca)
+
 
 ### Add Your Homework
 * Cole -- [Orbital Trajectory] (http://itp.coleorloff.com/animation-in-processing/)
