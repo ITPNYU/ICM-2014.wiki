@@ -39,7 +39,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Sergio -- [Moving Beetle] (http://itp.smorad.com/2014/09/icm-02-moving-beetle/)
 * Teresa 
 * Tigran 
-* Shiloh -- [RunningMan]http://www.shilohyangzhao.com/icm/week2/
+* Shiloh -- [RunningMan](http://www.shilohyangzhao.com/icm/week2/)
 * Yifan  -- [Solar Eclipse] (http://yifanhunyc.com/ICM/week2/index.html)
 * Zhen
 
