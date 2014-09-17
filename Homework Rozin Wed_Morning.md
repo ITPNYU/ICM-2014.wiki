@@ -35,3 +35,5 @@ Create a animated application. Start over from scratch and build something with 
 
 * Jacob Wasserman + Joao Costa -- [Keyboard tap] (http://costajoao.com/ICM/week2/)
 * Craig Pickard -- [Dual Drawing Program] (http://www.craigwentdigital.com/2014/09/icm-week-2-basic-animation/)
+* Xiaolong and Yurika -- [Loop Error] (http://xiaolongmou.com/wp-content/uploads/LoopError/index.html)
+* Yurika Mulase - [Frog] (http://yurikamulase.com/wp-content/uploads/hw2/index.html)
