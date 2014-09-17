@@ -113,7 +113,6 @@ Nikolaj - In what kind of professions is processing currently used? E.g. Webdesi
 * Hugo  -- [The nervous bowling man] (http://hugoluc.com/?p=1)
 * Magdalena --[Picasso Lego ] (http://www.magdalenakovarik-itp.com/?p=135)
 * Nikolaj -- [Baby JAVA steps] (http://nikolajpetersen.com/?page_id=2)
-* Stream Gao -- [Staff] (http://streamgao.com/?page_id=13)
 * Xiaolong Mou -- [UFC](http://xiaolongmou.com/icm-week-1/).
 
 
