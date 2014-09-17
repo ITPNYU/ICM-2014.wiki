@@ -28,6 +28,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Oryan: When using rotate (pushMatrix) and random, all objects need to be on the same matrix system? didnt work otherwise.
 * Oryan: How to define an object as location points which will allow using it for mouse gestures?
 * Catherine: I wanted to create a gradient which changed for a relationship y=constant * x.  Struggled with that as I wanted everything to change according to this basic relationship.  
+*Shiloh:why my mouse control both the eyes and the begin&stop of the man in my homework?
 
 ### Add Your Homework
 * Your Name -- [Link Here](http://itp.nyu.edu/~dts204/icm2011/week1/).
@@ -41,7 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Tigran 
 * Shiloh -- [RunningMan](http://www.shilohyangzhao.com/icm/week2/)
 * Yifan  -- [Solar Eclipse] (http://yifanhunyc.com/ICM/week2/index.html)
-* Zhen  --  [Rainy](http://www.kathsome.com/itp2014/?p=115)
+* Zhen
 
 ## Week 1
 * SET UP:
