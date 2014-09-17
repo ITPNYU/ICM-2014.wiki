@@ -28,7 +28,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Sehwan -- [A tree] (http://thinkingclay.com/index.php/week2_-a-animated-application/)
 * Soni -- [reptiles] (http://www.sonihahn.com/icm/w2) --I developed the last week work with using vertex(), variables, void setup() and draw(), and etc. It was much more easier than last week to draw the same objects. 
 * Martin -- 
-* Tommy -- 
+* Tommy -- draw continuous & mousePressed (http://www.tommypayne.org/?p=136)
 * Andrew -- 
 * Nick -- 
 * Song -- 
