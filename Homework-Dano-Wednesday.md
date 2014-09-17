@@ -21,13 +21,14 @@ A big part of learning at ITP is learning from each other. So share your work an
      - Invent your own exercise related to animation and interaction.
 
    -Work Shoulder To Shoulder for a While  (you can continue to work together on a single project if you choose).
-* Melissa and Brett
-* Nikolaj and  Crystal
-* Andy and Jia
-* Francisco and Greg
-* Ashley and  Magdalena 
-* Ava and Joe
-* Hugo and Gabriel 
+    * Melissa and Brett
+    * Nikolaj and  Crystal
+    * Andy and Jia
+    * Francisco and Greg
+    * Ashley and  Magdalena 
+    * Ava and Joe
+    * Hugo and Gabriel 
+
    - Post a question below about this week's content or assignment. [Here are some examples](https://github.com/ITPNYU/ICM-2014/wiki/Examples-Questions) of how to ask or phrase questions!
 
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
