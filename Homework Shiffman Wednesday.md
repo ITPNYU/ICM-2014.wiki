@@ -22,7 +22,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Add Your Homework
 * Cole --
-* Yingjie -- 
+* Yingjie -- [Meteor Craters] (http://www.yingjiebei.com/?p=88)
 * Sehwan -- [A tree] (http://thinkingclay.com/index.php/week2_-a-animated-application/)
 * Soni -- 
 * Martin -- 
