@@ -49,6 +49,7 @@ A big part of learning at ITP is learning from each other. So share your work an
           How would you mobilize an entire shape made from different components?
 * Ashley - In "Learning Processing" Shiffman talk about changing a float to an int (in regards to random), what does this actually do? Is one just moving at a more clearly defined path? (one that can contain locations with decimal points?) What would be an example of a time when something like this becomes necessary to use?
 *Gabriel - I had trouble running my program in java.script using the CHORD mode in the arc reference, is there a similar mode to use arc in java.script?
+* Ava - Beside letting the variable increase unlimited, could it be possible that we set a stop point to it? or something like reset?
 
 ## Week 1
 * SET UP:
