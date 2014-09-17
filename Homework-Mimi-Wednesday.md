@@ -15,7 +15,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * READ & WATCH
    - Chapter 5 from Learning Processing.
    - [WATCH VIDEOS 5.0-6.6](http://icm.shiffman.net/)
-   - [RUN + REVIEW EXAMPLES](https://github.com/shiffman/LearningProcessing/tree/master/chp05_conditionals)
+   - RUN + REVIEW EXAMPLES:  [Chapter 5](https://github.com/shiffman/LearningProcessing/tree/master/chp05_conditionals)
    
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
 
