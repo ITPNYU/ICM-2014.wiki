@@ -84,7 +84,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Brett Stiller -- [Diamante](http://www.brettstiller.xyz/ICM/Week2/)
 * Ashley Cortez -- [Blue Circles](http://www.ashleyaplomb.com/2014/09/week-two-processing-animation/)
 * Melissa Felderman -- [Kaleidoscope](http://www.feldiblog.com/?p=80)
-* Crystal Brusch -- 
+* Crystal Brusch -- [pong](http://www.playlevelone.com/?p=94)
 * Gabriel Andrade -- [call the night](http://www.gandradep.com/?p=35)
 * Andy Sahlstrom -- [Pong Solo](http://www.abstract-assembly.com/)
 * Francisco Ramirez --  
