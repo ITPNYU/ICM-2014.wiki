@@ -38,7 +38,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Luke  -- [Skyline](http://www.patientnkind.com/icm-week-2-animation/)
 * Oryan -- [Allarm Clock] (http://www.oryan1.com/ITP%20projects/Allarm%20Clock)
 * Sergio -- [Moving Beetle] (http://itp.smorad.com/2014/09/icm-02-moving-beetle/)
-* Teresa 
+* Teresa -- [Illuminating the Sky] (http://flourlamb.tumblr.com/post/97764996067/illuminating-ursa-major-ursa-minor)
 * Tigran 
 * Shiloh -- [RunningMan](http://www.shilohyangzhao.com/icm/week2/)
 * Yifan  -- [Solar Eclipse] (http://yifanhunyc.com/ICM/week2/index.html)
