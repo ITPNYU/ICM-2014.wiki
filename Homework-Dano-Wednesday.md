@@ -5,6 +5,47 @@ A big part of learning at ITP is learning from each other. So share your work an
 2. Contribute a question [here](#quest).
 3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch [here](#hw). 
 4. Place a **copy** of your sketch folder in our class' [Google Drive Folder](https://drive.google.com/a/nyu.edu/?tab=mo#folders/0B8tvs6qSwn3lRlhxZTRsSGpqa0U).
+### Week 3
+* READ AND WATCH:
+   - Chapters 5-6 from [Learning Processing](http://www.learningprocessing.com). Reviews this week. Try the book examples [here](https://github.com/shiffman/LearningProcessing).
+   - ["Hackers and Painters"](http://www.paulgraham.com/hp.html) by Paul Graham
+   - [Videos 7.0-7.3](http://icm..shiffman.net). Previews next week's content (functions & objects, part 1).
+
+* DO:
+   - Homework: In general this week, you should work with rule-based animation, motion, and interaction. You can use the ideas below or invent your own assignment. Start by working in pairs according to the wiki. Can you divide an idea into two parts and combine those parts? Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually. Some ideas:
+     - Recreate [Pong](http://en.wikipedia.org/wiki/Pong). Remember, start by thinking about all of the small elements you need in order to make the game and only combine them into a larger program when you have each part working.
+     - Continue your GUI elements from in class this week. [Examples on Github here.](https://github.com/ITPNYU/ICM-2013/tree/master/examples/week3-exercises/Traditional%20GUI)
+     - Create an algorithmic design with simple parameters. A good model is 10PRINT based on the [examples provided here](https://github.com/ITPNYU/ICM-2013/tree/master/examples/week3-exercises/10print). There is also a [nice discussion on the Processing forum](https://forum.processing.org/topic/challenge-processing-variations-of-10-print-chr-205-5-rnd-1-goto-10). You can also read the [10 Print book online as a PDF](http://10print.org/).
+     - Consider tying the above two together and have a GUI control your 10PRINT visualization or motion sketch.
+     - Invent your own exercise related to animation and interaction.
+   - Post a question below about this week's content or assignment. [Here are some examples](https://github.com/ITPNYU/ICM-2014/wiki/Examples-Questions) of how to ask or phrase questions!
+
+* ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
+
+<a name="quest"></a>
+### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
+* Your question here.
+
+
+<a name="hw"></a>
+### Add Your Homework
+* Joseph Mango -- 
+* Brett Stiller --
+* Ashley Cortez -- 
+* Melissa Felderman -- 
+* Crystal Brusch --
+* Gabriel Andrade -- 
+* Andy Sahlstrom --  
+* Francisco Ramirez --  
+* Ava Huang --  
+* Greg Housset -- 
+* Jiashan Wu --  
+* Hugo  -- 
+* Magdalena --
+* Nikolaj -- 
+* Xiaolong Mou --
+
+
 
 ### Week 2
 * READ AND WATCH:
