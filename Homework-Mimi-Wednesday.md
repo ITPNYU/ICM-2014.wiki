@@ -27,7 +27,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Add Your Homework
 * Your Name -- [Link Here](http://itp.nyu.edu/~dts204/icm2011/week1/).
 * Catherine 
-* Changyeon -- [Good Night, Mr.Lautrec] ([CLICK HERE_LINK URL](http://www.changyeonlee.com/computational-media/2014/9/17/good-night-mrlautrec))
+* Changyeon -- [Good Night, Mr.Lautrec][Click Here](http://www.changyeonlee.com/computational-media/2014/9/17/good-night-mrlautrec)
 * In Young 
 * Luke  
 * Oryan 
