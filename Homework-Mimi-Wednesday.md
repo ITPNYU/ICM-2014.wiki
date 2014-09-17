@@ -36,7 +36,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Teresa 
 * Tigran 
 * Shiloh -- [RunningMan]http://www.shilohyangzhao.com/icm/week2/
-* Yifan  -- [Solar Eclipse] http://yifanhunyc.com/ICM/week2/index.html
+* Yifan  -- [Solar Eclipse] (http://yifanhunyc.com/ICM/week2/index.html)
 * Zhen
 
 ## Week 1
