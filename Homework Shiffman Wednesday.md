@@ -18,10 +18,12 @@ A big part of learning at ITP is learning from each other. So share your work an
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
 
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
-* your question here
+* Is there a better way to create a path for an object than a parametric equation? ©
+* I noticed that despite my r, g, b values being ties to the (translated) coordinate system, there is a slight change from the initial rotate to the ones that follow. Why? ©
+* How can I change the speed of my objects more easily. I.e. How can I have several circles orbiting the same circumference at different speeds? ©
 
 ### Add Your Homework
-* Cole --
+* Cole -- [Orbital Trajectory] (http://itp.coleorloff.com/animation-in-processing/)
 * Yingjie -- [Meteor Craters] (http://www.yingjiebei.com/?p=88)
 * Sehwan -- [A tree] (http://thinkingclay.com/index.php/week2_-a-animated-application/)
 * Soni -- [reptiles] (http://www.sonihahn.com/icm/w2) --I developed the last week work with using vertex(), variables, void setup() and draw(), and etc. It was much more easier than last week to draw the same objects. 
