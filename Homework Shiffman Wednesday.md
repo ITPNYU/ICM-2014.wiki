@@ -50,7 +50,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Nick -- [Nightfall] (http://www.ndhubbard.com/itp/day-to-night-in-a-processed-city/)
 * Song -- [And You Will Know Us By The Trail Of The Circles With Perpetual Nervousness](http://www.songhitp.com/?p=45)
 * Xi--[CRAZY OWL](http://www.ellenxiliu.com/?p=109)
-* Marc -- 
+* Marc -- [Robotic Colors](https://marcabbey.squarespace.com/blog/2014/9/17/robotic-colors)
 * Rebecca -- [Psychedelic Pizza] (http://www.peachriot.com/psychedelic-pizza-animation-in-processing/)
 * Upasana -- 
 * Binyao --[M&Ms World](http://www.binyosun.com/);
