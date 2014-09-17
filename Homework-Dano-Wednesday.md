@@ -93,7 +93,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jiashan Wu -- [Paint by Pong] (http://itp.fromjia.com/?p=88)
 * Hugo  -- [pong color] (http://hugoluc.com/?p=33)
 * Magdalena --
-* Nikolaj --
+* Nikolaj -- [Immortal Fly] (http://nikolajpetersen.com/?p=48)
 
 #### Post your question here:
 * Your name (optional) -- Your question
