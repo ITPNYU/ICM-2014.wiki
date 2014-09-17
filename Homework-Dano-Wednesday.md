@@ -93,6 +93,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Gabriel - I had trouble running my program in java.script using the CHORD mode in the arc reference, is there a similar mode to use arc in java.script?
 * Ava - A question about while function in the video. I'm confused about the two initial value given in the code. One is at the very top, and the other one is in void draw (which is call reset?) Why we have to initial it twice?
 * Jia - My programs takes some time to load. How to make it faster? How can I draw an ellipse over a trail of another ellipse? (how can I still show the ball in a different color over the stroke?)
+* Melissa - How can I make my shapes fade over time? 
 
 ## Week 1
 * SET UP:
