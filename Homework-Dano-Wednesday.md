@@ -92,7 +92,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Greg Housset -- [Space Cannon](http://www.madebygreg.co/animated-app-space-cannon/)
 * Jiashan Wu -- [Paint by Pong] (http://itp.fromjia.com/?p=88)
 * Hugo  -- [pong color] (http://hugoluc.com/?p=33)
-* Magdalena --
+* Magdalena -- AlsoFlies(http://www.magdalenakovarik-itp.com/?cat=12)
 * Nikolaj -- [Immortal Fly] (http://nikolajpetersen.com/?p=48)
 
 #### Post your question here:
