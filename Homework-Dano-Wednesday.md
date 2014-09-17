@@ -82,7 +82,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Add your homework here:
 * Joseph Mango -- [Round & round We Go](http://jmangoitp.com/ICM/week2/)
 * Brett Stiller -- [Diamante](http://www.brettstiller.xyz/ICM/Week2/)
-* Ashley Cortez -- 
+* Ashley Cortez -- [Blue Circles]http://www.ashleyaplomb.com/2014/09/week-two-processing-animation/
 * Melissa Felderman -- [Kaleidoscope](http://www.feldiblog.com/?p=80)
 * Crystal Brusch -- 
 * Gabriel Andrade -- [call the night](http://www.gandradep.com/?p=35)
