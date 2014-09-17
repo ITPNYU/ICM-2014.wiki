@@ -36,7 +36,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Song -- [And You Will Know Us By The Trail Of The Circles With Perpetual Nervousness](http://www.songhitp.com/?p=45)
 * Xi--[CRAZY OWL](http://www.ellenxiliu.com/?p=109)
 * Marc -- 
-* Rebecca -- 
+* Rebecca -- [Psychedelic Pizza] (http://www.peachriot.com/psychedelic-pizza-animation-in-processing/)
 * Upasana -- 
 * Binyao --[M&Ms World](http://www.binyosun.com/);
 
