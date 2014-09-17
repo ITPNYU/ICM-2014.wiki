@@ -23,6 +23,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Name: Question
 * Oryan: Since random allows use of one parameter and color has three (RGB), is there a way to random colors in one row of code? 
 * Teresa: Is there a way to draw a random thing once and then stop?
+* Luke : How to make a variable that shows your "prior" mouseX?
 
 ### Add Your Homework
 * Your Name -- [Link Here](http://itp.nyu.edu/~dts204/icm2011/week1/).
