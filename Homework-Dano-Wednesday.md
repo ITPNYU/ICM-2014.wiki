@@ -106,6 +106,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Melissa - How can I make my shapes fade over time? 
 * Andy - In my Pong Solo game, I was interested in adding points for the player each time they volley 3 times. I'd also like the loop to start over three times until a "game over" appears, whereupon the player could start over and their score could be saved.  
   Also, I have a difficult time using the proper language to describe my Processing queries and would be interested in any advice in regards to how I can word my questions appropriately and properly.
+* Nikolaj: How do you increment a value if the mouse is pressed at a certain place?
 
 ## Week 1
 * SET UP:
