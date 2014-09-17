@@ -94,6 +94,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ava - A question about while function in the video. I'm confused about the two initial value given in the code. One is at the very top, and the other one is in void draw (which is call reset?) Why we have to initial it twice?
 * Jia - My programs takes some time to load. How to make it faster? How can I draw an ellipse over a trail of another ellipse? (how can I still show the ball in a different color over the stroke?)
 * Melissa - How can I make my shapes fade over time? 
+* Andy - In my Pong Solo game, I was interested in adding points for the player each time they volley 3 times. I'd also like the loop to start over three times until a "game over" appears, whereupon the player could start over and their score could be saved.  
+  Also, I have a difficult time using the proper language to describe my Processing queries and would be interested in any advice in regards to how I can word my questions appropriately and properly.
 
 ## Week 1
 * SET UP:
