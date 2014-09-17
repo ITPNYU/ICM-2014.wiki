@@ -38,3 +38,4 @@ Create a animated application. Start over from scratch and build something with 
 * Xiaolong and Yurika -- [Loop Error] (http://xiaolongmou.com/wp-content/uploads/LoopError/index.html)
 * Yurika Mulase - [Frog] (http://yurikamulase.com/wp-content/uploads/hw2/index.html)
 * Maya & Kaini -[Creative Explosion] (sftp://mayamoosh.com/home/maytal3/mayamoosh.com/projects/ICM_week2)
+* Daria [Let's Draw Squares!] (http://dariarosedesigns.com/ICM/Week-2/web-export/)
