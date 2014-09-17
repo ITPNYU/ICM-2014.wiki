@@ -87,7 +87,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Crystal Brusch -- [pong](http://www.playlevelone.com/?p=94)
 * Gabriel Andrade -- [call the night](http://www.gandradep.com/?p=35)
 * Andy Sahlstrom -- [Pong Solo](http://www.abstract-assembly.com/)
-* Francisco Ramirez --  
+* Francisco Ramirez -- [UI Elements](http://www.fracoix.com/icm/2014/9/16/fh5x51ncgv558zly3dhsr90ksszvki) 
 * Ava Huang -- [Space Cruise](http://www.imavahuang.com/?p=45) 
 * Greg Housset -- [Space Cannon](http://www.madebygreg.co/animated-app-space-cannon/)
 * Jiashan Wu -- [Paint by Pong] (http://itp.fromjia.com/?p=88)
@@ -171,7 +171,7 @@ Nikolaj - In what kind of professions is processing currently used? E.g. Webdesi
 * Magdalena --[Picasso Lego ] (http://www.magdalenakovarik-itp.com/?p=135)
 * Nikolaj -- [Baby JAVA steps] (http://nikolajpetersen.com/?page_id=2)
 * Xiaolong Mou -- [UFC](http://xiaolongmou.com/icm-week-1/).
-* Francisco -- [UFC](http://www.fracoix.com/icm/2014/9/16/fh5x51ncgv558zly3dhsr90ksszvki)
+
 
 
 Processing on the Web - Javascript
