@@ -27,6 +27,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * For drawing cheese (or anything for that matter), is there a way to set where the mouse starts instead of 0,0? Also, how do i restrict the area in which i can draw the lines? Let’s say i just want to draw cheese on the surface of the pizza but not anywhere else? (Rebecca)
 * I made [this sketch] (https://vimeo.com/106343974) of circles that randomly appear on the screen in different sizes. I added a mousePressed() event so that every time you click the mouse, the background color randomly changes and wipes the drawing clean. I wanted to try a version where every time you click the mouse, the stroke color of the circles changes but I'm having trouble figuring out how to do it. I was able to get the stroke colors to randomize in void draw() but not in mousePressed. (Rebecca)
 * When using rotate (pushMatrix) and random, all objects need to be on the same matrix system? didnt work otherwise. (Oryan)
+* How to define an object as location points which will allow using it for mouse gestures? (Oryan)
 
 
 ### Add Your Homework
