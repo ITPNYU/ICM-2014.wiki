@@ -1,3 +1,13 @@
+### Week 3 homework
+
+* Cole, Binyao
+* Yingjie,Upasana
+* Sehwan, Rebecca
+* Soni,Marc
+* Martin, Xi
+* Tommy, Song
+* AJ,Nick
+
 ### Guidelines
 A big part of learning at ITP is learning from each other. So share your work and in exchange you'll get to see everyone else's!
 
