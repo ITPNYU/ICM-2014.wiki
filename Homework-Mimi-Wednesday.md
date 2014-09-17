@@ -34,7 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Changyeon -- [Good Night, Mr.Lautrec][Click Here](http://www.changyeonlee.com/computational-media/2014/9/17/good-night-mrlautrec)
 * In Young 
 * Luke  
-* Oryan -- [Allarm Clock] (http://www.oryan1.com/ITP%20projects)
+* Oryan -- [Allarm Clock] (http://www.oryan1.com/ITP%20projects/Allarm%20Clock)
 * Sergio -- [Moving Beetle] (http://itp.smorad.com/2014/09/icm-02-moving-beetle/)
 * Teresa 
 * Tigran 
