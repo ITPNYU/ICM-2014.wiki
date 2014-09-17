@@ -35,7 +35,7 @@ Create a animated application. Start over from scratch and build something with 
 * "Koen Holtkamp" <kh2212@nyu.edu>,"Namira Hafil Putri" <nhp251@nyu.edu>,
 * "Nicholas Bratton" <nrb338@nyu.edu>,"Shaun Axani" <swa242@nyu.edu>,
   * Shaun's Version: [Super Pong] (http://shaunaxani.com/ICM/week2) 
-  * Nick's: [acid pong] (http://104.131.9.228:6969)
+  * Nick's: [acid pong] (http://nickbratton.com/itp/computational-media/acid-pong-in-processing-3/)
 * "Tanya Campbell" <tc1886@nyu.edu>,"Thea Rae" <trd282@nyu.edu>,"Yilei Zhang" <yz1184@nyu.edu>
 
 ------
