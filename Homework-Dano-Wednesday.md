@@ -80,7 +80,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Francisco Ramirez --  
 * Ava Huang -- [Space Cruise](http://www.imavahuang.com/?p=45) 
 * Greg Housset -- [Space Cannon](http://www.madebygreg.co/animated-app-space-cannon/)
-* Jiashan Wu --
+* Jiashan Wu -- [Paint by Pong] (http://itp.fromjia.com/?p=88)
 * Hugo  -- 
 * Magdalena --
 * Nikolaj --
@@ -92,7 +92,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ashley - In "Learning Processing" Shiffman talk about changing a float to an int (in regards to random), what does this actually do? Is one just moving at a more clearly defined path? (one that can contain locations with decimal points?) What would be an example of a time when something like this becomes necessary to use?
 * Gabriel - I had trouble running my program in java.script using the CHORD mode in the arc reference, is there a similar mode to use arc in java.script?
 * Ava - A question about while function in the video. I'm confused about the two initial value given in the code. One is at the very top, and the other one is in void draw (which is call reset?) Why we have to initial it twice?
-
+* Jia - My programs takes some time to load. How to make it faster? How can I draw an ellipse over a trail of another ellipse? (how can I still show the ball in a different color over the stroke?)
 
 ## Week 1
 * SET UP:
