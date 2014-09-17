@@ -37,7 +37,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Andy Sahlstrom -- 
 * Francisco Ramirez --  
 * Ava Huang --  
-* Greg Housset --  
+* Greg Housset -- [Space Cannon](http://www.madebygreg.co/animated-app-space-cannon/)
 * Jiashan Wu --
 * Hugo  -- 
 * Magdalena --
