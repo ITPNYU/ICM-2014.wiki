@@ -21,6 +21,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Is there a better way to create a path for an object than a parametric equation? ©
 * I noticed that despite my r, g, b values being ties to the (translated) coordinate system, there is a slight change from the initial rotate to the ones that follow. Why? ©
 * How can I change the speed of my objects more easily. I.e. How can I have several circles orbiting the same circumference at different speeds? ©
+* It's weird that when I change JavaScript mode and run the sketch, I couldn't see my sketch on the web browser. It's gray and show nothing.
 
 ### Add Your Homework
 * Cole -- [Orbital Trajectory] (http://itp.coleorloff.com/animation-in-processing/)
@@ -32,7 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Andrew -- [Solar Winds Disturbing Migrations](http://ajlevine.com/itp/2014/09/17/solar-winds-disturbing-migration/)
 * Nick -- 
 * Song -- [And You Will Know Us By The Trail Of The Circles With Perpetual Nervousness](http://www.songhitp.com/?p=45)
-* Xi--
+* Xi--[CRAZY OWL](http://www.ellenxiliu.com/?p=109)
 * Marc -- 
 * Rebecca -- 
 * Upasana -- 
