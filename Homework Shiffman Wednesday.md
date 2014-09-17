@@ -29,7 +29,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Soni -- [reptiles] (http://www.sonihahn.com/icm/w2) --I developed the last week work with using vertex(), variables, void setup() and draw(), and etc. It was much more easier than last week to draw the same objects. 
 * Martin -- 
 * Tommy -- draw continuous & mousePressed (http://www.tommypayne.org/?p=136)
-* Andrew -- Solar Winds Disturbing Migrations(http://ajlevine.com/itp/2014/09/17/solar-winds-disturbing-migration/)
+* Andrew -- [Solar Winds Disturbing Migrations](http://ajlevine.com/itp/2014/09/17/solar-winds-disturbing-migration/)
 * Nick -- 
 * Song -- 
 * Xi--
