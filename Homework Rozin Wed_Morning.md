@@ -33,5 +33,5 @@ Create a animated application. Start over from scratch and build something with 
 
 • Renata Kuba -- [Fireworks] (http://renatakuba.com/ICM/web-export/)
 
-* Jacob Wasserman + Joao -- [Keyboard tap] (http://jacobinthe.house/projects/ICM/week2/)
+* Jacob Wasserman + Joao Costa -- [Keyboard tap] (http://jacobinthe.house/projects/ICM/week2/)
 * Craig Pickard -- [Dual Drawing Program] (http://www.craigwentdigital.com/2014/09/icm-week-2-basic-animation/)
