@@ -5,6 +5,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 2. Contribute a question [here](#quest).
 3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch [here](#hw). 
 4. Place a **copy** of your sketch folder in our class' [Google Drive Folder](https://drive.google.com/a/nyu.edu/?tab=mo#folders/0B8tvs6qSwn3lRlhxZTRsSGpqa0U).
+
 ### Week 3
 * READ AND WATCH:
    - Chapters 5-6 from [Learning Processing](http://www.learningprocessing.com). Reviews this week. Try the book examples [here](https://github.com/shiffman/LearningProcessing).
