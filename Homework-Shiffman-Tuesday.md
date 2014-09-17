@@ -17,7 +17,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   - [Videos 8.0-8.7](http://icm.shiffman.net/8.0/)
   - The same material can be found in chapter 8 in Learning Processing.
 
-* ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
+* ASK QUESTIONS: Contribute below. (Name optional.) 
 
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
 * Your question here.
