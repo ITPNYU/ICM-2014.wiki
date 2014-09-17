@@ -81,7 +81,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ava Huang -- [Space Cruise](http://www.imavahuang.com/?p=45) 
 * Greg Housset -- [Space Cannon](http://www.madebygreg.co/animated-app-space-cannon/)
 * Jiashan Wu -- [Paint by Pong] (http://itp.fromjia.com/?p=88)
-* Hugo  -- 
+* Hugo  -- [pong color] (http://hugoluc.com/?p=33)
 * Magdalena --
 * Nikolaj --
 
