@@ -19,6 +19,15 @@ A big part of learning at ITP is learning from each other. So share your work an
      - Create an algorithmic design with simple parameters. A good model is 10PRINT based on the [examples provided here](https://github.com/ITPNYU/ICM-2013/tree/master/examples/week3-exercises/10print). There is also a [nice discussion on the Processing forum](https://forum.processing.org/topic/challenge-processing-variations-of-10-print-chr-205-5-rnd-1-goto-10). You can also read the [10 Print book online as a PDF](http://10print.org/).
      - Consider tying the above two together and have a GUI control your 10PRINT visualization or motion sketch.
      - Invent your own exercise related to animation and interaction.
+
+   -Work Shoulder To Shoulder for a While  (you can continue to work together on a single project if you choose).
+* Melissa and Joe
+* Magdalena  and  Nikolaj 
+* Andy and Crystal
+* Ava and Greg
+* Ashley and  Brett
+* Gabriel and Francisco
+* Jiashan and Hugo 
    - Post a question below about this week's content or assignment. [Here are some examples](https://github.com/ITPNYU/ICM-2014/wiki/Examples-Questions) of how to ask or phrase questions!
 
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
