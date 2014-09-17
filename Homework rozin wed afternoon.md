@@ -36,3 +36,5 @@ Create a animated application. Start over from scratch and build something with 
 * "Nicholas Bratton" <nrb338@nyu.edu>,"Shaun Axani" <swa242@nyu.edu>,
   * Shaun's Version: [Super Pong] (http://shaunaxani.com/ICM/week2) 
 * "Tanya Campbell" <tc1886@nyu.edu>,"Thea Rae" <trd282@nyu.edu>,"Yilei Zhang" <yz1184@nyu.edu>
+
+Justin Peake & Karthik Patanjali - [Projectile Game](http://www.karthikpatanjali.com/Blogs/ICM/week2/)
