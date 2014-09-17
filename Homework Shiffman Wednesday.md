@@ -31,7 +31,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Tommy -- draw continuous & mousePressed (http://www.tommypayne.org/?p=136)
 * Andrew -- [Solar Winds Disturbing Migrations](http://ajlevine.com/itp/2014/09/17/solar-winds-disturbing-migration/)
 * Nick -- 
-* Song -- [The Circles With Perpetual Nervousness](http://www.songhitp.com/?p=45)
+* Song -- [And You Will Know Us By The Trail Of The Circles With Perpetual Nervousness](http://www.songhitp.com/?p=45)
 * Xi--
 * Marc -- 
 * Rebecca -- 
