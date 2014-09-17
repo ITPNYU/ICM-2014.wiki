@@ -32,4 +32,5 @@ Create a animated application. Start over from scratch and build something with 
 * "Xiaolong Mou" <xm425@nyu.edu>,"Yurika Mulase" <ym1233@nyu.edu>
 
 • Renata Kuba -- [Fireworks] (http://renatakuba.com/ICM/web-export/)
-• Jacob Wasserman + Joao -- [Keyboard tap] (http://jacobinthe.house/projects/ICM/week2/)
+
+* Jacob Wasserman + Joao -- [Keyboard tap] (http://jacobinthe.house/projects/ICM/week2/)
