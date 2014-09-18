@@ -14,12 +14,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 2. Create 2 different types of mouse interactions with if/else statements.
 3. Mid-week, swap your sketches and incorporate the other person’s sketch into your own.
 
-* FOR PEOPLE DOING IF/ELSE INTERACTION
-This is what I mean by different. The “logic” for the interaction must be different. Here are some different types to choose from. What other types are there?
-   - [Switch Button](https://github.com/shiffman/LearningProcessing/blob/master/chp05_conditionals/example_5_5_switchbutton/example_5_5_switchbutton.pde)
-   - [Fire Button](https://www.dropbox.com/sh/4l7cpc6f3tzebrn/AADjXF3RJJMvRfBbLzu3HlUda?dl=0)
-   - [Hold Button](https://github.com/shiffman/LearningProcessing/blob/master/chp05_conditionals/example_5_4_holdbutton/example_5_4_holdbutton.pde)
-   - [Rollover](https://github.com/shiffman/LearningProcessing/tree/master/chp05_conditionals/exercise_5_5_rollover)
+   - Different interaction types: [Switch Button](https://github.com/shiffman/LearningProcessing/blob/master/chp05_conditionals/example_5_5_switchbutton/example_5_5_switchbutton.pde) | [Fire Button](https://www.dropbox.com/sh/4l7cpc6f3tzebrn/AADjXF3RJJMvRfBbLzu3HlUda?dl=0) | [Hold Button](https://github.com/shiffman/LearningProcessing/blob/master/chp05_conditionals/example_5_4_holdbutton/example_5_4_holdbutton.pde) | [Rollover](https://github.com/shiffman/LearningProcessing/tree/master/chp05_conditionals/exercise_5_5_rollover)
 
 * REVIEW
    - [Examples from class](https://www.dropbox.com/sh/0x158g9pvaf4z03/AAB9B5omoA-N9MHcsPa-C8UMa?dl=0) 
