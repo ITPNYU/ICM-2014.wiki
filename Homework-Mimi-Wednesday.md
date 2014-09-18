@@ -6,6 +6,51 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch. 
 4. Place a **copy** of your sketch folder in our class' shared dropbox folder. (Look for it in email.)
 
+## Week 3
+* DO: Divide this week’s assignment into 2 parts:
+   1. Create many things on the screen with a for-loop.
+   2. Create 2 different types of mouse interactions with if/else statements.
+   3. Mid-week, swap your sketches and incorporate the other person’s sketch into your own.
+
+This is a great opportunity to practice naming your variables and commenting! Before handing your code over to your partner, try using CMD-T. Magic will happen.
+
+* FOR PEOPLE DOING IF/ELSE INTERACTION
+This is what I mean by different. The “logic” for the interaction must be different. Here are some different types to choose from. What other types are there?
+   - [Switch Button](https://github.com/shiffman/LearningProcessing/blob/master/chp05_conditionals/example_5_5_switchbutton/example_5_5_switchbutton.pde)
+   - [Fire Button](https://www.dropbox.com/sh/4l7cpc6f3tzebrn/AADjXF3RJJMvRfBbLzu3HlUda?dl=0)
+   - [Hold Button](https://github.com/shiffman/LearningProcessing/blob/master/chp05_conditionals/example_5_4_holdbutton/example_5_4_holdbutton.pde)
+   - [Rollover](https://github.com/shiffman/LearningProcessing/tree/master/chp05_conditionals/exercise_5_5_rollover)
+
+* REVIEW
+   - [Examples from class](https://www.dropbox.com/sh/0x158g9pvaf4z03/AAB9B5omoA-N9MHcsPa-C8UMa?dl=0) 
+   - Chapter 6 from Learning Processing.
+   - [WATCH VIDEOS 6.0-6.6](http://icm.shiffman.net/)
+   - EXAMPLES:  [Chapter 6](https://github.com/shiffman/LearningProcessing/tree/master/chp06_loops)
+   
+* READ, WATCH, RUN
+   - Chapter 7 from Learning Processing.
+   - [WATCH VIDEOS 7.0-7.3](http://icm.shiffman.net/)
+   - RUN EXAMPLES:  [Chapter 7](https://github.com/shiffman/LearningProcessing/tree/master/chp07_functions)
+   
+* ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
+
+### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
+* Name: Question
+
+### Add Your Homework
+* Your Name -- [Link Here](http://itp.nyu.edu/~dts204/icm2011/week1/).
+* Catherine -- 
+* Changyeon -- 
+* In Young -- 
+* Luke  -- 
+* Oryan -- 
+* Sergio -- 
+* Teresa -- 
+* Tigran 
+* Shiloh -- 
+* Yifan  -- 
+* Zhen --
+
 ## Week 2
 * DO
    - Create a animated application that moves and changes over time. 
