@@ -29,7 +29,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Maria --
 * Dalit --
 * Minju --
-* Louis --
+* Louis -- [Bouncing](http://www.louisminsky.com/?q=blog/computational-media/homework-3)
 * Jingwen --
 * Melissa --
 * Ross --
