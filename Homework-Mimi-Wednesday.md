@@ -8,11 +8,11 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## Week 3
 * DO: Divide this week’s assignment into 2 parts:
-   1. Create many things on the screen with a for-loop.
-   2. Create 2 different types of mouse interactions with if/else statements.
-   3. Mid-week, swap your sketches and incorporate the other person’s sketch into your own.
+   - This is a great opportunity to practice naming your variables and commenting! Before handing your code over to your partner, try using CMD-T. Magic will happen.
 
-This is a great opportunity to practice naming your variables and commenting! Before handing your code over to your partner, try using CMD-T. Magic will happen.
+1. Create many things on the screen with a for-loop.
+2. Create 2 different types of mouse interactions with if/else statements.
+3. Mid-week, swap your sketches and incorporate the other person’s sketch into your own.
 
 * FOR PEOPLE DOING IF/ELSE INTERACTION
 This is what I mean by different. The “logic” for the interaction must be different. Here are some different types to choose from. What other types are there?
