@@ -8,9 +8,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## Week 3
 * DO: Divide this week’s assignment into 2 parts:
-   1. Create many things on the screen with a for-loop.
-   2. Create 2 different types of mouse interactions with if/else statements.
-   3. Mid-week, swap your sketches and incorporate the other person’s sketch into your own.
+   - (1) Create many things on the screen with a for-loop.
+   - (2) Create 2 different types of mouse interactions with if/else statements.
+   - (3) Mid-week, swap your sketches and incorporate the other person’s sketch into your own.
    - This is a great opportunity to practice naming your variables and commenting! Before handing your code over to your partner, try using CMD-T. Magic will happen.
    - Different interaction types: [Switch Button](https://github.com/shiffman/LearningProcessing/blob/master/chp05_conditionals/example_5_5_switchbutton/example_5_5_switchbutton.pde) | [Fire Button](https://www.dropbox.com/sh/4l7cpc6f3tzebrn/AADjXF3RJJMvRfBbLzu3HlUda?dl=0) | [Hold Button](https://github.com/shiffman/LearningProcessing/blob/master/chp05_conditionals/example_5_4_holdbutton/example_5_4_holdbutton.pde) | [Rollover](https://github.com/shiffman/LearningProcessing/tree/master/chp05_conditionals/exercise_5_5_rollover)
 
