@@ -21,11 +21,12 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
 * Your question here.
+* Matt Romein -- If I want to start adding more math to my art where's a good place to start?
 
 ### Add Your Homework
 * Will --
 * Matt G --
-* Matt R --
+* Matt R -- [Discrete Sinusoidal Pathways] (http://www.itp-mromein.com/?p=51)
 * Maria --
 * Dalit --
 * Minju --
