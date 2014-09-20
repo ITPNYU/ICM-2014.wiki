@@ -29,7 +29,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Matt R -- [Discrete Sinusoidal Pathways] (http://www.itp-mromein.com/?p=51)
 * Maria --
 * Dalit --
-* Minju --
+* Minju -- [Interactive Coasters] (http://mjviviana.com/icm/135)
 * Louis -- [Bouncing](http://www.louisminsky.com/?q=blog/computational-media/homework-3)
 * Jingwen --
 * Melissa --
