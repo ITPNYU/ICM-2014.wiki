@@ -23,12 +23,13 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Your question here.
 * Matt Romein -- If I want to start adding more math to my art where's a good place to start?
 * Minju Kim -- What is difference between loop, such as for, while and recursive function?
+* Maria Fang -- Where should the mousePressed function go when you work with class?
 
 ### Add Your Homework
 * Will --
 * Matt G --
 * Matt R -- [Discrete Sinusoidal Pathways] (http://www.itp-mromein.com/?p=51)
-* Maria --
+* Maria -- [Fanta] (http://www.mariafangitp.com/2014/09/icm-w3-fanta/)
 * Dalit --
 * Minju -- [Interactive Coasters] (http://mjviviana.com/icm/135)
 * Louis -- [Bouncing](http://www.louisminsky.com/?q=blog/computational-media/homework-3)
