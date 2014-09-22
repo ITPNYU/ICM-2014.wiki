@@ -24,9 +24,10 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Matt Romein -- If I want to start adding more math to my art where's a good place to start?
 * Minju Kim -- What is difference between loop, such as for, while and recursive function?
 * Maria Fang -- Where should the mousePressed function go when you work with class?
+* Will Field -- Why do we need a constructor? Is it purely organizational? My sketch seemed to work even before I built one.
 
 ### Add Your Homework
-* Will --
+* Will -- [Surface Tension Revisited] (http://www.willjfield.com/?p=182)
 * Matt G --
 * Matt R -- [Discrete Sinusoidal Pathways] (http://www.itp-mromein.com/?p=51)
 * Maria -- [Fanta] (http://www.mariafangitp.com/2014/09/icm-w3-fanta/)
