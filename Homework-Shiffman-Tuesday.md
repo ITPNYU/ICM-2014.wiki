@@ -24,7 +24,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Matt Romein -- If I want to start adding more math to my art where's a good place to start?
 * Minju Kim -- What is difference between loop, such as for, while and recursive function?
 * Maria Fang -- Where should the mousePressed function go when you work with class?
-* Will Field -- Why do we need a constructor? Is it purely organizational? My sketch seemed to work even before I built one.
+* Will Field -- Why do we need a constructor? Is it purely organizational? My sketch seemed to work even before I built one. Also, how do you create a particle system that is able to run at a reasonable speed?
 
 ### Add Your Homework
 * Will -- [Surface Tension Revisited] (http://www.willjfield.com/?p=182)
