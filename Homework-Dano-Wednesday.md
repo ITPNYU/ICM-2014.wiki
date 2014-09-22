@@ -47,7 +47,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Crystal Brusch --
 * Gabriel Andrade -- 
 * Andy Sahlstrom --  
-* Francisco Ramirez --  
+* Francisco Ramirez -- [Natural User Interface #1] (https://fraco.squarespace.com/icm/2014/9/22/3-nui-study-1-mindwave) 
 * Ava Huang --  
 * Greg Housset -- 
 * Jiashan Wu --  
