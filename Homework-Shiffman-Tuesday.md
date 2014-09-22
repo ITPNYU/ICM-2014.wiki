@@ -43,7 +43,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ruudy --
 * Sam --
 * Marcelo --
-* Abhishek --
+* Abhishek -- [Pattycake] (http://shek.it/post/98173479077/pattycake-arduino-processing)
 * Manxue -- 
 * Paul --
 * Seth -- 
