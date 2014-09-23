@@ -23,7 +23,7 @@ Each week you must do the following:
 #### Post your homework here:
    - Natalia & Michael
    - Edson & Supreet
-   - Jaclyn & Kim
+   - Jaclyn & Kim        AV's link [http://kimsehyun.kr/2012/itp/galaxy-oddyssey/][AV's blog]
    - Joanna & David C.   David's link [http://www.davidcihelna.com/fall2014/the-baby-generator/]
    - David B. & Caroline
 
