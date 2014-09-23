@@ -42,7 +42,6 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Minju -- [Interactive Coasters] (http://mjviviana.com/icm/135)
 * Louis -- [Bouncing](http://www.louisminsky.com/?q=blog/computational-media/homework-3)
 * Jingwen --[Draw Triangles] (http://www.jingwenzhu.com/2014/09/icm-week3-assignment/)
-* Melissa --
 * Ross --
 * Kat --
 * Pat -- [You Pass Butter](http://obsesstheprocess.com/icm/week-3-arrays-and-butter/)
