@@ -53,7 +53,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Abhishek -- [Pattycake] (http://shek.it/post/98173479077/pattycake-arduino-processing)
 * Manxue -- 
 * Paul -- [simple driving] (http://pshiam-projects.net/ICM/wk2/)
-* Seth -- 
+* Seth -- [Pulse] (http://www.skranzler.com/blog/2014/9/23/pulse)
 
 ## Week 2
 
