@@ -32,7 +32,7 @@ Each week you must do the following:
    - Your name (optional) -- Your question.
    - How can I create a counter for animated games? e.g. to show a score.
    - David & Joanna: How do I say: "if either" or "but if" in code? For example, "if Car A crosses the END line firs announce Car A the winner, but if Car B crosses the END line first announce Car B the winner"? Would it be a form of "if else if" statement?
-   - Michael: Can you create a loop within draw()?
+   - Michael: How can I create a pattern of ellipses? 
    - David B.: Is there a limit to the number of conditional rules for a single sketch? 
    - Edson/Supreet: How do you import audio and make objects blink at time intervals?
 
