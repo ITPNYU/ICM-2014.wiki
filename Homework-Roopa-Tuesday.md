@@ -32,8 +32,7 @@ Each week you must do the following:
    - How can I create a counter for animated games? e.g. to show a score.
    - David & Joanna: How do I say: "if either or both" in code?
    - Michael: Can you create a loop within draw()?
-   - David B.: Is there a limit to the number of conditional rules for a single sketch?
-- Edson/Supreet: How do you make objects blink at time intervals, arcs jitter and import audio? 
+   - David B.: Is there a limit to the number of conditional rules for a single sketch? 
 
 
 
