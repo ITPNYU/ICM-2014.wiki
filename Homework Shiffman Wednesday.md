@@ -69,7 +69,7 @@ PREPARE FOR NEXT WEEK
 * Marc -- [Robotic Colors](https://marcabbey.squarespace.com/blog/2014/9/17/robotic-colors)
 * Rebecca -- [Psychedelic Pizza] (http://www.peachriot.com/psychedelic-pizza-animation-in-processing/)
 * Upasana -- 
-* Binyao --[M&Ms World](http://www.binyosun.com/);
+* Binyao --[M&Ms World](http://www.binyosun.com/category/icm);
 
 ## Week 1
 * SET UP:
