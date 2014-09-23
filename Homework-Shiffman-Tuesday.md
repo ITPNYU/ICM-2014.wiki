@@ -43,7 +43,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Minju -- [Interactive Coasters] (http://mjviviana.com/icm/135)
 * Louis -- [Bouncing](http://www.louisminsky.com/?q=blog/computational-media/homework-3)
 * Jingwen --[Draw Triangles] (http://www.jingwenzhu.com/2014/09/icm-week3-assignment/)
-* Ross --
+* Ross -- [Mechanical Turk's Ghost](https://www.dropbox.com/sh/yxvg4farf30zpz9/AADGxbSkIZbSbubSMbcmeHaBa?dl=0)
 * Kat -- [More cartwheeling stars!] (http://katsully.com/more-cartwheeling-stars/)
 * Pat -- [You Pass Butter](http://obsesstheprocess.com/icm/week-3-arrays-and-butter/)
 * Yining --[Flower] (http://www.yining1023.com/?p=111)
