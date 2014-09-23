@@ -5,6 +5,31 @@ Each week you must do the following:
 2. Post documentation of your work. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch. 
 3. Place a **copy** of your sketch folder in our class' shared dropbox folder. (I will send a link via email.)
 
+### Week 4
+* READ AND WATCH:
+   - Chapters 7-8 from [Learning Processing](http://www.learningprocessing.com). Reviews this week. Try the examples [here](https://github.com/shiffman/LearningProcessing).
+   - Videos [8.0-8.3](http://icm.shiffman.net). Previews next week's content.
+
+* DO:
+   - Re-organize the code of a previous assignment or example using functions. If you are inspired by the power of modularity, feel free to elaborate on the assignment. You can work individually or in pairs (no pairs will be assigned this week.)
+   - Post a question below about this week's content or assignment. [Here are some examples](https://github.com/ITPNYU/ICM-2014/wiki/Examples-Questions) of how to ask or phrase questions!
+
+#### Post your homework here:
+   - AV:
+   - Catherine:
+   - Caroline:
+   - David B.:
+   - David C.:
+   - Edson:
+   - Joanna:
+   - Jaclyn:
+   - Michael:
+   - Natalia:
+   - Supreet:
+
+#### Post your question here:
+   - Your name (optional) -- Your question.
+
 ### Week 3
 * READ AND WATCH:
    - Chapters 5-6 from [Learning Processing](http://www.learningprocessing.com). Reviews this week. Try the book examples [here](https://github.com/shiffman/LearningProcessing).
