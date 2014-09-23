@@ -23,7 +23,7 @@ Each week you must do the following:
 #### Post your homework here:
    - Natalia & Michael
    - Edson & Supreet [Edson's blog] (https://medium.com/@edsonsoares/dj-table-sketch-19b862da9e80)
-   - Jaclyn & Kim        AV's link [AV's blog](http://kimsehyun.kr/2012/itp/galaxy-oddyssey/) {Jaclyn's Blog] (http://www.jaclynwickham.com/?p=203)
+   - Jaclyn & Kim        AV's link [AV's blog](http://kimsehyun.kr/2012/itp/galaxy-oddyssey/) [Jaclyn's Blog] (http://www.jaclynwickham.com/?p=203)
    - Joanna & David C.   David's link [http://www.davidcihelna.com/fall2014/the-baby-generator/] 
                          Joanna [http://www.iamjoanna.com/blog/?p=58]
    - David B. & Caroline  [Pong code and screenshots](https://plus.google.com/107388563591677104970/posts/VGE2ziPYwdu)
