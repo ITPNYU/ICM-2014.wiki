@@ -17,12 +17,13 @@ PREPARE FOR NEXT WEEK
   * [Videos 7.0 - 7.3](http://icm.shiffman.net/7.0/) cover conditionals and loops in Processing.
   * The same material can be found in chapter 7 in Learning Processing.
 
-* ASK QUESTIONS: Contribute questions below. (Name optional.) 
+ASK QUESTIONS: Contribute questions below. (Name optional.) 
 
 ### Questions
 * your question here
 
 ### Add Your Homework
+(post as a pair or individually, either is ok)
 * Cole, Binyao
 * Yingjie, Upasana
 * Sehwan, Rebecca
