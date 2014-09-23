@@ -28,6 +28,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jingwen Zhu -- How to calculate the time mousePressed and use the time as a variable?
 * Pat -- Can we go over noise() in class if we get the chance please? 
 * Ruudy X Liu -- Haven't done 100% encapsulation in coding for a while, wonder if we can briefly go over the exact definition of it. Also, got bug in my processing sketch, might need help.
+* Yining -- How to make petals change position separately, when the code drawing every petal written in a rotate() series? Except moving the mouse, is there any more interesting way for interaction?
  
 
 ### Add Your Homework
@@ -43,7 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ross --
 * Kat --
 * Pat -- [You Pass Butter](http://obsesstheprocess.com/icm/week-3-arrays-and-butter/)
-* Yining --
+* Yining --[Flower] (http://www.yining1023.com/?p=111)
 * Ruudy --[Laser Fun Class Style](http://www.liuruudy.com/icm-week3-assignment-laser-fun-class-style/)
 * Sam --
 * Marce -- [Stars](http://www.marcesp.com/icm-homework-week-3-functions-dancing-stars/)
