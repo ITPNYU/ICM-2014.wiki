@@ -29,6 +29,7 @@ Each week you must do the following:
 
 #### Post a question here:
    - Your name (optional) -- Your question.
+   - How can I create a counter for animated games? e.g. to show a score.
 
 ### Week 2
 * READ AND WATCH:
