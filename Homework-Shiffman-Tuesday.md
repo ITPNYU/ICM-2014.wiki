@@ -51,7 +51,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Sam --
 * Marce -- [Stars](http://www.marcesp.com/icm-homework-week-3-functions-dancing-stars/)
 * Abhishek -- [Pattycake] (http://shek.it/post/98173479077/pattycake-arduino-processing)
-* Manxue -- 
+* Manxue -- [Metabolism] (http://www.manxuew.com/?p=94)
 * Paul -- [simple driving] (http://pshiam-projects.net/ICM/wk2/)
 * Seth -- [Pulse] (http://www.skranzler.com/blog/2014/9/23/pulse)
 
