@@ -25,7 +25,7 @@ Each week you must do the following:
    - Edson & Supreet
    - Jaclyn & Kim        AV's link [AV's blog](http://kimsehyun.kr/2012/itp/galaxy-oddyssey/)
    - Joanna & David C.   David's link [http://www.davidcihelna.com/fall2014/the-baby-generator/]
-   - David B. & Caroline
+   - David B. & Caroline  [Pong code and screenshots](https://plus.google.com/107388563591677104970/posts/VGE2ziPYwdu)
 
 #### Post a question here:
    - Your name (optional) -- Your question.
