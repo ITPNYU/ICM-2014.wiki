@@ -31,6 +31,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ruudy X Liu -- Haven't done 100% encapsulation in coding for a while, wonder if we can briefly go over the exact definition of it. Also, got bug in my processing sketch, might need help.
 * Yining -- How to make petals change position separately, when the code drawing every petal written in a rotate() series? Except moving the mouse, is there any more interesting way for interaction?
 * Matt G -- I have made a class for my object, but I'm confused about how to have multiple instances of the class onscreen. 
+* Manxue -- Can we transmit variable in different functions? Is it possible to make 'random' not absolutely random,I mean if I say: a=random(0,30). Is there any function to make a=random(0,10) in most time but (10,30)occasionally，a little bit like lerp(),but for quantity.
  
 
 ### Add Your Homework
