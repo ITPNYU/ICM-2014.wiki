@@ -24,7 +24,7 @@ Each week you must do the following:
    - Natalia & Michael
    - Edson & Supreet
    - Jaclyn & Kim
-   - Joanna & David C.
+   - Joanna & David C.   David's link [http://www.davidcihelna.com/fall2014/the-baby-generator/]
    - David B. & Caroline
 
 #### Post a question here:
