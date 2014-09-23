@@ -10,7 +10,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * READ AND WATCH:
    - Chapters 5-6 from [Learning Processing](http://www.learningprocessing.com). Reviews this week. Try the book examples [here](https://github.com/shiffman/LearningProcessing).
    - ["Hackers and Painters"](http://www.paulgraham.com/hp.html) by Paul Graham
-   - [Videos 7.0-7.3](http://icm..shiffman.net). Previews next week's content (functions & objects, part 1).
+   - [Videos 7.0-7.3](http://icm.shiffman.net). Previews next week's content (functions & objects, part 1).
 
 * DO:
    - Homework: In general this week, you should work with rule-based animation, motion, and interaction. You can use the ideas below or invent your own assignment. Start by working in pairs according to the wiki. Can you divide an idea into two parts and combine those parts? Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually. Some ideas:
