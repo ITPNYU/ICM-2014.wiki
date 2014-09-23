@@ -29,6 +29,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Pat -- Can we go over noise() in class if we get the chance please? 
 * Ruudy X Liu -- Haven't done 100% encapsulation in coding for a while, wonder if we can briefly go over the exact definition of it. Also, got bug in my processing sketch, might need help.
 * Yining -- How to make petals change position separately, when the code drawing every petal written in a rotate() series? Except moving the mouse, is there any more interesting way for interaction?
+* Matt G -- I have made a class for my object, but I'm confused about how to have multiple instances of the class onscreen. 
  
 
 ### Add Your Homework
