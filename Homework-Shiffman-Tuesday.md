@@ -35,7 +35,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Add Your Homework
 * Will -- [Surface Tension Revisited] (http://www.willjfield.com/?p=182)
-* Matt G --
+* Matt G -- [Glob] (http://www.mattgoral-itp.com/?p=30)
 * Matt R -- [Discrete Sinusoidal Pathways] (http://www.itp-mromein.com/?p=51)
 * Maria -- [Fanta] (http://www.mariafangitp.com/2014/09/icm-w3-fanta/)
 * Dalit --
