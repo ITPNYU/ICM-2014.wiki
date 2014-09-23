@@ -27,6 +27,7 @@ Each week you must do the following:
    - Joanna & David C.   David's link [http://www.davidcihelna.com/fall2014/the-baby-generator/] 
                          Joanna [http://www.iamjoanna.com/blog/?p=58]
    - David B. & Caroline  [Pong code and screenshots](https://plus.google.com/107388563591677104970/posts/VGE2ziPYwdu)
+[Caroline's blog](http://www.crispythought.com/icm-wk3-interaction/)
 
 #### Post a question here:
    - Your name (optional) -- Your question.
