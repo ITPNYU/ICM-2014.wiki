@@ -44,7 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Louis -- [Bouncing](http://www.louisminsky.com/?q=blog/computational-media/homework-3)
 * Jingwen --[Draw Triangles] (http://www.jingwenzhu.com/2014/09/icm-week3-assignment/)
 * Ross --
-* Kat --
+* Kat -- [More cartwheeling stars!] (http://katsully.com/more-cartwheeling-stars/)
 * Pat -- [You Pass Butter](http://obsesstheprocess.com/icm/week-3-arrays-and-butter/)
 * Yining --[Flower] (http://www.yining1023.com/?p=111)
 * Ruudy --[Laser Fun Class Style](http://www.liuruudy.com/icm-week3-assignment-laser-fun-class-style/)
