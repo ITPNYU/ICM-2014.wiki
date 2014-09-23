@@ -39,7 +39,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Melissa --
 * Ross --
 * Kat --
-* Pat --
+* Pat -- [You Pass Butter](http://obsesstheprocess.com/icm/week-3-arrays-and-butter/)
 * Yining --
 * Ruudy --
 * Sam --
