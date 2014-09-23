@@ -27,6 +27,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
 * Name: Question
+* Sergio: How can i assingn a random color value to the objects inside a for loop (different color to each one of them) but only when the sketch starts?
 
 ### Add Your Homework
 * Your Name -- [Link Here](http://itp.nyu.edu/~dts204/icm2011/week1/).
