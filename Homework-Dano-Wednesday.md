@@ -33,9 +33,10 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
 
+
 <a name="quest"></a>
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
-* Your question here.
+* Ashley - Is there a way to turn a PImage into an object to manipulate? (Such as an ellipse)
 
 
 <a name="hw"></a>
