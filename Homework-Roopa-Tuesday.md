@@ -24,13 +24,14 @@ Each week you must do the following:
    - Natalia & Michael
    - Edson & Supreet [Edson's blog] (https://medium.com/@edsonsoares/dj-table-sketch-19b862da9e80)
    - Jaclyn & Kim        AV's link [AV's blog](http://kimsehyun.kr/2012/itp/galaxy-oddyssey/)
-   - Joanna & David C.   David's link [http://www.davidcihelna.com/fall2014/the-baby-generator/]
+   - Joanna & David C.   David's link [http://www.davidcihelna.com/fall2014/the-baby-generator/] 
+                         Joanna [http://www.iamjoanna.com/blog/?p=58]
    - David B. & Caroline  [Pong code and screenshots](https://plus.google.com/107388563591677104970/posts/VGE2ziPYwdu)
 
 #### Post a question here:
    - Your name (optional) -- Your question.
    - How can I create a counter for animated games? e.g. to show a score.
-   - David & Joanna: How do I say: "if either or both" in code?
+   - David & Joanna: How do I say: "if either" or "but if" in code? For example, "if Car A crosses the END line firs announce Car A the winner, but if Car B crosses the END line first announce Car B the winner"? Would it be a form of "if else if" statement?
    - Michael: Can you create a loop within draw()?
    - David B.: Is there a limit to the number of conditional rules for a single sketch? 
    - Edson/Supreet: How do you import audio and make objects blink at time intervals?
