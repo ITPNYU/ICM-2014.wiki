@@ -26,7 +26,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Maria Fang -- Where should the mousePressed function go when you work with class?
 * Will Field -- Why do we need a constructor? Is it purely organizational? My sketch seemed to work even before I built one. Also, how do you create a particle system that is able to run at a reasonable speed?
 * Jingwen Zhu -- How to calculate the time mousePressed and use the time as a variable?
-* Pat -- Can we go over noise() in class if we get the chance please?  
+* Pat -- Can we go over noise() in class if we get the chance please? 
+* Ruudy X Liu -- Haven't done 100% encapsulation in coding for a while, wonder if we can briefly go over the exact definition of it. Also, got bug in my processing sketch, might need help.
+ 
 
 ### Add Your Homework
 * Will -- [Surface Tension Revisited] (http://www.willjfield.com/?p=182)
@@ -42,7 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Kat --
 * Pat -- [You Pass Butter](http://obsesstheprocess.com/icm/week-3-arrays-and-butter/)
 * Yining --
-* Ruudy --
+* Ruudy --[Laser Fun Class Style](http://www.liuruudy.com/icm-week3-assignment-laser-fun-class-style/)
 * Sam --
 * Marce -- [Stars](http://www.marcesp.com/icm-homework-week-3-functions-dancing-stars/)
 * Abhishek -- [Pattycake] (http://shek.it/post/98173479077/pattycake-arduino-processing)
