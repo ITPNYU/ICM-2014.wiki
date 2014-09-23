@@ -31,7 +31,6 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Add Your Homework
 * Your Name -- [Link Here](http://itp.nyu.edu/~dts204/icm2011/week1/).
-* Catherine -- 
 * Changyeon -- 
 * In Young -- 
 * Luke  -- 
