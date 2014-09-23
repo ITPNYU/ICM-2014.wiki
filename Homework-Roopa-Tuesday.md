@@ -31,6 +31,8 @@ Each week you must do the following:
    - Your name (optional) -- Your question.
    - How can I create a counter for animated games? e.g. to show a score.
    - David & Joanna: How do I say: "if either or both" in code?
+   - Michael: Can you create a loop within draw()?
+
 
 ### Week 2
 * READ AND WATCH:
