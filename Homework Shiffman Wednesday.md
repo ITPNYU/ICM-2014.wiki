@@ -25,6 +25,7 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 * In video 5.4, I still don’t understand why speed  * .9 breaks the bouncing ball. Can we review why that is? I encountered some similar glitches when I was writing loops. (Rebecca)
 * For reusability with functions, how would you use the star() function from video 7.3 in a loop? (Basically how would you do the exercise you give at the end of the video?) (Rebecca)
 * Can we go over how you would change the size of the squares in the grid relative to the distance from the center of the screen (in addition to the color) in [this example] (https://vimeo.com/107035486)? (Rebecca)
+* How can you make a pattern [like this] (http://a1.dspnimg.com/data/l/533736565620_4z8XVFoS_l.jpg) where the little squares alternate? (Rebecca)
 
 ### Add Your Homework
 (post as a pair or individually, either is ok)
