@@ -22,7 +22,7 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 ### Questions
 * Could you explain set() and get()? Because I could not understand them in processing reference. Thanks!
 * Can you go over the rectangles progressing in a spiral example? ©
-* In video 5.4, I still don’t understand why speed  * .9 breaks the bouncing ball. Can we go over that? (Rebecca)
+* In video 5.4, I still don’t understand why speed  * .9 breaks the bouncing ball. Can we review why that is? I encountered some similar glitches when I was writing loops. (Rebecca)
 * For reusability with functions, how would you use the star() function from video 7.3 in a loop? (Basically how would you do the exercise you give at the end of the video?) (Rebecca)
 * Can we go over how you would change the size of the squares in the grid relative to the distance from the center of the screen (in addition to the color) in [this example] (https://vimeo.com/107035486)? (Rebecca)
 
