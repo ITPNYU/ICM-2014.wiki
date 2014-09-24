@@ -31,7 +31,7 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 ### Add Your Homework
 (post as a pair or individually, either is ok)
 * Cole, Binyao -- [Cole/Binyao] (http://itp.coleorloff.com/icm-week-3-objects-and-control/)
-* Brady, Upasana -- [Upasana/Brady](http://www.yingjiebei.com/?p=121)
+* Brady, Upasana -- [Upasana / Brady](http://www.yingjiebei.com/?p=121) Chrysler Building
 * Sehwan, Rebecca -- [Rebecca's HW] (http://www.peachriot.com/animated-patterns-using-loops/), [Sehwan's 1_Circles Fall](http://thinkingclay.com/index.php/week3_-circles-fall/), [Sehwan's 2_Changing patterns] (http://thinkingclay.com/index.php/week3_-changing-patterns-1/)
 * Soni, Marc -- [Flying Dutchman](https://marcabbey.squarespace.com/blog/2014/9/24/flying-dutchman)
 * Martin, Xi--[Chasing Car](http://www.ellenxiliu.com/icmProject/week3/)
