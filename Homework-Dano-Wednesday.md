@@ -49,7 +49,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Gabriel Andrade -- 
 * Andy Sahlstrom --  
 * Francisco Ramirez -- [Natural User Interface #1] (https://fraco.squarespace.com/icm/2014/9/22/3-nui-study-1-mindwave) 
-* Ava Huang --  
+* Ava Huang -- [Lightning Pong] (http://www.imavahuang.com/?p=58)  
 * Greg Housset -- [Space Cannon V2](http://www.madebygreg.co/for-loops-if-statements-and-a-couple-booleans-too/)
 * Jiashan Wu --  [Runaway Emojicon] (http://itp.fromjia.com/?p=137)
 * Hugo  -- 
