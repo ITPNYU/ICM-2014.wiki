@@ -44,7 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 <a name="hw"></a>
 ### Add Your Homework
 * Joseph Mango -- [Pong](http://jmangoitp.com/icm-3/)
-* Brett Stiller -- [Three Loaves,half baked](http://brettstiller.xyz/?p=248)
+* Brett Stiller -- [Three Loaves, half baked](http://brettstiller.xyz/?p=248)
 * Ashley Cortez -- 
 * Melissa Felderman -- 
 * Crystal Brusch --
