@@ -38,12 +38,13 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
 * Ashley - Is there a way to turn a PImage into an object to manipulate? (Such as an ellipse)
 * Jia - What is the best way to create a pattern of shapes where each shape rotates around its center? What is the best way to create a pattern of elements that continuously flow in the background? 
+* Brett - Combining elements of different sketches doesn't appear as simple as just 'cutting and pasting'. Could you go over the rules of hierarchy in 'draw'?
 
 
 <a name="hw"></a>
 ### Add Your Homework
 * Joseph Mango -- [Pong](http://jmangoitp.com/icm-3/)
-* Brett Stiller --
+* Brett Stiller -- [Three Loaves,half baked](http://brettstiller.xyz/?p=248)
 * Ashley Cortez -- 
 * Melissa Felderman -- 
 * Crystal Brusch --
