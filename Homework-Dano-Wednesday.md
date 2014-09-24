@@ -57,7 +57,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
    -Work Shoulder To Shoulder for a While  (you can continue to work together on a single project if you choose).
     * Melissa and Brett
-    * Nikolaj and  Crystal
+    * Nikolaj and  Crystal [Please do not smile at strangers] (http://nikolajpetersen.com/?p=80)
     * Andy and Jia
     * Francisco and Greg
     * Ashley: [Earth Pong] (http://www.ashleyaplomb.com/2014/09/week-3-processing-the-world-et-al/) and  Magdalena 
