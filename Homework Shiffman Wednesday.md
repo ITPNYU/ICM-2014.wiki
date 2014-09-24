@@ -26,7 +26,7 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 (post as a pair or individually, either is ok)
 * Cole, Binyao
 * Yingjie, Upasana
-* Sehwan, Rebecca
+* Sehwan, Rebecca -- [Rebecca's HW] (http://www.peachriot.com/animated-patterns-using-loops/)
 * Soni, Marc
 * Martin, Xi
 * Tommy, Song -- http://www.tommypayne.org/?p=161
