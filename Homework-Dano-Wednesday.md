@@ -84,7 +84,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Joseph Mango -- [Pong](http://jmangoitp.com/icm-3/)
 * Brett Stiller -- [Three Loaves, half baked](http://brettstiller.xyz/?p=248)
 * Ashley Cortez -- [Earth Pong] (http://www.ashleyaplomb.com/2014/09/week-3-processing-the-world-et-al/)
-* Melissa Felderman -- [PONGTE] (http://www.feldiblog.com/?p=97)
+* Melissa Felderman -- [PONGYE] (http://www.feldiblog.com/?p=97)
 * Crystal Brusch -- [Flashy] (http://www.playlevelone.com/?p=110)
 * Gabriel Andrade -- [4ever young](http://www.gandradep.com/?p=99)
 * Andy Sahlstrom --  [3 men and a little pong] (http://www.abstract-assembly.com/)
