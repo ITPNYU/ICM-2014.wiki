@@ -42,7 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 <a name="hw"></a>
 ### Add Your Homework
-* Joseph Mango -- 
+* Joseph Mango -- [Pong](http://jmangoitp.com/icm-3/)
 * Brett Stiller --
 * Ashley Cortez -- 
 * Melissa Felderman -- 
