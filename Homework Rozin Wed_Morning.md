@@ -43,4 +43,4 @@ Create a animated application. Start over from scratch and build something with 
 
 WEEK 3
 * Renata Kuba [notes] (http://renatakuba.com/ICM/Task_week3/web-export/index.html)
-* Craig Pickard [Jet Game] (http://www.craigwentdigital.com/2014/09/icm-week-3-game-design/)
+* Craig Pickard -- [Jet Game] (http://www.craigwentdigital.com/2014/09/icm-week-3-game-design/)
