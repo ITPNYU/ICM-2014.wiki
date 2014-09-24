@@ -30,6 +30,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Sergio: How can i give a random color value to the objects inside a for loop (different color to each one of them) but only when the sketch starts?
 * Oryan: Is there a way to "stop" a for-loop without conditioning (if,else)?
 * Sergio: When should we use mouse interactions as "if" statements and when as Functions? e.g. "if (mousePressed);" vs "void mousePressed();"
+* Oryan: Is there an else expression to a while/for loop? eg: x > endX BUT not larger then x1.
 
 ### Add Your Homework
 * Your Name -- [Link Here](http://itp.nyu.edu/~dts204/icm2011/week1/).
