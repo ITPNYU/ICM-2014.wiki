@@ -40,7 +40,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jia - What is the best way to create a pattern of shapes where each shape rotates around its center? What is the best way to create a pattern of elements that continuously flow in the background? 
 * Brett - Combining elements of different sketches doesn't appear as simple as just 'cutting and pasting'. Could you go over the rules of hierarchy in 'draw'?
 * Crystal - Can I affect generated shapes in a particular area? If I use a for loop, none of those generated shapes have an individual assignment that I can refer to so I can manipulate their movement independent of all the other shapes. Can I assign variables in a for loop too?
-
+* Ava - What can I do if I want something to change in a certain condition but don't want it to be replaced when it's no longer included in the conditional statement?  
 
 <a name="hw"></a>
 ### Add Your Homework
