@@ -42,6 +42,6 @@ Create a animated application. Start over from scratch and build something with 
 * Ainsley O'Connell [Bull's Eye] (http://www.ainsleyoc.com/comp-media/animated-application/)
 
 WEEK 3
-* Renata Kuba [notes] (http://renatakuba.com/ICM/Task_week3/web-export/index.html)
+* Renata Kuba -- [notes] (http://renatakuba.com/ICM/Task_week3/web-export/index.html)
 * Craig Pickard -- [Jet Game] (http://www.craigwentdigital.com/2014/09/icm-week-3-game-design/)
-* João Costa [Sound Grid] (http://blog.costajoao.com/subs/icm/icm-week-3/)
+* João Costa -- [Sound Grid] (http://blog.costajoao.com/subs/icm/icm-week-3/)
