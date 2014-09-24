@@ -32,6 +32,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Sergio: When should we use mouse interactions as "if" statements and when as Functions? e.g. "if (mousePressed);" vs "void mousePressed();"
 * Oryan: Is there an else expression to a while/for loop? eg: x > endX BUT not larger then x1.
 * Teresa: How do I make loops stop?
+* Luke: How can I slow down the frame?
 
 ### Add Your Homework
 * Your Name -- [Link Here](http://itp.nyu.edu/~dts204/icm2011/week1/).
