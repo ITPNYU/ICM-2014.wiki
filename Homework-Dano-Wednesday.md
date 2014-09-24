@@ -77,13 +77,14 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Crystal - Can I affect generated shapes in a particular area? If I use a for loop, none of those generated shapes have an individual assignment that I can refer to so I can manipulate their movement independent of all the other shapes. Can I assign variables in a for loop too?
 * Ava - What can I do if I want something to change in a certain condition but don't want it to be replaced when it's no longer included in the conditional statement?  
 * Gabriel - How can i put a delay to a specific part of the code?
+* Melissa - How do I make a game over sreen before the game restarts? 
 
 <a name="hw"></a>
 ### Add Your Homework
 * Joseph Mango -- [Pong](http://jmangoitp.com/icm-3/)
 * Brett Stiller -- [Three Loaves, half baked](http://brettstiller.xyz/?p=248)
 * Ashley Cortez -- 
-* Melissa Felderman -- 
+* Melissa Felderman -- [PONGTE] (http://www.feldiblog.com/?p=97)
 * Crystal Brusch -- [Flashy] (http://www.playlevelone.com/?p=110)
 * Gabriel Andrade -- [4ever young](http://www.gandradep.com/?p=99)
 * Andy Sahlstrom --  [3 men and a little pong] (http://www.abstract-assembly.com/)
