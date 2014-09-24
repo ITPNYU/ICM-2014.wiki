@@ -31,7 +31,7 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 (post as a pair or individually, either is ok)
 * Cole, Binyao -- [Cole/Binyao] (http://itp.coleorloff.com/icm-week-3-objects-and-control/)
 * Yingjie, Upasana
-* Sehwan, Rebecca -- [Rebecca's HW] (http://www.peachriot.com/animated-patterns-using-loops/)
+* Sehwan, Rebecca -- [Rebecca's HW] (http://www.peachriot.com/animated-patterns-using-loops/), [Sehwan's 1_Circles Fall](http://thinkingclay.com/index.php/week3_-circles-fall/),[Sehwan's 2_Changing patterns] (http://thinkingclay.com/index.php/week3_-changing-patterns-1/)
 * Soni, Marc
 * Martin, Xi
 * Tommy, Song -- http://www.tommypayne.org/?p=161
