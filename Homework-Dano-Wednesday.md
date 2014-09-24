@@ -6,6 +6,41 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch [here](#hw). 
 4. Place a **copy** of your sketch folder in our class' [Google Drive Folder](https://drive.google.com/a/nyu.edu/?tab=mo#folders/0B8tvs6qSwn3lRlhxZTRsSGpqa0U).
 
+
+### Week 4
+* READ AND WATCH:
+   - Chapters 7-8 from [Learning Processing](http://www.learningprocessing.com). Reviews this week. Try the examples [here](https://github.com/shiffman/LearningProcessing).
+   - Videos [8.0-8.3](http://icm.shiffman.net). Previews next week's content.
+
+* DO:
+   - Re-organize the code of a previous assignment or example using functions. Keep your draw() loop as clean as you possibly can, and do as much as possible in functions. If you are inspired by the power of modularity, feel free to elaborate on the assignment. You can work individually or in pairs (no pairs will be assigned this week.)
+   - Post a question below about this week's content or assignment. [Here are some examples](https://github.com/ITPNYU/ICM-2014/wiki/Examples-Questions) of how to ask or phrase questions!
+
+
+* ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
+
+
+<a name="quest"></a>
+### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
+
+<a name="hw"></a>
+### Add Your Homework
+* Joseph Mango --
+* Brett Stiller -- 
+* Ashley Cortez -- 
+* Melissa Felderman -- 
+* Crystal Brusch -- 
+* Gabriel Andrade -- 
+* Andy Sahlstrom --  
+* Francisco Ramirez --
+* Ava Huang -- 
+* Greg Housset -- 
+* Jiashan Wu -- 
+* Hugo  -- 
+* Magdalena --
+* Nikolaj -- 
+
+
 ### Week 3
 * READ AND WATCH:
    - Chapters 5-6 from [Learning Processing](http://www.learningprocessing.com). Reviews this week. Try the book examples [here](https://github.com/shiffman/LearningProcessing).
@@ -58,7 +93,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Hugo  -- [Get Out!] (http://hugoluc.com/?p=52)
 * Magdalena --
 * Nikolaj -- 
-* Xiaolong Mou --
+
 
 
 
