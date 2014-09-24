@@ -37,6 +37,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 <a name="quest"></a>
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
 * Ashley - Is there a way to turn a PImage into an object to manipulate? (Such as an ellipse)
+* Jia - What is the best way to create a pattern of shapes where each shape rotates around its center? What is the best way to create a pattern of elements that continuously flow in the background? 
 
 
 <a name="hw"></a>
