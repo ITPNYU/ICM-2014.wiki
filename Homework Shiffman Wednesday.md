@@ -33,7 +33,7 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 * Yingjie, Upasana
 * Sehwan, Rebecca -- [Rebecca's HW] (http://www.peachriot.com/animated-patterns-using-loops/), [Sehwan's 1_Circles Fall](http://thinkingclay.com/index.php/week3_-circles-fall/), [Sehwan's 2_Changing patterns] (http://thinkingclay.com/index.php/week3_-changing-patterns-1/)
 * Soni, Marc
-* Martin, Xi
+* Martin, Xi--[Chasing Car](http://www.ellenxiliu.com/icmProject/week3/)
 * Tommy, Song -- http://www.tommypayne.org/?p=161
 * AJ, Nick
 
