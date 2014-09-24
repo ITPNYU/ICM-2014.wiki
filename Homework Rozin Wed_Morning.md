@@ -40,3 +40,6 @@ Create a animated application. Start over from scratch and build something with 
 * Maya & Kaini -[Creative Explosion] (http://www.mayamoosh.com/wp-content/uploads/projects/ICM_week2/web-export/index.html)
 * Daria Bojko [Let's Draw Squares!] (http://dariarosedesigns.com/ICM/Week-2/web-export/)
 * Ainsley O'Connell [Bull's Eye] (http://www.ainsleyoc.com/comp-media/animated-application/)
+
+WEEK 3
+* Renata Kuba [notes] (http://renatakuba.com/ICM/Task_week3/web-export/index.html)
