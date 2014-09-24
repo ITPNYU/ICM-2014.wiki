@@ -27,7 +27,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Add Your Homework
 * Joseph Mango --
 * Brett Stiller -- 
-* Ashley Cortez -- [Earth Pong](http://www.ashleyaplomb.com/2014/09/week-3-processing-the-world-et-al/)
+* Ashley Cortez --
 * Melissa Felderman -- 
 * Crystal Brusch -- 
 * Gabriel Andrade -- 
@@ -60,7 +60,7 @@ A big part of learning at ITP is learning from each other. So share your work an
     * Nikolaj and  Crystal
     * Andy and Jia
     * Francisco and Greg
-    * Ashley and  Magdalena 
+    * Ashley: [Earth Pong] (http://www.ashleyaplomb.com/2014/09/week-3-processing-the-world-et-al/) and  Magdalena 
     * Ava and Joe
     * Hugo and Gabriel 
 
