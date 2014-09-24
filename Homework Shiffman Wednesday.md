@@ -20,7 +20,7 @@ PREPARE FOR NEXT WEEK
 ASK QUESTIONS: Contribute questions below. (Name optional.) 
 
 ### Questions
-* your question here
+* Could you explain set() and get()? Because I could not understand them in processing reference. Thanks!
 
 ### Add Your Homework
 (post as a pair or individually, either is ok)
