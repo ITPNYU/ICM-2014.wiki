@@ -55,7 +55,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ava Huang -- [Lightning Pong] (http://www.imavahuang.com/?p=58)  
 * Greg Housset -- [Space Cannon V2](http://www.madebygreg.co/for-loops-if-statements-and-a-couple-booleans-too/)
 * Jiashan Wu --  [Runaway Emojicon] (http://itp.fromjia.com/?p=137)
-* Hugo  -- 
+* Hugo  -- [Get Out!] (http://hugoluc.com/?p=52)
 * Magdalena --
 * Nikolaj -- 
 * Xiaolong Mou --
