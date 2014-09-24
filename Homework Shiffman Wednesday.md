@@ -21,10 +21,11 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 
 ### Questions
 * Could you explain set() and get()? Because I could not understand them in processing reference. Thanks!
+* Can you go over the rectangles progressing in a spiral example? ©
 
 ### Add Your Homework
 (post as a pair or individually, either is ok)
-* Cole, Binyao
+* Cole, Binyao -- [Cole/Binyao] (http://itp.coleorloff.com/icm-week-3-objects-and-control/)
 * Yingjie, Upasana
 * Sehwan, Rebecca -- [Rebecca's HW] (http://www.peachriot.com/animated-patterns-using-loops/)
 * Soni, Marc
