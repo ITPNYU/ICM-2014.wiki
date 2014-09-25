@@ -43,7 +43,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Sergio -- 
 * Teresa -- 
 * Tigran 
-* Shiloh -- 
+* Shiloh -- [Flying Bart](shilohyangzhao.com/icm/week3).
 * Yifan  -- 
 * Zhen --
 
