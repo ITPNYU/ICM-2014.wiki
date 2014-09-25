@@ -41,7 +41,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Luke  -- 
 * Oryan -- 
 * Sergio -- 
-* Teresa -- 
+* Teresa -- [Target Practice](http://flourlamb.tumblr.com/post/98353170642/target-practice)
 * Tigran 
 * Shiloh -- [Flying Bart](http://www.shilohyangzhao.com/icm/week3).
 * Yifan  -- 
