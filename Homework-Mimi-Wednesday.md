@@ -6,6 +6,40 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch. 
 4. Place a **copy** of your sketch folder in our class' shared dropbox folder. (Look for it in email.)
 
+
+## Week 4
+* DO: 
+   - Re-organize your code into functions.
+   - Try to make your functions take parameters so you can re-use them in a different sketch.
+
+* REVIEW
+   - [Examples from class](https://www.dropbox.com/sh/naue6eh55wnmf65/AAAoQGDxaKdmAAx_VrNZiKqNa?dl=0) 
+   - Chapter 7 from Learning Processing
+   - EXAMPLES:  [Chapter 7](https://github.com/shiffman/LearningProcessing/tree/master/chp07_functions)
+   
+* READ, WATCH, RUN
+   - Chapter 8 from Learning Processing.
+   - [WATCH VIDEOS 8.0-8.3](http://icm.shiffman.net/)
+   - RUN EXAMPLES:  [Chapter 8](https://github.com/shiffman/LearningProcessing/tree/master/chp08_objects)
+   
+* ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
+
+### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
+* Name: Question
+
+### Add Your Homework
+* Your Name -- [Link Here](http://itp.nyu.edu/~dts204/icm2011/week1/).
+* Changyeon -- 
+* In Young -- 
+* Luke  -- 
+* Oryan -- 
+* Sergio -- 
+* Teresa -- 
+* Tigran 
+* Shiloh -- 
+* Yifan  -- 
+* Zhen --
+
 ## Week 3
 * DO: Divide this week’s assignment into 2 parts:
    - (1) Create many things on the screen with a for-loop.
