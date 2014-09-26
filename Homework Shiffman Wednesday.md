@@ -17,6 +17,7 @@ PREPARE FOR NEXT WEEK
   * The same material can be found in chapter 8 in Learning Processing.
 
 ASK QUESTIONS: Contribute questions below. (Name optional.) 
+  * your question here 
 
 ### Questions
 
