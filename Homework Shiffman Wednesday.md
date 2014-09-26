@@ -7,7 +7,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 4. Place a **copy** of your sketch folder in our class' shared dropbox folder. (Look for it in email.)
 
 ## Week 4
-The goal for this week is to start organizing your code into modular and reusable parts.  If you are experienced with object-oriented programming, you might just start by creating a program with classes.  However, if this is new to you it's often a good idea to just start by playing with functions.  Work individually or in pairs (no pairs will be assigned this week.) Some exercise ideas for you to pick from:
+The goal for this week is to start organizing your code into modular and reusable parts.  We'll start with functions (before moving to objects next week).  Work individually or in pairs (no pairs will be assigned this week.) Some exercise ideas for you to pick from:
 - Take a previous assignment with code in `setup()` and `draw()` and break everything out into separate function.
 - Take the idea for a design and break it out into its own function.   Add parameters to the function so the design can be drawn differently based on the selected parameters. Draw three or more instances of the design on the screen to show the differences possible by changing the parameters.  [Here is the Robot example referred to in class](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week4-functions/modularize_drawing)
 - Create a design from a recursive function.  How could you animate or change this design over time?  Can you make it interactive or have it controlled with `random()`, `sin()`, or `noise()`?  [Here are some samples as demonstrated in class](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week4-functions/recursion).
