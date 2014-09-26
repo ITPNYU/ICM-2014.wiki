@@ -13,8 +13,10 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Videos [8.0-8.3](http://icm.shiffman.net). Previews next week's content.
 
 * DO:
-   - Re-organize the code of a previous assignment or example using functions. Keep your draw() loop as clean as you possibly can, and do as much as possible in functions. If you are inspired by the power of modularity, feel free to elaborate on the assignment. You can work individually or in pairs (no pairs will be assigned this week.)
-   - Post a question below about this week's content or assignment. [Here are some examples](https://github.com/ITPNYU/ICM-2014/wiki/Examples-Questions) of how to ask or phrase questions!
+The goal for this week is to start organizing your code into modular and reusable parts.  We'll start with functions (before moving to objects next week).  Work individually or in pairs (no pairs will be assigned this week.) Some exercise ideas for you to pick from:
+- Take a previous assignment with code in `setup()` and `draw()` and break everything out into separate function.
+- Take the idea for a design and break it out into its own function.   Add parameters to the function so the design can be drawn differently based on the selected parameters. Draw three or more instances of the design on the screen to show the differences possible by changing the parameters.  [Here is an example](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week4-functions/modularize_drawing)
+- Create a design from a recursive function.  How could you animate or change this design over time?  Can you make it interactive or have it controlled with `random()`, `sin()`, or `noise()`?  [Here are some samples](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week4-functions/recursion).
 
 
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
