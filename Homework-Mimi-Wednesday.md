@@ -34,7 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Luke  -- 
 * Oryan -- 
 * Sergio -- 
-* Teresa -- 
+* Teresa -- [Constellations agian] (http://flourlamb.tumblr.com/post/98418727972/writing-functions-my-for-loop-draws-random-stars)
 * Tigran 
 * Shiloh -- 
 * Yifan  -- 
