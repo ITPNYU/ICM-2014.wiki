@@ -6,10 +6,36 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch. 
 4. Place a **copy** of your sketch folder in our class' shared dropbox folder. (Look for it in email.)
 
+## Week 4
+
+- DO: Design a sketch in an object-oriented fashion.  Try to eliminate all code from the main tab (setup() and draw()) except for the core requirements (size(), background(), etc.) and calls to objects.
+    - For example: Consider building a [particle system](http://en.wikipedia.org/wiki/Particle_system).  A particle system can be used to simulate: rain, snow, fireworks, explosions, smoke, etc.  For this week, you would create a Particle class to describe a single particle and try to get two particles on the screen using separate variables. (Then next week, after we learn arrays, you would visualize hundreds (or thousands) of particles on the screen.)
+    - E-mail the code for a class to your assigned partner on the wiki.  You'll get one from them too.  Try incorporating the class sent to you into your sketch.   Write some thoughts about this process on your blog: Did anything not work?  Could you follow your partner's code?  Were comments helpful?  (If you are feeling saucy, you could try to use github for this collaboration.)
+
+* PREPARE FOR NEXT WEEK:
+  - [Videos 9.0-9.4](http://icm.shiffman.net/9.0/)
+  - The same material can be found in chapter 9 in Learning Processing.
+
+* ASK QUESTIONS: Contribute below. (Name optional.) 
+
+### Questions
+  - your question here
+
+### Add Your Homework (note randomly assigned partners for class/object exchange)
+* Will, Manxue
+* Matt G, Paul
+* Matt R, Jingwen
+* Maria, Abishek
+* Dalit, Kat
+* Minju, Pat
+* Yining, Seth
+* Ross, Ruudy
+* Louis, Marce, Sam (note trio, exchange objects however you like)
+
 ## Week 3
 
 - DO: In general this week, you should feel free to design your own assignment taking a step forward with your work with Processing.  If you are following the fundamentals of programming steps then this week it's time to work with functions.  The goal over the next couple weeks is to practice organizing your code into modular and reusable parts.  If you are experienced with object-oriented programming, you might just start by creating a program with classes.  However, if this is new to you it's often a good idea to just start by playing with functions.  Some exercise ideas for you to pick from:
-    - Take a previous assignment with code in `setup()` and `draw()` and break everything out into separate function.
+    - Take a previous assignment with code in `setup()` and `draw()` and break everything out into separate functions.
     - Take the idea for a design and break it out into its own function.   Add parameters to the function so the design can be drawn differently based on the selected parameters. Draw three or more instances of the design on the screen to show the differences possible by changing the parameters.  [Here is the Robot example referred to in class](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week4-functions/modularize_drawing)
     - Create a design from a recursive function.  How could you animate or change this design over time?  Can you make it interactive or have it controlled by `noise()`?  [Here are some samples as demonstrated in class](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week4-functions/recursion).
 
