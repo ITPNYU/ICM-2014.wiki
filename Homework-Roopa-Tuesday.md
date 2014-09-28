@@ -19,7 +19,7 @@ Each week you must do the following:
    - Catherine:
    - Caroline:
    - David B.:
-   - David C.:
+   - David C.: http://www.davidcihelna.com/fall2014/cmedia/object-oriented-programming/
    - Edson:
    - Joanna:
    - Jaclyn:
@@ -28,7 +28,7 @@ Each week you must do the following:
    - Supreet:
 
 #### Post your question here:
-   - Your name (optional) -- Your question.
+   - How do I make "void" objects interact without using variables?
 
 ### Week 3
 * READ AND WATCH:
