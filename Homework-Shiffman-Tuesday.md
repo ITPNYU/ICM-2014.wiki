@@ -28,8 +28,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Maria, Abishek
 * Dalit, Kat
 * Minju, Pat
-* * Pat
-* * * Shared object: [Why not Zoidberg?](http://obsesstheprocess.com/icm/week-4-why-not-zoidberg/)
+ * Pat
+   * Shared object: [Why not Zoidberg?](http://obsesstheprocess.com/icm/week-4-why-not-zoidberg/)
+    * Combined sketch:
 * Yining, Seth
 * Ross, Ruudy
 * Louis, Marce, Sam (note trio, exchange objects however you like)
