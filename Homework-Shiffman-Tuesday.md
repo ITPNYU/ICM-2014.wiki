@@ -19,10 +19,10 @@ A big part of learning at ITP is learning from each other. So share your work an
 * ASK QUESTIONS: Contribute below. (Name optional.) 
 
 ### Questions
-  - your question here
+  -- Will - I had all sorts of problems with the video library but was able to use Syphon to do what I needed. I know we're going to cover this later in the semester but if other people are interested, I'd like an image processing primer. How exactly are still images, video, and live capture handled differently and can we do all the same things with them in p5.js that we can do in Processing?
 
 ### Add Your Homework (note randomly assigned partners for class/object exchange)
-* Will, Manxue
+* Will [Video Particle Mirror] (http://www.willjfield.com/?p=207), Manxue
 * Matt G, Paul
 * Matt R, Jingwen
 * Maria, Abishek
