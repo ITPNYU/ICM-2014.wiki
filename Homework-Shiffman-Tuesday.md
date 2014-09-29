@@ -33,6 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
     * Combined sketch:
 * Yining, Seth
 * Ross, Ruudy
+ * Ross – [Che55](http://www.thehypertext.com/2014/09/29/general-update/)
 * Louis, Marce, Sam (note trio, exchange objects however you like)
 
 ## Week 3
