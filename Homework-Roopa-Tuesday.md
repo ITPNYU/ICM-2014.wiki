@@ -5,6 +5,40 @@ Each week you must do the following:
 2. Post documentation of your work. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch. 
 3. Place a **copy** of your sketch folder in our class' shared dropbox folder. (I will send a link via email.)
 
+### Week 5
+* READ AND WATCH:
+   - Chapters 7-8 from [Learning Processing](http://www.learningprocessing.com). Reviews this week. Try the examples [here](https://github.com/shiffman/LearningProcessing).
+   - Videos [9.0-9.4](http://icm.shiffman.net). Previews next week's content.
+
+* DO:
+   - Design a sketch in an object-oriented fashion. Try to eliminate all code from the main tab (setup() and draw()) except for the core requirements (size(), background(), etc.) and calls to objects.
+       - For example: Consider building a particle system. A particle system can be used to simulate: rain, snow, fireworks, explosions, smoke, etc. For this week, you would create a Particle class to describe a single particle and try to get two particles on the screen using separate variables. (Then next week, after we learn arrays, you would visualize hundreds (or thousands) of particles on the screen.)
+   - E-mail the code for a class to your assigned partner on the wiki. You'll get one from them too. Try incorporating the class sent to you into your sketch. Write some thoughts about this process on your blog -- Did anything not work? Could you follow your partner's code? Were comments helpful? (If you are feeling saucy, you could try to use github for this collaboration.)
+  - Post a question about this week's assignment or content below.
+
+#### Partners:
+   - Jaclyn & Catherine
+   - Edson & Michael
+   - David C. & Natalia
+   - Caroline & Joanna
+   - David B., AV & Supreet
+
+#### Post Your Homework Here:
+   - AV:
+   - Catherine:
+   - Caroline:
+   - David B.:
+   - David C.:
+   - Edson:
+   - Joanna:
+   - Jaclyn:
+   - Michael:
+   - Natalia:
+   - Supreet:
+
+#### Post Your Question Here:
+   - Your Name (optional) -- your question.
+
 ### Week 4
 * READ AND WATCH:
    - Chapters 7-8 from [Learning Processing](http://www.learningprocessing.com). Reviews this week. Try the examples [here](https://github.com/shiffman/LearningProcessing).
