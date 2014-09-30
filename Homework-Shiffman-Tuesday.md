@@ -19,8 +19,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * ASK QUESTIONS: Contribute below. (Name optional.) 
 
 ### Questions
-  -- Will - I had all sorts of problems with the video library but was able to use Syphon to do what I needed. I know we're going to cover this later in the semester but if other people are interested, I'd like an image processing primer. How exactly are still images, video, and live capture handled differently and can we do all the same things with them in p5.js that we can do in Processing?
-  -- Louis - I also had a lot of trouble using the video library, but I'm also interested in getting JSON data from a website directly. I couldn't figure it out using any instructions I found online.
+* Will - I had all sorts of problems with the video library but was able to use Syphon to do what I needed. I know we're going to cover this later in the semester but if other people are interested, I'd like an image processing primer. How exactly are still images, video, and live capture handled differently and can we do all the same things with them in p5.js that we can do in Processing?
+* Louis - I also had a lot of trouble using the video library, but I'm also interested in getting JSON data from a website directly. I couldn't figure it out using any instructions I found online.
 * Ruudy - I tried to trigger two events in my sketch, one for left mouse button, one for right mouse button, but it doesn't work. I change the right mouse button to the button "CTRL", and it works, I wonder why that happened.
 
 ### Add Your Homework (note randomly assigned partners for class/object exchange)
