@@ -30,6 +30,8 @@ Each week you must do the following:
 #### Post your question here:
    - How do I make "void" objects interact without using variables?
    - David B.: How can I make functions to control multiple objects that are defined with different variables? / How can I define multiple objects with the same variables, but have them act independently (without using relativity)? 
+   - Catherine: I was unable to include my if/for/else/for statements into a function and draw. Why? 
+
 
 ### Week 3
 * READ AND WATCH:
