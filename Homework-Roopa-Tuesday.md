@@ -24,7 +24,7 @@ Each week you must do the following:
    - Joanna:
    - Jaclyn:
    - Michael:
-   - Natalia:
+   - Natalia: http://nataliasicmbabysteps.tumblr.com/post/98790082418/for-our-assignment-we-had-to-reorganized-our
    - Supreet: http://www.sm-itp.com/?p=126
 
 #### Post your question here:
@@ -46,7 +46,7 @@ Each week you must do the following:
    - Post a question below about this week's content or assignment. [Here are some examples](https://github.com/ITPNYU/ICM-2014/wiki/Examples-Questions) of how to ask or phrase questions!
 
 #### Post your homework here:
-   - Natalia & Michael
+   - Natalia & Michael http://nataliasicmbabysteps.tumblr.com/post/98167838268/this-is-our-first-attempt-we-had-a-hard-time
    - Edson & Supreet [Edson's blog] (https://medium.com/@edsonsoares/dj-table-sketch-19b862da9e80)
    - Jaclyn & Kim        AV's link [AV's blog](http://kimsehyun.kr/2012/itp/galaxy-oddyssey/) [Jaclyn's Blog] (http://www.jaclynwickham.com/?p=203)
    - Joanna & David C.   David's link [http://www.davidcihelna.com/fall2014/the-baby-generator/] 
