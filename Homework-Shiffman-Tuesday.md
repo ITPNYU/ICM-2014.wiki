@@ -32,7 +32,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   *Paul -- [StarryStarrs] (http://www.pshiam-projects.net/ICM/wk4)
 * Matt R [Dumb Agent Class] (http://www.itp-mromein.com/?p=94), Jingwen
 * Maria [Falling Leaf] (http://www.mariafangitp.com/2014/09/icm-w4-class-falling-leaf/), Abishek
-* Dalit, Kat [Summer to Fall] (http://katsully.com/as-the-leaves-fall/)
+* Dalit [Plants growing] (https://gist.github.com/dashalom/8bd524a1dba4925223c2), Kat [Summer to Fall] (http://katsully.com/as-the-leaves-fall/)
 * Minju, Pat
  * Minju
   * Shared object: [Coaster Trail] (http://mjviviana.com/icm/244)
