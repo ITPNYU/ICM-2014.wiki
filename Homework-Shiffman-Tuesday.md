@@ -24,6 +24,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ruudy - I tried to trigger two events in my sketch, one for left mouse button, one for right mouse button, but it doesn't work. I change the right mouse button to the button "CTRL", and it works, I wonder why that happened.
 * Kat - Is it possible for moving objects to repel the mouse without using PVectors?
 * Matt R - I've been trying to include ArrayLists inside Classes but keep running into problems with the Class referencing itself. Is it bad practice to use ArrayLists inside the constructor/global variable field of Classes or are there tricks/things to keep in mind in order to do so?
+* When i tried to combine different objects, some of them were affected for an external object, is there a way to keep them separate?
 
 ### Add Your Homework (note randomly assigned partners for class/object exchange)
 * Will [Video Particle Mirror] (http://www.willjfield.com/?p=207), Manxue
