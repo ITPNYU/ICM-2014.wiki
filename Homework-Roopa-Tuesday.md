@@ -22,7 +22,7 @@ Each week you must do the following:
    - David C.: http://www.davidcihelna.com/fall2014/cmedia/object-oriented-programming/
    - Edson:
    - Joanna:
-   - Jaclyn:
+   - Jaclyn: http://www.jaclynwickham.com/?cat=3
    - Michael:
    - Natalia: http://nataliasicmbabysteps.tumblr.com/post/98790082418/for-our-assignment-we-had-to-reorganized-our
    - Supreet: http://www.sm-itp.com/?p=126
