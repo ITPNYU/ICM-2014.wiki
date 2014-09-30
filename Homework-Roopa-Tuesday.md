@@ -25,7 +25,7 @@ Each week you must do the following:
    - Jaclyn:
    - Michael:
    - Natalia:
-   - Supreet:
+   - Supreet: http://www.sm-itp.com/?p=126
 
 #### Post your question here:
    - How do I make "void" objects interact without using variables?
