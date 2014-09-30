@@ -28,7 +28,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Matt G, Paul
 * Matt R, Jingwen
 * Maria [Falling Leaf] (http://www.mariafangitp.com/2014/09/icm-w4-class-falling-leaf/), Abishek
-* Dalit, Kat
+* Dalit, Kat [Summer to Fall] (http://katsully.com/as-the-leaves-fall/)
 * Minju, Pat
  * Minju
   * Shared object: [Coaster Trail] (http://mjviviana.com/icm/244)
