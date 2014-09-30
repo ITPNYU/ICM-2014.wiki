@@ -42,6 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
     * Combined sketch:[Why not Coasters?](https://www.dropbox.com/sh/iss1zhr4x3iv6b0/AABCbmg7hl6s0ODajnxahcY_a?dl=0)
 * Yining, Seth
   * Yining - [flowers with mouseclicks] (http://www.yining1023.com/?p=179)
+  * Seth - [marbles marbles marbles] (http://www.skranzler.com/blog/?category=ICM)
 * Ross, Ruudy
  * Ross – [Che55](http://www.thehypertext.com/2014/09/29/general-update/)
  * Ruudy – [Particles Control - Two sketches](http://www.liuruudy.com/icm-week4-assignment-class-exchange/)
