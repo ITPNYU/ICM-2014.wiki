@@ -38,6 +38,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Yining, Seth
 * Ross, Ruudy
  * Ross – [Che55](http://www.thehypertext.com/2014/09/29/general-update/)
+ * Ruudy – [Particles Control - Two sketches](http://www.liuruudy.com/icm-week4-assignment-class-exchange/)
 * Louis, Marce, Sam (note trio, exchange objects however you like)
  * Louis - [Sol Lewitt on a computer](http://www.louisminsky.com/?q=http%3A//www.louisminsky.com/%3Fq%3Dblog/computational-media/homework-4)
 
