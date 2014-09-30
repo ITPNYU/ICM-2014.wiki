@@ -30,7 +30,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Will [Video Particle Mirror] (http://www.willjfield.com/?p=207), Manxue
 * Matt G, Paul
   *Paul -- [StarryStarrs] (http://www.pshiam-projects.net/ICM/wk4)
-* Matt R [Dumb Agent Class] (http://www.itp-mromein.com/?p=94), Jingwen
+* Matt R [Dumb Agent Class] (http://www.itp-mromein.com/?p=94), Jingwen [Draw More Triangles] (http://www.jingwenzhu.com/2014/09/week4-assignment/)
 * Maria [Falling Leaf] (http://www.mariafangitp.com/2014/09/icm-w4-class-falling-leaf/), Abishek
 * Dalit [Plants growing] (https://gist.github.com/dashalom/8bd524a1dba4925223c2), Kat [Summer to Fall] (http://katsully.com/as-the-leaves-fall/)
 * Minju, Pat
