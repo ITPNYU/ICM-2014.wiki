@@ -28,6 +28,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Maria [Falling Leaf] (http://www.mariafangitp.com/2014/09/icm-w4-class-falling-leaf/), Abishek
 * Dalit, Kat
 * Minju, Pat
+ * Minju
+  * Shared object: [Coaster Trail] (http://mjviviana.com/icm/244)
+  * Combined sketch: [omg:OH MY GOLD] (http://mjviviana.com/icm/251)
  * Pat
    * Shared object: [Why not Zoidberg?](http://obsesstheprocess.com/icm/week-4-why-not-zoidberg/)
     * Combined sketch:
