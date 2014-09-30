@@ -34,7 +34,7 @@ The goal for this week is to start organizing your code into modular and reusabl
 * Crystal Brusch -- 
 * Gabriel Andrade -- 
 * Andy Sahlstrom --  
-* Francisco Ramirez --
+* Francisco Ramirez -- [Morse Code Translator] (http://www.fracoix.com/icm/2014/9/30/4morse-code-translator)
 * Ava Huang -- 
 * Greg Housset -- 
 * Jiashan Wu -- 
