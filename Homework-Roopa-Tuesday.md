@@ -18,7 +18,7 @@ Each week you must do the following:
    - AV:
    - Catherine: https://catherine-rehwinkel.squarespace.com/itp-nyu/2014/9/30/v0ieb6bnma7929yiw58rzu4k1azylx
    - Caroline: http://www.crispythought.com/icm-wk4-modularity-reuseability/
-   - David B.:
+   - David B.: see questions below
    - David C.: http://www.davidcihelna.com/fall2014/cmedia/object-oriented-programming/
    - Edson:
    - Joanna:
@@ -29,6 +29,7 @@ Each week you must do the following:
 
 #### Post your question here:
    - How do I make "void" objects interact without using variables?
+   - David B.: How can I make functions to control multiple objects that are defined with different variables? / How can I define multiple objects with the same variables, but have them act independently (without using relativity)? 
 
 ### Week 3
 * READ AND WATCH:
