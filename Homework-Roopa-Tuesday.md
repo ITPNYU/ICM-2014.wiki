@@ -17,7 +17,7 @@ Each week you must do the following:
 #### Post your homework here:
    - AV:
    - Catherine:
-   - Caroline:
+   - Caroline: http://www.crispythought.com/icm-wk4-modularity-reuseability/
    - David B.:
    - David C.: http://www.davidcihelna.com/fall2014/cmedia/object-oriented-programming/
    - Edson:
