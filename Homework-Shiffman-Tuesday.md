@@ -23,6 +23,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Louis - I also had a lot of trouble using the video library, but I'm also interested in getting JSON data from a website directly. I couldn't figure it out using any instructions I found online.
 * Ruudy - I tried to trigger two events in my sketch, one for left mouse button, one for right mouse button, but it doesn't work. I change the right mouse button to the button "CTRL", and it works, I wonder why that happened.
 * Kat - Is it possible for moving objects to repel the mouse without using PVectors?
+* Matt - I've been trying to include ArrayLists inside Classes but keep running into problems with the Class referencing itself. Is it bad practice to use ArrayLists inside the constructor/global variable field of Classes or are there tricks/things to keep in mind in order to do so?
 
 ### Add Your Homework (note randomly assigned partners for class/object exchange)
 * Will [Video Particle Mirror] (http://www.willjfield.com/?p=207), Manxue
