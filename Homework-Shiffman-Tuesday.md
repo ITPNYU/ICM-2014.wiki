@@ -28,6 +28,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Add Your Homework (note randomly assigned partners for class/object exchange)
 * Will [Video Particle Mirror] (http://www.willjfield.com/?p=207), Manxue
 * Matt G, Paul
+  *Paul -- [StarryStarrs] (http://www.pshiam-projects.net/ICM/wk4)
 * Matt R [Dumb Agent Class] (http://www.itp-mromein.com/?p=94), Jingwen
 * Maria [Falling Leaf] (http://www.mariafangitp.com/2014/09/icm-w4-class-falling-leaf/), Abishek
 * Dalit, Kat [Summer to Fall] (http://katsully.com/as-the-leaves-fall/)
