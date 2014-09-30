@@ -46,3 +46,6 @@ WEEK 3
 * Craig Pickard -- [Jet Game] (http://www.craigwentdigital.com/2014/09/icm-week-3-game-design/)
 * João Costa -- [Sound Grid] (http://blog.costajoao.com/subs/icm/icm-week-3/)
 * Ainsley O'Connell [Abstract] (http://www.ainsleyoc.com/comp-media/conditional-animation-2/)
+
+WEEK 4
+* Renata Kuba -- [Pizza] (http://www.renatakuba.com/ICM/pizza/index.html)
