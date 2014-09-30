@@ -22,7 +22,7 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 ### Questions
 
 ### Add Your Homework
-* Cole -- 
+* Cole -- [Flags] (http://itp.coleorloff.com/icm-week-4-functions/)
 * Binyao -- 
 * Brady -- [Meteor Craters] (http://www.yingjiebei.com/?p=111)
 * Upasana -- 
