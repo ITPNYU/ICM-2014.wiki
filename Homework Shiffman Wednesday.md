@@ -36,7 +36,7 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 * Song -- [We Are 138 Redux] (http://www.songhitp.com/?p=90)
 * AJ -- 
 * Nick -- 
-* Melissa -- 
+* Melissa --[Orbits] (http://www.jinumeli.com/?p=218)
 
 ## Week 3
 In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs according to the wiki.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
