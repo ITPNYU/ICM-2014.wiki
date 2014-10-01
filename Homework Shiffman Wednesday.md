@@ -21,6 +21,8 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 
 * In my [homework] (http://www.peachriot.com/icm-week-5-making-hexagrams-with-functions/#more), I created functions to create broken and unbroken lines but I hard-coded the X, Y values to create the 6-line hexagram shapes. How could I integrate loops into this to repeat the lines so I don't have to specify the values (right now they're all entered manually)? Could I use loops even though I have two kinds of functions? I think this question will make more sense if we take a look at my code. (Rebecca)
 
+* how to make the background music repeat again and again?
+
 ### Questions
 
 ### Add Your Homework
@@ -33,7 +35,7 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 * Soni -- [Reptiles](http://www.sonihahn.com/icm/w4/)
 * Marc -- 
 * Martin -- 
-* Xi --
+* Xi --[Recursion Circle](http://www.ellenxiliu.com/?p=169)
 * Tommy -- [Alien form] (http://www.tommypayne.org/?p=233)
 * Song -- [We Are 138 Redux] (http://www.songhitp.com/?p=90)
 * AJ -- 
