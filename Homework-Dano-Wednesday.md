@@ -38,7 +38,7 @@ The goal for this week is to start organizing your code into modular and reusabl
 * Brett Stiller -- [A less smelly 'PONG'](http://brettstiller.xyz/?p=287)
 * Ashley Cortez -- [Earth Pong Pt. 2](http://www.ashleyaplomb.com/2014/10/week-4-its-still-pong/)
 * Melissa Felderman -- [PONGYE V.2 (with gameState!)] (https://drive.google.com/a/nyu.edu/folderview?id=0BxteigeP9912Ti11dW9KS0ZaWUE&usp=sharing)
-* Crystal Brusch -- 
+* Crystal Brusch -- [More fun with flashy dots] (http://www.playlevelone.com/?p=146)
 * Gabriel Andrade -- [last weeks](http://www.gandradep.com/?p=126)
 * Andy Sahlstrom -- [Solar system beginning](http://www.abstract-assembly.com/?p=127)
 * Francisco Ramirez -- [Morse Code Translator] (http://www.fracoix.com/icm/2014/9/30/4morse-code-translator)
