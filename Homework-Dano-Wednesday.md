@@ -36,7 +36,7 @@ The goal for this week is to start organizing your code into modular and reusabl
 * Andy Sahlstrom --  
 * Francisco Ramirez -- [Morse Code Translator] (http://www.fracoix.com/icm/2014/9/30/4morse-code-translator)
 * Ava Huang -- 
-* Greg Housset -- 
+* Greg Housset -- [Space Cannon V2 with Functions](https://docs.google.com/a/nyu.edu/file/d/0Bx_Kv7FJeAJ7WmU3TVJCYlJSWDA/edit)
 * Jiashan Wu -- 
 * Hugo  -- 
 * Magdalena --
