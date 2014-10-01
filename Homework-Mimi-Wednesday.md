@@ -72,7 +72,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Your Name -- [Link Here](http://itp.nyu.edu/~dts204/icm2011/week1/).
 * Changyeon -- 
 * In Young -- 
-* Luke  -- 
+* Luke  -- [Target Practice](http://www.patientnkind.com/icm-week3-loop/)
 * Oryan -- 
 * Sergio -- 
 * Teresa -- [Target Practice](http://flourlamb.tumblr.com/post/98353170642/target-practice)
