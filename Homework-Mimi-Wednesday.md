@@ -28,12 +28,13 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Name: Question
 * Oryan: how to define "special" arguments like rounded corners?
 * Oryan: How to decide what needs to be its "own entity" and needs to have its own function? e.g. anything that moves on its own?
+* how to make multiple object at a time other than copy and paste, "Array??"
 
 ### Add Your Homework
 * Your Name -- [Link Here](http://itp.nyu.edu/~dts204/icm2011/week1/).
 * Changyeon -- 
 * In Young -- 
-* Luke  -- 
+* Luke  -- [Pop](http://www.patientnkind.com/week4-function/)
 * Oryan -- 
 * Sergio -- 
 * Teresa -- [Constellations agian] (http://flourlamb.tumblr.com/post/98418727972/writing-functions-my-for-loop-draws-random-stars)
