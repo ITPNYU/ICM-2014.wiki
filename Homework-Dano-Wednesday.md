@@ -28,6 +28,7 @@ The goal for this week is to start organizing your code into modular and reusabl
 * Crystal - If I'm trying to get two objects to interact with each other and they both share variables, how does that work if there are no global variables? How can I access the local variable in one object to use in another object?
 * Ava - Any easier way to create piles of objects sharing the same class? It’s kind of troublesome to call it again and again like d1.drawDot(); d2.drawDot(); d3.drawDot();d4.drawDot()...
 * Jia - What is a good way to restructure a messy program after it has been coded? Would it be better to start over from scratch? 
+*Gabriel - How can I use a variable of one function in another? without this being a global variable
 
 <a name="hw"></a>
 ### Add Your Homework
@@ -36,7 +37,7 @@ The goal for this week is to start organizing your code into modular and reusabl
 * Ashley Cortez --
 * Melissa Felderman -- 
 * Crystal Brusch -- 
-* Gabriel Andrade -- 
+* Gabriel Andrade -- [last weeks](http://www.gandradep.com/?p=126)
 * Andy Sahlstrom --  
 * Francisco Ramirez -- [Morse Code Translator] (http://www.fracoix.com/icm/2014/9/30/4morse-code-translator)
 * Ava Huang -- [FunDots](http://www.imavahuang.com/?p=119#more-119)
