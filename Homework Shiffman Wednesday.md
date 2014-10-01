@@ -30,7 +30,7 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 * Upasana -- 
 * Sehwan -- [Circles Fall 2] (http://thinkingclay.com/index.php/week4_-circles-fall-2/), [Interactive Circles] (http://thinkingclay.com/index.php/week4_-interactive-circles/)
 * Rebecca -- [IChing Hexagrams] (http://www.peachriot.com/icm-week-5-making-hexagrams-with-functions/#more)
-* Soni -- 
+* Soni -- [Reptiles](http://www.sonihahn.com/icm/w4/)
 * Marc -- 
 * Martin -- 
 * Xi --
