@@ -36,7 +36,7 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 * Rebecca -- [IChing Hexagrams] (http://www.peachriot.com/icm-week-5-making-hexagrams-with-functions/#more)
 * Soni -- [Reptiles](http://www.sonihahn.com/icm/w4/)
 * Marc -- [Flying Dutchman - The Puzzle](https://marcabbey.squarespace.com/blog/2014/10/1/riddle-me-this)
-* Martin -- 
+* Martin -- [Concrete Jungle (Buildings again!)](http://www.martsromero.com/icm-hw3-concrete-jungle/)
 * Xi --[Recursion Circle](http://www.ellenxiliu.com/?p=169)
 * Tommy -- [Strobe+function] (http://www.tommypayne.org/?p=233)
 * Song -- [We Are 138 Redux] (http://www.songhitp.com/?p=90)
