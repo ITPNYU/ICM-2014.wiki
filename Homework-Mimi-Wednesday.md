@@ -26,6 +26,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
 * Name: Question
+* Oryan: how to define special arguments like alpha or rounded corners?
+* Oryan: How to decide what needs to be its "own entity" and needs to have its own function? e.g. anything that moves on its own?
 
 ### Add Your Homework
 * Your Name -- [Link Here](http://itp.nyu.edu/~dts204/icm2011/week1/).
