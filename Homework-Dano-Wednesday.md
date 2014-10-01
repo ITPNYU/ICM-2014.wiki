@@ -95,7 +95,7 @@ The goal for this week is to start organizing your code into modular and reusabl
 * Greg Housset -- [Space Cannon V2](http://www.madebygreg.co/for-loops-if-statements-and-a-couple-booleans-too/)
 * Jiashan Wu --  [Runaway Emojicon] (http://itp.fromjia.com/?p=137)
 * Hugo  -- [Get Out!] (http://hugoluc.com/?p=52)
-* Magdalena --
+* Magdalena -- [Pong!] (http://www.magdalenakovarik-itp.com/?p=235)
 * Nikolaj -- [Please do not smile at strangers] (http://nikolajpetersen.com/?p=80)
 
 
