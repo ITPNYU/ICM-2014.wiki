@@ -38,7 +38,7 @@ The goal for this week is to start organizing your code into modular and reusabl
 * Melissa Felderman -- 
 * Crystal Brusch -- 
 * Gabriel Andrade -- [last weeks](http://www.gandradep.com/?p=126)
-* Andy Sahlstrom --  
+* Andy Sahlstrom -- [Solar system beginning](http://www.abstract-assembly.com/?p=127)
 * Francisco Ramirez -- [Morse Code Translator] (http://www.fracoix.com/icm/2014/9/30/4morse-code-translator)
 * Ava Huang -- [FunDots](http://www.imavahuang.com/?p=119#more-119)
 * Greg Housset -- [Space Cannon V2 with Functions](https://docs.google.com/a/nyu.edu/file/d/0Bx_Kv7FJeAJ7WmU3TVJCYlJSWDA/edit)
