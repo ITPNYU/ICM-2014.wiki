@@ -37,7 +37,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * In Young -- 
 * Luke  -- [Pop](http://www.patientnkind.com/week4-function/)
 * Oryan -- 
-* Sergio -- 
+* Sergio -- [3d Rays] (https://www.dropbox.com/sh/q2d010bzdhbn90g/AABG3Hf2keI1lITt17fpd5Hva?dl=0)
 * Teresa -- [Constellations agian] (http://flourlamb.tumblr.com/post/98418727972/writing-functions-my-for-loop-draws-random-stars)
 * Tigran 
 * Shiloh -- 
@@ -78,7 +78,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * In Young -- 
 * Luke  -- [Target Practice](http://www.patientnkind.com/icm-week3-loop/)
 * Oryan -- 
-* Sergio -- 
+* Sergio -- [3d Rays](https://www.dropbox.com/sh/qx7j6h9yqbq2osm/AAAcyXdtRq2qtYYkT_QL2dIMa?dl=0)
 * Teresa -- [Target Practice](http://flourlamb.tumblr.com/post/98353170642/target-practice)
 * Tigran 
 * Shiloh -- [Flying Bart](http://www.shilohyangzhao.com/icm/week3).
