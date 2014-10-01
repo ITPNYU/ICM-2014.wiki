@@ -25,6 +25,8 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 
 * can you teach us about the modulo operation? - Tommy
 
+* How would you implement movement into a sketch created with recursive functions?  Mine kept failing. - Nick
+
 ### Questions
 
 ### Add Your Homework
