@@ -24,7 +24,7 @@ The goal for this week is to start organizing your code into modular and reusabl
 
 <a name="quest"></a>
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
-      *What is so great about objects?  Seems like a lot of work to hide complexity.  My program is not that complex.
+      * What is so great about objects?  Seems like a lot of work to hide complexity.  My program is not that complex.
 
 
 <a name="hw"></a>
