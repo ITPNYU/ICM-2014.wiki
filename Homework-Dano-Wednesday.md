@@ -39,7 +39,7 @@ The goal for this week is to start organizing your code into modular and reusabl
 * Greg Housset -- [Space Cannon V2 with Functions](https://docs.google.com/a/nyu.edu/file/d/0Bx_Kv7FJeAJ7WmU3TVJCYlJSWDA/edit)
 * Jiashan Wu -- 
 * Hugo  -- 
-* Magdalena --
+* Magdalena -- (http://www.magdalenakovarik-itp.com/?p=241)
 * Nikolaj -- 
 
 
