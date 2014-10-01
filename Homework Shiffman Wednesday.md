@@ -28,7 +28,7 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 * Binyao -- [Shopaholic] (http://www.binyosun.com/category/icm)
 * Brady -- [Meteor Craters] (http://www.yingjiebei.com/?p=111)
 * Upasana -- 
-* Sehwan -- 
+* Sehwan -- [Circles Fall 2] (http://thinkingclay.com/index.php/week4_-circles-fall-2/), [Interactive Circles] (http://thinkingclay.com/index.php/week4_-interactive-circles/)
 * Rebecca -- [IChing Hexagrams] (http://www.peachriot.com/icm-week-5-making-hexagrams-with-functions/#more)
 * Soni -- 
 * Marc -- 
