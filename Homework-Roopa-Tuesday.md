@@ -49,7 +49,7 @@ Each week you must do the following:
    - Post a question below about this week's content or assignment. [Here are some examples](https://github.com/ITPNYU/ICM-2014/wiki/Examples-Questions) of how to ask or phrase questions!
 
 #### Post your homework here:
-   - AV:
+   - AV:[AV's Blog](http://kimsehyun.kr/2012/itp/growing-tree/)
    - Catherine: https://catherine-rehwinkel.squarespace.com/itp-nyu/2014/9/30/v0ieb6bnma7929yiw58rzu4k1azylx
    - Caroline: http://www.crispythought.com/icm-wk4-modularity-reuseability/
    - David B.: see questions below
