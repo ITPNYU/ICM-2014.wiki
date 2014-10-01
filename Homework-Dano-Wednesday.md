@@ -30,7 +30,7 @@ The goal for this week is to start organizing your code into modular and reusabl
 
 <a name="hw"></a>
 ### Add Your Homework
-* Joseph Mango --
+* Joseph Mango -- [Mario is stubborn & won't listen to me](http://jmangoitp.com/icm_4/)
 * Brett Stiller -- [A less smelly 'PONG'](http://brettstiller.xyz/?p=287)
 * Ashley Cortez --
 * Melissa Felderman -- 
