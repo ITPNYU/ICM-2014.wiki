@@ -29,6 +29,7 @@ The goal for this week is to start organizing your code into modular and reusabl
 * Ava - Any easier way to create piles of objects sharing the same class? It’s kind of troublesome to call it again and again like d1.drawDot(); d2.drawDot(); d3.drawDot();d4.drawDot()...
 * Jia - What is a good way to restructure a messy program after it has been coded? Would it be better to start over from scratch? 
 *Gabriel - How can I use a variable of one function in another? without this being a global variable
+*Melissa - I was having trouble resetting the ball speed when resuming gameStat 0 without breaking the bounce. I'm not sure why it broke it and I tried to do it several different ways. I would like to go over how to do that.
 
 <a name="hw"></a>
 ### Add Your Homework
