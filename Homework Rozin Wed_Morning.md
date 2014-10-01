@@ -50,4 +50,4 @@ WEEK 3
 WEEK 4
 * Renata Kuba -- [Pizza] (http://www.renatakuba.com/ICM/pizza/index.html)
 * Craig Pickard -- [Who at all the Pi]  (http://www.craigwentdigital.com/ICM/week4/)
-* João Costa -- [Grid Lines] (https://vimeo.com/107674028) [code] (http://costajoao.com/ICM/week4/gridLinesV2.pde)
+* João Costa -- [Grid Lines] (https://vimeo.com/107674028) | [Code] (http://costajoao.com/ICM/week4/gridLinesV2.pde)
