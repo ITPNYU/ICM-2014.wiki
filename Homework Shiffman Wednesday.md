@@ -11,6 +11,16 @@ Design a sketch in an object-oriented fashion.  Try to eliminate all code from t
 - For example: Consider building a [particle system](http://en.wikipedia.org/wiki/Particle_system).  A particle system can be used to simulate: rain, snow, fireworks, explosions, smoke, etc.  For this week, you would create a Particle class to describe a single particle and try to get two particles on the screen using separate variables. (Then next week, after we learn arrays, you would visualize hundreds/thousands of particles on the screen.)
 - E-mail the code for a class to your assigned partner on the wiki.  You'll get one from them too.  Try incorporating the class sent to you into your sketch.   Write some thoughts about this process on your blog: Did anything not work?  Could you follow your partner's code / documentation?  Were comments helpful?  (If you are feeling saucy, you could try to use github for this collaboration.)
 
+PREPARE FOR NEXT WEEK
+* [Videos 9.0-9.4](http://icm.shiffman.net/9.0/) cover arrays in Processing.
+* The same material can be found in chapter 9 in Learning Processing.
+* You could also watch [this video about ArrayLists](http://video.natureofcode.com/4.2/) and maybe the [next one too](http://video.natureofcode.com/4.3/).  ArrayLists are covered in chapter 23 of Learning Processing.
+
+ASK QUESTIONS: Contribute questions below. (Name optional.) 
+
+### Questions
+* your question here
+
 ### Add Your Homework
 * Cole, Nick
 * Brady,Binyao 
