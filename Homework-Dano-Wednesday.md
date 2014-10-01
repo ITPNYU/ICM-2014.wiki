@@ -20,6 +20,7 @@ The goal for this week is to start organizing your code into modular and reusabl
 
 
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
+      *What is so great about objects?  Seems like a lot of work to hide complexity.  My program is not that complex.
 
 
 <a name="quest"></a>
