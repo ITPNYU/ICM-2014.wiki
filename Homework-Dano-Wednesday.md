@@ -25,6 +25,7 @@ The goal for this week is to start organizing your code into modular and reusabl
 <a name="quest"></a>
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
 * What is so great about objects?  Seems like a lot of work to hide complexity.  My program is not that complex.
+* Crystal - If I'm trying to get two objects to interact with each other and they both share variables, how does that work if there are no global variables? How can I access the local variable in one object to use in another object?
 
 
 <a name="hw"></a>
