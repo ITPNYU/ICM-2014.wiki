@@ -30,12 +30,13 @@ The goal for this week is to start organizing your code into modular and reusabl
 * Jia - What is a good way to restructure a messy program after it has been coded? Would it be better to start over from scratch? 
 *Gabriel - How can I use a variable of one function in another? without this being a global variable
 *Melissa - I was having trouble resetting the ball speed when resuming gameStat 0 without breaking the bounce. I'm not sure why it broke it and I tried to do it several different ways. I would like to go over how to do that.
+* Ashley - I need a play by play of collision functions, can we do this?
 
 <a name="hw"></a>
 ### Add Your Homework
 * Joseph Mango -- [Mario is stubborn & won't listen to me](http://jmangoitp.com/icm_4/)
 * Brett Stiller -- [A less smelly 'PONG'](http://brettstiller.xyz/?p=287)
-* Ashley Cortez --
+* Ashley Cortez -- [Earth Pong Pt. 2](http://www.ashleyaplomb.com/2014/10/week-4-its-still-pong/)
 * Melissa Felderman -- [PONGYE V.2 (with gameState!)] (https://drive.google.com/a/nyu.edu/folderview?id=0BxteigeP9912Ti11dW9KS0ZaWUE&usp=sharing)
 * Crystal Brusch -- 
 * Gabriel Andrade -- [last weeks](http://www.gandradep.com/?p=126)
