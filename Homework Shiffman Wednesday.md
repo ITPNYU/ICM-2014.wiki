@@ -27,7 +27,7 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 * Brady -- [Meteor Craters] (http://www.yingjiebei.com/?p=111)
 * Upasana -- 
 * Sehwan -- 
-* Rebecca -- 
+* Rebecca -- [IChing Hexagrams] (http://www.peachriot.com/icm-week-5-making-hexagrams-with-functions/#more)
 * Soni -- 
 * Marc -- 
 * Martin -- 
