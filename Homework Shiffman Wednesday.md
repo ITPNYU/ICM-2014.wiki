@@ -33,7 +33,7 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 * Sehwan -- [Circles Fall 2] (http://thinkingclay.com/index.php/week4_-circles-fall-2/), [Interactive Circles] (http://thinkingclay.com/index.php/week4_-interactive-circles/)
 * Rebecca -- [IChing Hexagrams] (http://www.peachriot.com/icm-week-5-making-hexagrams-with-functions/#more)
 * Soni -- [Reptiles](http://www.sonihahn.com/icm/w4/)
-* Marc -- 
+* Marc -- [Flying Dutchman - The Puzzle](https://marcabbey.squarespace.com/blog/2014/10/1/riddle-me-this)
 * Martin -- 
 * Xi --[Recursion Circle](http://www.ellenxiliu.com/?p=169)
 * Tommy -- [Alien form] (http://www.tommypayne.org/?p=233)
@@ -63,6 +63,7 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 * Can we go over how you would change the size of the squares in the grid relative to the distance from the center of the screen (in addition to the color) in [this example] (https://vimeo.com/107035486)? (Rebecca)
 * How can you make a pattern [like this] (http://a1.dspnimg.com/data/l/533736565620_4z8XVFoS_l.jpg) where the little squares alternate? (Rebecca)
 * How would you make a dial GUI -- i.e., make the rotation of a shape dependent, say, mousePressed + mouseX, and that rotation causes an animation? [Nick]
+
 
 ### Add Your Homework
 (post as a pair or individually, either is ok)
