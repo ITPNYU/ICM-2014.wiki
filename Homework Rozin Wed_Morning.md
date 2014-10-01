@@ -49,3 +49,4 @@ WEEK 3
 
 WEEK 4
 * Renata Kuba -- [Pizza] (http://www.renatakuba.com/ICM/pizza/index.html)
+* Craig Pickard -- [Who at all the Pi]  (http://www.craigwentdigital.com/ICM/week4/)
