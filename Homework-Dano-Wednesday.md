@@ -28,7 +28,7 @@ The goal for this week is to start organizing your code into modular and reusabl
 <a name="hw"></a>
 ### Add Your Homework
 * Joseph Mango --
-* Brett Stiller -- 
+* Brett Stiller -- [A less smelly 'PONG'](http://brettstiller.xyz/?p=287)
 * Ashley Cortez --
 * Melissa Felderman -- 
 * Crystal Brusch -- 
