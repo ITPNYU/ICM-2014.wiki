@@ -79,7 +79,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Tigran 
 * Shiloh -- [Flying Bart](http://www.shilohyangzhao.com/icm/week3).
 * Yifan  -- 
-* Zhen --
+* Zhen -- [Flying Bart](http://www.kathsome.com/itp2014/files/icm/week3/)
 
 ## Week 2
 * DO
