@@ -17,7 +17,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - E-mail the code for a class to your assigned partner on the wiki. You'll get one from them too. Try incorporating the class sent to you into your sketch. Write some thoughts about this process on your blog -- Did anything not work? Could you follow your partner's code? Were comments helpful? (If you are feeling saucy, you could try to use github for this collaboration.)
   - Post a question about this week's assignment or content below.
 
-#### Partners:
+#### Object Swap:
 * Joseph Mango -- Jiashan 
 * Brett Stiller Ava Huang 
 * Ashley Cortez -- Hugo
