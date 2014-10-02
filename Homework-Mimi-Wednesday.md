@@ -6,7 +6,34 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch. 
 4. Place a **copy** of your sketch folder in our class' shared dropbox folder. (Look for it in email.)
 
+## Week 5
+- Define a class. You can turn one of your old sketches into a class.
+- Make sure it works.
+- Send just the class definition to your partner.
+- Incorporate your partner's class into a new sketch.
+- Bonus: Figure out a way to have your objects communicate each other. (e.g. If ball1 is close to ball2, change the background).
 
+* READ, WATCH, RUN
+* [Videos 9.0-9.4](http://icm.shiffman.net/9.0/) | Read Chapter 9 | [Run Examples](https://github.com/shiffman/LearningProcessing/tree/master/chp09_arrays)
+* Fancy Arrays (Optional): ArrayLists [1](http://video.natureofcode.com/4.2/) | [2](http://video.natureofcode.com/4.3/) | Chapter 23. | [Example](https://github.com/shiffman/The-Nature-of-Code-Examples/tree/master/chp4_systems/NOC_4_02_ArrayListParticles)
+
+ASK QUESTIONS: Contribute questions below. (Name optional.) 
+
+### Questions
+* your question here
+
+### Add Your Homework
+* Your Name -- [Link Here](http://itp.nyu.edu/~dts204/icm2011/week1/).
+* Changyeon -- 
+* In Young -- 
+* Luke  -- 
+* Oryan -- 
+* Sergio -- 
+* Teresa -- 
+* Tigran 
+* Shiloh -- 
+* Yifan  -- 
+* Zhen --
 ## Week 4
 * DO: 
    - Re-organize your code into functions.
