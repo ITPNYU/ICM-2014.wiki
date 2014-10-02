@@ -18,6 +18,13 @@ A big part of learning at ITP is learning from each other. So share your work an
   - Post a question about this week's assignment or content below.
 
 #### Partners:
+* Joseph Mango -- Jiashan 
+* Brett Stiller Ava Huang 
+* Ashley Cortez -- Hugo
+* Melissa Felderman  Gabriel Andrade 
+* Crystal Brusch  Andy Sahlstrom 
+* Francisco Ramirez -- Greg Housset
+* Magdalena -- Nikolaj
 
 
 <a name="quest"></a>
