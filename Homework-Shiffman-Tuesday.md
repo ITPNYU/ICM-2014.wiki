@@ -6,6 +6,39 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch. 
 4. Place a **copy** of your sketch folder in our class' shared dropbox folder. (Look for it in email.)
 
+## Week 5
+Using arrays and/or ArrayLists, write a program that creates multiple instances of an object (feel free to use an object you developed previously or create something new). Here are some additional ideas if you are stuck.
+- Experiment with the resizable nature of ArrayLists.  Can you add objects one at a time?  Remove them after a certain amount of time or when they leave the screen?  Can objects from on ArrayList trigger the birth of other objects?
+- Create an object that stores the history of its own path.  This might be a drawing program where you keep a history of mouse locations in an ArrayList or a shape that moves around the screen autonomously and draws its own trail.  Can you have an ArrayList of these objects (each of which tracks its own ArrayList?).
+- A String is like an array of characters.  Can you create a sketch that plays with text by looping through the "array" inside a String.  See: [charAt()](http://processing.org/reference/String_charAt_.html)
+- A PImage contains an array of pixels.  Experiment with image processing by looping through all the pixel colors of an image.  This [tutorial](http://processing.org/tutorials/pixels/) will help you get started.
+- Create a system that involves a two dimensional grid.  Use a 2D array to store the data of this system.  This [tutorial](http://processing.org/tutorials/2darray/) will help you get started.
+- Processing includes other data structures to store information with functionality above and beyond an array.  Some examples are [IntList](http://www.processing.org/reference/IntList.html) and [IntDict](http://processing.org/reference/IntDict.html).  A common use of IntDict is storing the number of times words appear in a document.  Try using one of these data structures in the development of a sketch.
+
+### Questions
+* your question here
+
+### Add Your Homework (note randomly assigned partners for class/object exchange)
+* Will 
+* Manxue
+* Matt G
+* Paul
+* Matt R
+* Jingwen
+* Maria
+* Abishek
+* Dalit
+* Kat
+* Minju
+* Pat
+* Yining
+* Seth
+* Ross
+* Ruudy
+* Louis
+* Marce
+* Sam
+
 ## Week 4
 
 - DO: Design a sketch in an object-oriented fashion.  Try to eliminate all code from the main tab (setup() and draw()) except for the core requirements (size(), background(), etc.) and calls to objects.
