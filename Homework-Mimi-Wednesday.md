@@ -11,7 +11,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Define a class. Turn an element of one of your old sketches into a class. Make sure it works.
    - Send **ONLY** the class definition to your partner.
    - Incorporate your partner's class into a new sketch.
-   - Bonus: Figure out a way to have your objects communicate each other. (Hint. If ball1.isClose(ball2.x, ball2.y), change the background).
+   - Bonus: Figure out a way to have your objects communicate each other. (Something like: If ball1.isCloseTo(ball2.x, ball2.y), change the background, where "isCloseTo(floatx, float y)" is a function in your Ball class.)
 
 * READ, WATCH, RUN
    * [Videos 9.0-9.4](http://icm.shiffman.net/9.0/) | Read Chapter 9 | [Run Examples](https://github.com/shiffman/LearningProcessing/tree/master/chp09_arrays)
