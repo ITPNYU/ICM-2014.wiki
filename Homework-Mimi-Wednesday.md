@@ -7,14 +7,16 @@ A big part of learning at ITP is learning from each other. So share your work an
 4. Place a **copy** of your sketch folder in our class' shared dropbox folder. (Look for it in email.)
 
 ## Week 5
-- Define a class. Try turning an element of one your old sketches into a class. Make sure it works.
-- Send **ONLY** the class definition to your partner.
-- Incorporate your partner's class into a new sketch you create.
-- Bonus: Figure out a way to have your objects communicate each other. (e.g. If ball1 is close to ball2, change the background).
+*DO
+   - Define a class. You can turn one of your old sketches into a class.
+   - Make sure it works.
+   - Send just the class definition to your partner.
+   - Incorporate your partner's class into a new sketch.
+   - Bonus: Figure out a way to have your objects communicate each other. (e.g. If ball1 is close to ball2, change the background).
 
 * READ, WATCH, RUN
-* [Videos 9.0-9.4](http://icm.shiffman.net/9.0/) | Read Chapter 9 | [Run Examples](https://github.com/shiffman/LearningProcessing/tree/master/chp09_arrays)
-* Fancy Arrays (Optional): ArrayLists [1](http://video.natureofcode.com/4.2/) | [2](http://video.natureofcode.com/4.3/) | Chapter 23. | [Example](https://github.com/shiffman/The-Nature-of-Code-Examples/tree/master/chp4_systems/NOC_4_02_ArrayListParticles)
+   * [Videos 9.0-9.4](http://icm.shiffman.net/9.0/) | Read Chapter 9 | [Run Examples](https://github.com/shiffman/LearningProcessing/tree/master/chp09_arrays)
+   * Fancy Arrays (Optional): ArrayLists [Video 1](http://video.natureofcode.com/4.2/) | [Video 2](http://video.natureofcode.com/4.3/) | Chapter 23. | [Example](https://github.com/shiffman/The-Nature-of-Code-Examples/tree/master/chp4_systems/NOC_4_02_ArrayListParticles)
 
 ASK QUESTIONS: Contribute questions below. (Name optional.) 
 
