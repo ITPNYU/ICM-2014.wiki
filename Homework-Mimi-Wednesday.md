@@ -7,7 +7,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 4. Place a **copy** of your sketch folder in our class' shared dropbox folder. (Look for it in email.)
 
 ## Week 5
-*DO
+* DO
    - Define a class. You can turn one of your old sketches into a class.
    - Make sure it works.
    - Send just the class definition to your partner.
