@@ -6,6 +6,41 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch [here](#hw). 
 4. Place a **copy** of your sketch folder in our class' [Google Drive Folder](https://drive.google.com/a/nyu.edu/?tab=mo#folders/0B8tvs6qSwn3lRlhxZTRsSGpqa0U).
 
+### Week 5
+* READ AND WATCH:
+   - Chapters 7-8 from [Learning Processing](http://www.learningprocessing.com). Reviews this week. Try the examples [here](https://github.com/shiffman/LearningProcessing).
+   - Videos [9.0-9.4](http://icm.shiffman.net). Previews next week's content.
+
+* DO:
+   - Design a sketch in an object-oriented fashion. Try to eliminate all code from the main tab (setup() and draw()) except for the core requirements (size(), background(), etc.) and calls to objects.
+       - For example: Consider building a particle system. A particle system can be used to simulate: rain, snow, fireworks, explosions, smoke, etc. For this week, you would create a Particle class to describe a single particle and try to get two particles on the screen using separate variables. (Then next week, after we learn arrays, you would visualize hundreds (or thousands) of particles on the screen.)
+   - E-mail the code for a class to your assigned partner on the wiki. You'll get one from them too. Try incorporating the class sent to you into your sketch. Write some thoughts about this process on your blog -- Did anything not work? Could you follow your partner's code? Were comments helpful? (If you are feeling saucy, you could try to use github for this collaboration.)
+  - Post a question about this week's assignment or content below.
+
+#### Partners:
+
+
+<a name="quest"></a>
+### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
+
+
+<a name="hw"></a>
+### Add Your Homework
+* Joseph Mango -- 
+* Brett Stiller -- 
+* Ashley Cortez -- 
+* Melissa Felderman -- 
+* Crystal Brusch -- 
+* Gabriel Andrade --
+* Andy Sahlstrom --
+* Francisco Ramirez -- 
+* Ava Huang --
+* Greg Housset -- 
+* Jiashan Wu -- 
+* Hugo  --
+* Magdalena -- 
+* Nikolaj -- 
+
 
 ### Week 4
 * READ AND WATCH:
