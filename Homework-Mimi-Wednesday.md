@@ -34,6 +34,7 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 * Shiloh -- 
 * Yifan  -- 
 * Zhen --
+
 ## Week 4
 * DO: 
    - Re-organize your code into functions.
