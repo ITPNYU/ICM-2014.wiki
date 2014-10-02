@@ -7,10 +7,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 4. Place a **copy** of your sketch folder in our class' shared dropbox folder. (Look for it in email.)
 
 ## Week 5
-- Define a class. You can turn one of your old sketches into a class.
-- Make sure it works.
-- Send just the class definition to your partner.
-- Incorporate your partner's class into a new sketch.
+- Define a class. Try turning an element of one your old sketches into a class. Make sure it works.
+- Send **ONLY** the class definition to your partner.
+- Incorporate your partner's class into a new sketch you create.
 - Bonus: Figure out a way to have your objects communicate each other. (e.g. If ball1 is close to ball2, change the background).
 
 * READ, WATCH, RUN
