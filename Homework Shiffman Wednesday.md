@@ -19,7 +19,7 @@ PREPARE FOR NEXT WEEK
 ASK QUESTIONS: Contribute questions below. (Name optional.) 
 
 ### Questions
-* Song: Is it bad practice to pass arguments for an object through the function for that object? (i.e. passing an argument for a bubble's color through display) Is it best/better practice to do this through the constructor when an object is initialized?
+* Song: n/m: I can see how passing arguments via object functions gets tricky when arrays are implemented in initializing objects. Is it bad practice to pass arguments for an object through the function for that object? (i.e. passing an argument for a bubble's color through display) Is it best/better practice to do this through the constructor when an object is initialized?
 
 ### Add Your Homework
 * Cole, Nick
