@@ -105,7 +105,7 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 * Changyeon -- 
 * In Young -- 
 * Luke  -- [Target Practice](http://www.patientnkind.com/icm-week3-loop/)
-* Oryan -- 
+* Oryan -- [Battery Charge] (http://oryan1.com/ITP%20projects/Battery%20Charge/)
 * Sergio -- [3D Rays](https://www.dropbox.com/sh/qx7j6h9yqbq2osm/AAAcyXdtRq2qtYYkT_QL2dIMa?dl=0)
 * Teresa -- [Target Practice](http://flourlamb.tumblr.com/post/98353170642/target-practice)
 * Tigran 
