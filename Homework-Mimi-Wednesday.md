@@ -64,7 +64,7 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 * Changyeon -- 
 * In Young -- 
 * Luke  -- [Pop](http://www.patientnkind.com/week4-function/)
-* Oryan -- 
+* Oryan -- [Clock functions] (http://oryan1.com/ITP%20projects/AlarmClock%20functions/)
 * Sergio -- [3D Rays] (https://www.dropbox.com/sh/q2d010bzdhbn90g/AABG3Hf2keI1lITt17fpd5Hva?dl=0)
 * Teresa -- [Constellations agian] (http://flourlamb.tumblr.com/post/98418727972/writing-functions-my-for-loop-draws-random-stars)
 * Tigran 
