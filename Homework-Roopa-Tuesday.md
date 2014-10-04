@@ -38,6 +38,8 @@ Each week you must do the following:
 
 #### Post Your Question Here:
    - Your Name (optional) -- your question.
+   - How do I use text() to display the output of a variable? e.g. using SPACEBAR to change what text shows... (David)
+   - 
 
 ### Week 4
 * READ AND WATCH:
