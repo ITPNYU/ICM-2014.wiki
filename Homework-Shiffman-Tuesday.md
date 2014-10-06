@@ -20,7 +20,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * your question here
 
 ### Add Your Homework (note randomly assigned partners for class/object exchange)
-* Will 
+* Will [Cellular Video Mirror] (http://www.willjfield.com/?p=219)
 * Manxue
 * Matt G
 * Paul
