@@ -40,6 +40,7 @@ Each week you must do the following:
    - Your Name (optional) -- your question.
    - How do I use text() to display the output of a variable? e.g. using SPACEBAR to change what text shows... (David)
    - Often, when using a contributed library (installed through the in-app feature), Processing says "the package ... does not exist. You might be missing a library". Its in the folder and marked as installed in the library menu.... What do I do? (David)
+   - How do I deal with lag in a sketch? When things slow down or crash...
 
 ### Week 4
 * READ AND WATCH:
