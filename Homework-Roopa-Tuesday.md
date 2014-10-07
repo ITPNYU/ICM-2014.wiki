@@ -24,7 +24,7 @@ Each week you must do the following:
    - David B., AV & Supreet
 
 #### Post Your Homework Here:
-   - AV:
+   - AV: [AV's Blog](http://kimsehyun.kr/2012/itp/fountain-particle-system/)
    - Catherine:
    - Caroline:
    - David B.:
