@@ -33,7 +33,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * Abishek — 
 * Dalit — 
 * Kat — 
-* Minju — 
+* Minju — [Coaster Drawing](http://mjviviana.com/icm/286)
 * Pat — [Pigments & Particles](http://obsesstheprocess.com/category/icm/)
 * Yining — 
 * Seth — 
