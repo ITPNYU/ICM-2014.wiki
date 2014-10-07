@@ -9,6 +9,22 @@
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
     * Just to make things even more confusing, we are also teaching something at ITP called [p5.js](http://p5js.org/).  If you take Commlab: Network Media, you'll encounter this. p5.js is a JavaScript library that starts with the original goal of Processing, to make coding accessible for artists, designers, educators, and beginners, and reinterprets this for today’s web.  p5.js is a framework you want to use if you want to write your code natively in JS whereas processing.js is something that will translate your code behind the scenes for you.
 
+
+## Week 5 pairs
+Create a class that has some functionality (possibly more than one class) document its use (what arguments are needed for constructor, what arguments for every function) swap classes with your pair and right a sketch that uses their classes. I encourage the use of arrays to hold multiple objects
+* "Craig Pickard" <csp364@nyu.edu>, "Daria Bojko" <drb401@nyu.edu>,
+*"Isabel Paez" <imp252@nyu.edu>,"Jacob Wasserman" <jrw458@nyu.edu>,
+* "Joao Costa" <jmc1148@nyu.edu>,"Jonathan Han" <jh4618@nyu.edu>,
+* "Jordan Backhus" <jb3163@nyu.edu>,"Kaini Zhou" <kz528@nyu.edu>,
+* "Maya Tal" <mmt440@nyu.edu>,"Renata Kuba" <rk2739@nyu.edu>,
+* "Stream Gao" <xg500@nyu.edu>,"Xiaolong Mou" <xm425@nyu.edu>,
+* "Yurika Mulase" <ym1233@nyu.edu>,"Ainsley O'Connell" <aeo224@nyu.edu>,
+
+
+
+
+
+
 ## Week 1
 Assignment: Create your own screen drawing: self-portrait, alien, monster, etc. Use only 2D primitive shapes – arc(), curve(), ellipse(), line(), point(), quad(), rect(), triangle() – and basic color functions – background(), colorMode(), fill(), noFill(), noStroke(), stroke().  Remember to use size() to specify the dimensions of your window.  Embrace the constraint of a static drawing for this week.
 
