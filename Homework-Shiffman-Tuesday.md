@@ -40,7 +40,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * Ruudy
 * Louis [Nic Cagerator] (http://www.louisminsky.com/?q=blog/computational-media/homework-5)
 * Marce [Test] (http://www.marcesp.com/icm-homework-sperms/)
-* Sam
+* Sam [Turn Signals] (https://github.com/SamsonTheBrave/Turn_Signals_ICM/commit/c3263899051d3a5b1d888a67035f5eceb1fbf706)
 
 ## Week 4
 
