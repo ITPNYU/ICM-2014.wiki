@@ -22,7 +22,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * Maria - Can you use ArrayList to load images?
 * Ruudy - If you take a look at my assignment, everything is just fine except that it will quickly get slow if I start increasing the emission rate, and it's even worse after I made the code for particle collision, is there any places in my code to optimize so that it can contain more particles? 
 
-### Add Your Homework (note randomly assigned partners for class/object exchange)
+### Add Your Homework
 * Will [Cellular Video Mirror] (http://www.willjfield.com/?p=219)
 * Manxue
 * Matt G
@@ -34,7 +34,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * Dalit
 * Kat
 * Minju
-* Pat
+* Pat [Pigments & Particles](http://obsesstheprocess.com/category/icm/)
 * Yining
 * Seth
 * Ross
