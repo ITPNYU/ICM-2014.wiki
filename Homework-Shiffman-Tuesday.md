@@ -23,23 +23,23 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * Ruudy - If you take a look at my assignment, everything is just fine except that it will quickly get slow if I start increasing the emission rate, and it's even worse after I made the code for particle collision, is there any places in my code to optimize so that it can contain more particles? 
 
 ### Add Your Homework
-* Will [Cellular Video Mirror] (http://www.willjfield.com/?p=219)
-* Manxue
-* Matt G
-* Paul
-* Matt R [Celluar Growth Simulation] (http://www.itp-mromein.com/?p=114)
-* Jingwen
-* Maria [Bubbly] (http://www.mariafangitp.com/2014/10/icm-w5-bubbly/)
-* Abishek
-* Dalit
-* Kat
-* Minju
-* Pat [Pigments & Particles](http://obsesstheprocess.com/category/icm/)
-* Yining
-* Seth
-* Ross
-* Ruudy [Improved Particle Interaction] (http://www.liuruudy.com/icm-week5-assignment-improved-particles-interaction/) and please also check out the [Video Instruction] (https://vimeo.com/108201648)
-* Louis [Nic Cagerator] (http://www.louisminsky.com/?q=blog/computational-media/homework-5)
+* Will — [Cellular Video Mirror] (http://www.willjfield.com/?p=219)
+* Manxue —
+* Matt G —
+* Paul —
+* Matt R — [Celluar Growth Simulation] (http://www.itp-mromein.com/?p=114)
+* Jingwen —
+* Maria — [Bubbly] (http://www.mariafangitp.com/2014/10/icm-w5-bubbly/)
+* Abishek — 
+* Dalit — 
+* Kat — 
+* Minju — 
+* Pat — [Pigments & Particles](http://obsesstheprocess.com/category/icm/)
+* Yining — 
+* Seth — 
+* Ross — 
+* Ruudy — [Improved Particle Interaction] (http://www.liuruudy.com/icm-week5-assignment-improved-particles-interaction/) and please also check out the [Video Instruction] (https://vimeo.com/108201648)
+* Louis — [Nic Cagerator] (http://www.louisminsky.com/?q=blog/computational-media/homework-5)
 * Marce [Test] (http://www.marcesp.com/icm-homework-sperms/)
 * Sam [Turn Signals] (https://github.com/SamsonTheBrave/Turn_Signals_ICM/commit/c3263899051d3a5b1d888a67035f5eceb1fbf706)
 
