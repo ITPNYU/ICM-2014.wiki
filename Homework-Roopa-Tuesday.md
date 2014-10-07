@@ -26,7 +26,7 @@ Each week you must do the following:
 #### Post Your Homework Here:
    - AV: [AV's Blog](http://kimsehyun.kr/2012/itp/fountain-particle-system/)
    - Catherine:
-   - Caroline:
+   - Caroline: http://www.crispythought.com/icm-wk5-class/
    - David B.:
    - David C.:
    - Edson: [Kitsch sketch] (https://medium.com/@edsonsoares/kitsch-sketch-e5591af54c13)
