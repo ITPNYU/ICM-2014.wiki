@@ -43,6 +43,7 @@ Each week you must do the following:
    - How do I deal with lag in a sketch? When things slow down or crash...
 - If gravity and speed are both float variables (defined by us), why do they need to be added in order to change direction and make an object bounce? Why does adding just to speed not work? (SM)
 - Joanna: since blendMode(); functions affect all pixels in the sketch (we cannot apply them only to a certain 'layer' in our Processing drawing like we would in Photoshop or AE), what other options do I have if I want to change a blending mode of only one image in my sketch without affecting everything else? Do I have to write my own function for that? If so, how would I do that?
+- Can I use mapping within a lerp function? 
 
 ### Week 4
 * READ AND WATCH:
