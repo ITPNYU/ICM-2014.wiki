@@ -35,7 +35,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * Kat — 
 * Minju — [Coaster Drawing](http://mjviviana.com/icm/286)
 * Pat — [Pigments & Particles](http://obsesstheprocess.com/category/icm/)
-* Yining — 
+* Yining — [PImage and Marble](http://www.yining1023.com/?p=195)
 * Seth — 
 * Ross — 
 * Ruudy — [Improved Particle Interaction] (http://www.liuruudy.com/icm-week5-assignment-improved-particles-interaction/) and please also check out the [Video Instruction] (https://vimeo.com/108201648)
