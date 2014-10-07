@@ -24,7 +24,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 
 ### Add Your Homework
 * Will — [Cellular Video Mirror] (http://www.willjfield.com/?p=219)
-* Manxue —
+* Manxue —[Octopus](http://www.manxuew.com/?p=201)
 * Matt G — [Crystal Struggle] (http://www.mattgoral-itp.com/?p=39)
 * Paul — [more cars] (https://www.dropbox.com/home/icm2014-shiffman-tues/week5_homework/Paul%20Hiam/sketch_traffic_C_1add)
 * Matt R — [Celluar Growth Simulation] (http://www.itp-mromein.com/?p=114)
