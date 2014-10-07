@@ -32,7 +32,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * Maria — [Bubbly] (http://www.mariafangitp.com/2014/10/icm-w5-bubbly/)
 * Abishek — 
 * Dalit — 
-* Kat — 
+* Kat — [Little Red Rocket] (http://katsully.com/little-red-rocket/)
 * Minju — [Coaster Drawing](http://mjviviana.com/icm/286)
 * Pat — [Pigments & Particles](http://obsesstheprocess.com/category/icm/)
 * Yining — [PImage and Marble](http://www.yining1023.com/?p=195)
