@@ -41,6 +41,7 @@ Each week you must do the following:
    - How do I use text() to display the output of a variable? e.g. using SPACEBAR to change what text shows... (David)
    - Often, when using a contributed library (installed through the in-app feature), Processing says "the package ... does not exist. You might be missing a library". Its in the folder and marked as installed in the library menu.... What do I do? (David)
    - How do I deal with lag in a sketch? When things slow down or crash...
+- If gravity and speed are both float variables (defined by us), why do they need to be added in order to change direction and make an object bounce? Why does adding just to speed not work? (SM)
 
 ### Week 4
 * READ AND WATCH:
