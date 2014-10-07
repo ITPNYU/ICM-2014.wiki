@@ -40,7 +40,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Crystal Brusch -- 
 * Gabriel Andrade --
 * Andy Sahlstrom --
-* Francisco Ramirez -- 
+* Francisco Ramirez -- "Mind the Needle" (https://fraco.squarespace.com/icm/2014/10/7/5mind-the-needle-ui-composition)
 * Ava Huang --
 * Greg Housset -- 
 * Jiashan Wu -- 
