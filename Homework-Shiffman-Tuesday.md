@@ -39,7 +39,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * Ross
 * Ruudy
 * Louis [Nic Cagerator] (http://www.louisminsky.com/?q=blog/computational-media/homework-5)
-* Marce
+* Marce [Test] (http://www.marcesp.com/icm-homework-sperms/)
 * Sam
 
 ## Week 4
