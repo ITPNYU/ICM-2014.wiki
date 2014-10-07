@@ -29,7 +29,7 @@ Each week you must do the following:
    - Caroline:
    - David B.:
    - David C.:
-   - Edson:
+   - Edson: [Kitsch sketch] (https://medium.com/@edsonsoares/kitsch-sketch-e5591af54c13)
    - Joanna: http://www.iamjoanna.com/blog/?p=154
    - Jaclyn:
    - Michael:
