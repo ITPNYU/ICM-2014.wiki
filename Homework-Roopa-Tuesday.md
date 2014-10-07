@@ -33,7 +33,7 @@ Each week you must do the following:
    - Joanna: http://www.iamjoanna.com/blog/?p=154
    - Jaclyn:
    - Michael:
-   - Natalia:
+   - Natalia: http://nataliasicmbabysteps.tumblr.com/
    - Supreet:
 
 #### Post Your Question Here:
