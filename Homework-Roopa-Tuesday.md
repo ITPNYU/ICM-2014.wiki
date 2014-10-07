@@ -31,7 +31,7 @@ Each week you must do the following:
    - David C.:
    - Edson: [Kitsch sketch] (https://medium.com/@edsonsoares/kitsch-sketch-e5591af54c13)
    - Joanna: http://www.iamjoanna.com/blog/?p=154
-   - Jaclyn:
+   - Jaclyn: http://www.jaclynwickham.com/?cat=3
    - Michael:
    - Natalia: http://nataliasicmbabysteps.tumblr.com/
    - Supreet:
