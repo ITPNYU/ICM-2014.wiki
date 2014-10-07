@@ -18,13 +18,14 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 
 ### Questions
 * your question here
+* Matt R - How do I "get" the attributes of something embedded in a class or subclass?
 
 ### Add Your Homework (note randomly assigned partners for class/object exchange)
 * Will [Cellular Video Mirror] (http://www.willjfield.com/?p=219)
 * Manxue
 * Matt G
 * Paul
-* Matt R
+* Matt R [Celluar Growth Simulation] (http://www.itp-mromein.com/?p=114)
 * Jingwen
 * Maria
 * Abishek
