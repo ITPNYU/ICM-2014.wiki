@@ -37,7 +37,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * Seth
 * Ross
 * Ruudy
-* Louis
+* Louis [Nic Cagerator] (http://www.louisminsky.com/?q=blog/computational-media/homework-5)
 * Marce
 * Sam
 
