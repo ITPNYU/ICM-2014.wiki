@@ -10,7 +10,7 @@
     * Just to make things even more confusing, we are also teaching something at ITP called [p5.js](http://p5js.org/).  If you take Commlab: Network Media, you'll encounter this. p5.js is a JavaScript library that starts with the original goal of Processing, to make coding accessible for artists, designers, educators, and beginners, and reinterprets this for today’s web.  p5.js is a framework you want to use if you want to write your code natively in JS whereas processing.js is something that will translate your code behind the scenes for you.
 
 
-## Week 5 pairs
+## Week 6 pairs
 Create a class that has some functionality (possibly more than one class) document its use (what arguments are needed for constructor, what arguments for every function) swap classes with your pair and write a sketch that uses their classes. I encourage the use of arrays to hold multiple objects.
 
 * "Yilei Zhang" <yz1184@nyu.edu> -> "Boram Kim" <bk1560@nyu.edu> -> "Shaun Axani" <swa242@nyu.edu>,
