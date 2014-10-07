@@ -11,7 +11,7 @@
 
 
 ## Week 5 pairs
-Create a class that has some functionality (possibly more than one class) document its use (what arguments are needed for constructor, what arguments for every function) swap classes with your pair and right a sketch that uses their classes. I encourage the use of arrays to hold multiple objects
+Create a class that has some functionality (possibly more than one class) document its use (what arguments are needed for constructor, what arguments for every function) swap classes with your pair and write a sketch that uses their classes. I encourage the use of arrays to hold multiple objects.
 * "Craig Pickard" <csp364@nyu.edu>, "Daria Bojko" <drb401@nyu.edu>,
 * "Isabel Paez" <imp252@nyu.edu>,"Jacob Wasserman" <jrw458@nyu.edu>,
 * "Joao Costa" <jmc1148@nyu.edu>,"Jonathan Han" <jh4618@nyu.edu>,
