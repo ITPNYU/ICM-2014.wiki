@@ -38,6 +38,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Gabriel - I was trying to use dist between two objects variables called the same, how i can refer them both without declaring as global variables? or it is able to return 2 variables from a function?
 * Sometimes when I export the sketch to the website using javascript, some functions might be missing (but it works at Java mode), why is that? 
 Andy- I have a idifficult time understanding how classes and arrays work.  I am able to make a demonstrative code, but it's still more than a little confusing.
+* Nikolaj - How do you rotate objects, so you can manage a specific direction they will point to?
 
 
 <a name="hw"></a>
@@ -82,7 +83,7 @@ The goal for this week is to start organizing your code into modular and reusabl
 *Gabriel - How can I use a variable of one function in another? without this being a global variable
 *Melissa - I was having trouble resetting the ball speed when resuming gameStat 0 without breaking the bounce. I'm not sure why it broke it and I tried to do it several different ways. I would like to go over how to do that.
 * Ashley - I need a play by play of collision functions, can we do this?
-* Nikolaj - How do you rotate objects, so you can manage a specific direction they will point to?
+* 
 
 <a name="hw"></a>
 ### Add Your Homework
