@@ -26,7 +26,7 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 * Brady,Binyao 
 * Sehwan, Marc
 * Soni,Rebecca
-* Martin, Song
+* Martin, Song [Making A Processing Baby] (http://www.songhitp.com/?p=119)
 * Tommy,Xi
 * AJ, Upasana, Melissa  (note trio, exchange objects however you like)
 
