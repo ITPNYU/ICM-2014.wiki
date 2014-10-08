@@ -45,7 +45,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Greg Housset -- 
 * Jiashan Wu -- 
 * Hugo  -- [Deus] (http://hugoluc.com/?p=70)
-* Magdalena -- 
+* Magdalena --[Fall] (http://www.magdalenakovarik-itp.com/wp-admin/post.php?post=277&action=edit&message=1)
 * Nikolaj -- 
 
 
