@@ -19,7 +19,7 @@ PREPARE FOR NEXT WEEK
 ASK QUESTIONS: Contribute questions below. (Name optional.) 
 
 ### Questions
-* How can I change the direction of velocity when a particle hits the bottom of display window?
+* Upasana: How can I change the direction of velocity when a particle hits the bottom of display window?
 * Song: n/m: I can see how passing arguments via object functions gets tricky when arrays are implemented in initializing objects. Is it bad practice to pass arguments for an object through the function for that object? (i.e. passing an argument for a bubble's color through display) Is it best/better practice to do this through the constructor when an object is initialized?
 * Can we go over PVectors and how to use them (for example, how to use them to specify an x,y or a size of an object)? I understand they're a class but I couldn't figure out how to use them as parameters for objects in my code. (Rebecca)
 * How can you introduce timing to objects appearing on screen? Do you do that in the draw loop or in the constructor? (Rebecca)
