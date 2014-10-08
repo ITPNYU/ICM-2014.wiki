@@ -34,6 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 1. The sketch tends to considerably slow down after it's been open for a little
 2. Sometimes hitmode (the boolean that makes the planet start blinking and fall) does not revert back properly and affects the following planet in the array.
 3. Lastly, I can't seem to get my score to increment simply by 1 when you hit the planet... it behaves very inconsistently.
+* Gabriel - I was trying to use dist between two objects variables called the same, how i can refer them both?
 
 
 <a name="hw"></a>
@@ -43,7 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ashley Cortez -- 
 * Melissa Felderman -- 
 * Crystal Brusch -- 
-* Gabriel Andrade --
+* Gabriel Andrade --[Armagedon](http://www.gandradep.com/wp-admin/post.php?post=141&action=edit&message=6)
 * Andy Sahlstrom --
 * Francisco Ramirez -- [Mind the Needle] (https://fraco.squarespace.com/icm/2014/10/7/5mind-the-needle-ui-composition)
 * Ava Huang -- [Set the fireflies free] (http://www.imavahuang.com/?p=140)
