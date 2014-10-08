@@ -44,7 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Francisco Ramirez -- [Mind the Needle] (https://fraco.squarespace.com/icm/2014/10/7/5mind-the-needle-ui-composition)
 * Ava Huang -- [Set the fireflies free] (http://www.imavahuang.com/?p=140)
 * Greg Housset -- [Space Cannon V3] (http://www.madebygreg.co/beginnings-of-classes-arrays-and-object-oriented-programming/)
-* Jiashan Wu -- 
+* Jiashan Wu -- [Anxious Objects] (http://itp.fromjia.com/?p=219)
 * Hugo  -- [Deus] (http://hugoluc.com/?p=70)
 * Magdalena --[Fall] (http://www.magdalenakovarik-itp.com/wp-admin/post.php?post=277&action=edit&message=1)
 * Nikolaj -- 
