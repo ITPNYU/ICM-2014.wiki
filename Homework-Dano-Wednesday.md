@@ -55,7 +55,7 @@ Andy- I have a idifficult time understanding how classes and arrays work.  I am 
 * Jiashan Wu -- [Anxious Objects] (http://itp.fromjia.com/?p=219)
 * Hugo  -- [Deus] (http://hugoluc.com/?p=70)
 * Magdalena --[Fall] (http://www.magdalenakovarik-itp.com/wp-admin/post.php?post=277&action=edit&message=1)
-* Nikolaj -- 
+* Nikolaj -- [Walking NYC] (http://nikolajpetersen.com/)
 
 
 ### Week 4
@@ -82,6 +82,7 @@ The goal for this week is to start organizing your code into modular and reusabl
 *Gabriel - How can I use a variable of one function in another? without this being a global variable
 *Melissa - I was having trouble resetting the ball speed when resuming gameStat 0 without breaking the bounce. I'm not sure why it broke it and I tried to do it several different ways. I would like to go over how to do that.
 * Ashley - I need a play by play of collision functions, can we do this?
+* Nikolaj - How do you rotate objects, so you can manage a specific direction they will point to?
 
 <a name="hw"></a>
 ### Add Your Homework
