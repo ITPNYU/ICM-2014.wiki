@@ -29,7 +29,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 <a name="quest"></a>
 ### Questions 
-*Melissa: Is there a way to change the background with a mousepressed or keypressed function? Also, I wanted the ellipses to pick up the pizel data of the point at which they were created but couldn't figure out the logic, so I went with mouseX, mouseY. Is there a way to do that? 
+*  Melissa: Is there a way to change the background with a mousepressed or keypressed function? Also, I wanted the ellipses to pick up the pizel data of the point at which they were created but couldn't figure out the logic, so I went with mouseX, mouseY. Is there a way to do that? 
 *  Why do I keep getting null pointer exception?
 *  Greg Housset - I have three question, no need to address them all:
 1. The sketch tends to considerably slow down after it's been open for a little
