@@ -20,7 +20,15 @@ A big part of learning at ITP is learning from each other. So share your work an
 ASK QUESTIONS: Contribute questions below. (Name optional.) 
 
 ### Questions
-* your question here
+* Tigran: How do we do object communication?
+* Oryan: How do you decide whether logic goes outside or inside the class?
+* Zhen: How do we isolate color values?
+* Sergio: Can you use existing Procession functions (e.g. void mousePressed())
+* Yifan: I want color to change more fluidly.
+* In Young: How to combine 2 classes: 1 needs bg, the other can't have bg
+* Changyeon: I want sketch to remember something it's not remembering.
+* Teresa: What is the relationship between objects and classes.
+* Luke: How do I remove things from arrays? How can I erase an array? And then create a new one?
 
 ### Add Your Homework
 * Your Name -- [Link Here](http://itp.nyu.edu/~dts204/icm2011/week1/).
