@@ -29,7 +29,7 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 * Sehwan, Marc
 * Soni,Rebecca
 * Martin, Song [Making A Processing Baby] (http://www.songhitp.com/?p=119)
-* Tommy,Xi
+* Tommy,Xi [Fireworks on the river Xi](http://www.ellenxiliu.com/?p=233#more-233)
 * AJ, Upasana, Melissa  (note trio, exchange objects however you like)
 
 
