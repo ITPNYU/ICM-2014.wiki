@@ -34,7 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 1. The sketch tends to considerably slow down after it's been open for a little
 2. Sometimes hitmode (the boolean that makes the planet start blinking and fall) does not revert back properly and affects the following planet in the array.
 3. Lastly, I can't seem to get my score to increment simply by 1 when you hit the planet... it behaves very inconsistently.
-* Gabriel - I was trying to use dist between two objects variables called the same, how i can refer them both?
+* Gabriel - I was trying to use dist between two objects variables called the same, how i can refer them both without declaring as global variables?
 * Sometimes when I export the sketch to the website using javascript, some functions might be missing (but it works at Java mode), why is that?  
 
 
