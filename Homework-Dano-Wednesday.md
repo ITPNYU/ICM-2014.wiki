@@ -44,7 +44,7 @@ Andy- I have a idifficult time understanding how classes and arrays work.  I am 
 * Joseph Mango -- [classes](http://jmangoitp.com/experiments-with-classes/)
 * Brett Stiller -- 
 * Ashley Cortez -- 
-* Melissa Felderman -- 
+* Melissa Felderman -- [classes] (https://drive.google.com/a/nyu.edu/folderview?id=0BxteigeP9912R3JUazZKdDZCbGM&usp=sharing)
 * Crystal Brusch -- 
 * Gabriel Andrade --[Armagedon](http://www.gandradep.com/wp-admin/post.php?post=141&action=edit&message=6)
 * Andy Sahlstrom -- [snowy day] (http://www.abstract-assembly.com/?p=137)
