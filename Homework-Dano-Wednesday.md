@@ -6,21 +6,19 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch [here](#hw). 
 4. Place a **copy** of your sketch folder in our class' [Google Drive Folder](https://drive.google.com/a/nyu.edu/?tab=mo#folders/0B8tvs6qSwn3lRlhxZTRsSGpqa0U).
 
+## Week 6
+Using arrays, write a program that creates multiple instances of an object (feel free to use an object you developed previously or create something new).  [Here is an example you can use as a model](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week6-arrays/particle_arrays).  You should probably stop here, but here are some additional (more difficult) possibilities.
+- Experiment with the resizable nature of ArrayLists.  Can you add objects one at a time?  Remove them after a certain amount of time or when they leave the screen?  Can objects from on ArrayList trigger the birth of other objects? [See this example as demonstrated in class](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week6-arrays/particle_arraylist).
+- Create an object that stores the history of its own path.  This might be a drawing program where you keep a history of mouse locations in an ArrayList or a shape that moves around the screen autonomously and draws its own trail.  Can you have an ArrayList of these objects (each of which tracks its own ArrayList?). [Example 1](-2014/blob/master/exercises-inclass/week6-arrays/history/history_points_pvector/history_points_pvector.pde) [Example 2](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week6-arrays/history/history_points_clickandadd)
+- Once you have an array of objects, you can have each object check every other object with a nested loop.  Try incorporating this idea into a sketch by having objects react to intersecting with others. [Example demonstrated in class](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week6-arrays/object_communication_nested)
+- A String is like an array of characters.  Can you create a sketch that plays with text by looping through the "array" inside a String.  See: [charAt()](http://processing.org/reference/String_charAt_.html). We'll get into this in more detail during the data week.
+- A PImage contains an array of pixels.  Experiment with image processing by looping through all the pixel colors of an image.  This [tutorial](http://processing.org/tutorials/pixels/) will help you get started.  We'll get into this in more detail next week.
+- Create a system that involves a two dimensional grid.  Use a 2D array to store the data of this system.  This [tutorial](http://processing.org/tutorials/2darray/) will help you get started.
 
-
-### Week 6
-* READ AND WATCH:
-   - Chapters 6 and 9, from [Learning Processing](http://www.learningprocessing.com), Chapter 23 for ArrayLists.
-   - [Videos](http://icm.shiffman.net) on Pixels. Previews next week. (Will be online on October 15)
-
-* DO:
-   - Using arrays and/or ArrayLists, write a program that creates multiple instances of an object (feel free to use an object you developed previously or create something new). Here are some additional ideas if you are stuck.
-     - Experiment with the resizable nature of ArrayLists. Can you add objects one at a time? Remove them after a certain amount of time or when they leave the screen? Can objects from on ArrayList trigger the birth of other objects?
-     - Create an object that stores the history of its own path. This might be a drawing program where you keep a history of mouse locations in an ArrayList or a shape that moves around the screen autonomously and draws its own trail. Can you have an ArrayList of these objects (each of which tracks its own ArrayList?).
-     - A String is like an array of characters. Can you create a sketch that plays with text by looping through the "array" inside a String. See: charAt()
-     - A PImage contains an array of pixels. Experiment with image processing by looping through all the pixel colors of an image. This tutorial will help you get started.
-     - Create a system that involves a two dimensional grid. Use a 2D array to store the data of this system. This tutorial will help you get started.
-  - Post a question about this week's assignment or content below.
+### PREPARE FOR NEXT WEEK
+* Videos????  They do not exist yet, but they will soon for images and pixels.  Stay tuned.
+* [Here is a cheat sheet for the video/pixels material](https://itp.nyu.edu/classes/icm-dano-spring2014/vision/).
+* The same material can be found in chapters 15 and 16 in Learning Processing.  You can also read this [tutorial on processing.org](http://processing.org/tutorials/pixels/).
 
 #### Post Your Homework Here:
 * Joseph Mango -- 
