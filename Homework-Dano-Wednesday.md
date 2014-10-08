@@ -35,6 +35,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 2. Sometimes hitmode (the boolean that makes the planet start blinking and fall) does not revert back properly and affects the following planet in the array.
 3. Lastly, I can't seem to get my score to increment simply by 1 when you hit the planet... it behaves very inconsistently.
 * Gabriel - I was trying to use dist between two objects variables called the same, how i can refer them both?
+* Sometimes when I export the sketch to the website using javascript, some functions might be missing (but it works at Java mode), why is that?  
 
 
 <a name="hw"></a>
