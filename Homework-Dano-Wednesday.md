@@ -31,9 +31,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Questions 
 *  Why do I keep getting null pointer exception?
 *  Greg Housset - I have three question, no need to address them all:
--The sketch tends to considerably slow down after it's been open for a little
--Sometimes hitmode (the boolean that makes the planet start blinking and fall) does not revert back properly and affects the following planet in the array.
--Lastly, I can't seem to get my score to increment simply by 1 when you hit the planet... it behaves very inconsistently.
+1. The sketch tends to considerably slow down after it's been open for a little
+2. Sometimes hitmode (the boolean that makes the planet start blinking and fall) does not revert back properly and affects the following planet in the array.
+3. Lastly, I can't seem to get my score to increment simply by 1 when you hit the planet... it behaves very inconsistently.
 
 
 <a name="hw"></a>
