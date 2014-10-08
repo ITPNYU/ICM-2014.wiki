@@ -29,7 +29,7 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 * Cole, Nick
 * Brady,Binyao 
 * Sehwan, Marc [Augurs of Spring](https://marcabbey.squarespace.com/blog/2014/10/8/augurs-of-spring)
-* Soni,Rebecca
+* Soni,Rebecca [IChing Objects] (http://www.peachriot.com/i-ching-objects/#more)
 * Martin, Song [Making A Processing Baby] (http://www.songhitp.com/?p=119)
 * Tommy,Xi [Fireworks on the river Xi](http://www.ellenxiliu.com/?p=233#more-233)
 * AJ, Upasana, Melissa  (note trio, exchange objects however you like)
