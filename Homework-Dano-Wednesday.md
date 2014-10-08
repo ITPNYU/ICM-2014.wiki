@@ -39,7 +39,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Sometimes when I export the sketch to the website using javascript, some functions might be missing (but it works at Java mode), why is that? 
 Andy- I have a idifficult time understanding how classes and arrays work.  I am able to make a demonstrative code, but it's still more than a little confusing.
 * Nikolaj - How do you rotate objects, so you can manage a specific direction they will point to?
-* magdalena: 2 questions: * How to deal with a moving vbezierVertex()? What am I doing with the 'z' coordinate in the constructor arguments of the automnFall function? It's clear that the position for 'x' and 'y' is width and height, but how about 'z' ?
+* magdalena: 3 questions: * How to deal with a moving vbezierVertex()? What am I doing with the 'z' coordinate in the constructor arguments of the automnFall function? It's clear that the position for 'x' and 'y' is width and height, but how about 'z' ?
 2. When I initialize in the class my color, I can't use 'random 'for the different RGB positions of my color. Did I something wrong or got I something wrong basically? Is it because it's not an 'int'?
 3. How can I define in the constructor arguments in the function that the leaves have random color in a scale between for exp. yellow, orange and red?
 
