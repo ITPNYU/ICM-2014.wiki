@@ -41,7 +41,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Gabriel Andrade --
 * Andy Sahlstrom --
 * Francisco Ramirez -- [Mind the Needle] (https://fraco.squarespace.com/icm/2014/10/7/5mind-the-needle-ui-composition)
-* Ava Huang --
+* Ava Huang -- [Set the fireflies free] (http://www.imavahuang.com/?p=140)
 * Greg Housset -- 
 * Jiashan Wu -- 
 * Hugo  -- [Deus] (http://hugoluc.com/?p=70)
