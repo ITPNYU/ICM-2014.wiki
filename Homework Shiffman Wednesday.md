@@ -21,6 +21,7 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 ### Questions
 * Song: n/m: I can see how passing arguments via object functions gets tricky when arrays are implemented in initializing objects. Is it bad practice to pass arguments for an object through the function for that object? (i.e. passing an argument for a bubble's color through display) Is it best/better practice to do this through the constructor when an object is initialized?
 * Can we go over PVectors and how to use them (for example, how to use them to specify an x,y or a size of an object)? I understand they're a class but I couldn't figure out how to use them as parameters for objects in my code. (Rebecca)
+* How can you introduce timing to objects appearing on screen? Do you do that in the draw loop or in the constructor? (Rebecca)
 * Can we touch on a) how a texture generated through loops (like our rectangle grid) can be used as a fill for an object, not the background, and b) how a complex texture, for instance one created with noise(), can be implemented alongside other activity in draw without slowing down the sketch too much (this seems like the problem with the bubbles in the video, but P2D didn't seem to work in this case.  (Nick)
 
 ### Add Your Homework
