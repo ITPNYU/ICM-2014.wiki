@@ -6,6 +6,40 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch. 
 4. Place a **copy** of your sketch folder in our class' shared dropbox folder. (Look for it in email.)
 
+## Week 6
+Using arrays, write a program that creates multiple instances of an object (feel free to use an object you developed previously or create something new).  [Here is an example you can use as a model]().  You should probably stop here, but here are some additional (more difficult) possibilities.
+- Experiment with the resizable nature of ArrayLists.  Can you add objects one at a time?  Remove them after a certain amount of time or when they leave the screen?  Can objects from on ArrayList trigger the birth of other objects? [See this example as demonstrated in class]()
+- Create an object that stores the history of its own path.  This might be a drawing program where you keep a history of mouse locations in an ArrayList or a shape that moves around the screen autonomously and draws its own trail.  Can you have an ArrayList of these objects (each of which tracks its own ArrayList?). [Example 1](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week6-arrays/history) [Example 2](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week6-arrays/history)
+- Once you have an array of objects, you can have each object check every other object with a nested loop.  Try incorporating this idea into a sketch by having objects react to intersecting with others. [Example demonstrated in class](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week6-arrays/object_communication_nested)
+- A String is like an array of characters.  Can you create a sketch that plays with text by looping through the "array" inside a String.  See: [charAt()](http://processing.org/reference/String_charAt_.html). We'll get into this in more detail during the data week.
+- A PImage contains an array of pixels.  Experiment with image processing by looping through all the pixel colors of an image.  This [tutorial](http://processing.org/tutorials/pixels/) will help you get started.  We'll get into this in more detail next week.
+- Create a system that involves a two dimensional grid.  Use a 2D array to store the data of this system.  This [tutorial](http://processing.org/tutorials/2darray/) will help you get started.
+
+### PREPARE FOR NEXT WEEK
+* Videos????  They do not exist yet, but they will soon for images and pixels.  Stay tuned.
+* The same material can be found in chapters 15 and 16 in Learning Processing.  You can also read this [tutorial on processing.org](http://processing.org/tutorials/pixels/).
+
+### Questions
+* Your question here
+
+### Add Your Homework
+* Cole --
+* Nick --
+* Brady --
+* Binyao --
+* Sehwan --
+* Marc --
+* Soni --
+* Rebecca --
+* Martin --
+* Song --
+* Tommy --
+* Xi --
+* AJ --
+* Upasana --
+* Melissa --
+
+
 ## Week 5
 Design a sketch in an object-oriented fashion.  Try to eliminate all code from the main tab (setup() and draw()) except for the core requirements (size(), background(), etc.) and calls to objects.
 - For example: Consider building a [particle system](http://en.wikipedia.org/wiki/Particle_system).  A particle system can be used to simulate: rain, snow, fireworks, explosions, smoke, etc.  For this week, you would create a Particle class to describe a single particle and try to get two particles on the screen using separate variables. (Then next week, after we learn arrays, you would visualize hundreds/thousands of particles on the screen.)
