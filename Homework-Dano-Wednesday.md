@@ -6,6 +6,41 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch [here](#hw). 
 4. Place a **copy** of your sketch folder in our class' [Google Drive Folder](https://drive.google.com/a/nyu.edu/?tab=mo#folders/0B8tvs6qSwn3lRlhxZTRsSGpqa0U).
 
+
+
+### Week 6
+* READ AND WATCH:
+   - Chapters 6 and 9, from [Learning Processing](http://www.learningprocessing.com), Chapter 23 for ArrayLists.
+   - [Videos](http://icm.shiffman.net) on Pixels. Previews next week. (Will be online on October 15)
+
+* DO:
+   - Using arrays and/or ArrayLists, write a program that creates multiple instances of an object (feel free to use an object you developed previously or create something new). Here are some additional ideas if you are stuck.
+     - Experiment with the resizable nature of ArrayLists. Can you add objects one at a time? Remove them after a certain amount of time or when they leave the screen? Can objects from on ArrayList trigger the birth of other objects?
+     - Create an object that stores the history of its own path. This might be a drawing program where you keep a history of mouse locations in an ArrayList or a shape that moves around the screen autonomously and draws its own trail. Can you have an ArrayList of these objects (each of which tracks its own ArrayList?).
+     - A String is like an array of characters. Can you create a sketch that plays with text by looping through the "array" inside a String. See: charAt()
+     - A PImage contains an array of pixels. Experiment with image processing by looping through all the pixel colors of an image. This tutorial will help you get started.
+     - Create a system that involves a two dimensional grid. Use a 2D array to store the data of this system. This tutorial will help you get started.
+  - Post a question about this week's assignment or content below.
+
+#### Post Your Homework Here:
+* Joseph Mango -- 
+* Brett Stiller -- 
+* Ashley Cortez -- 
+* Melissa Felderman -- 
+* Crystal Brusch -- 
+* Gabriel Andrade --
+* Andy Sahlstrom --
+* Francisco Ramirez --
+* Ava Huang -- 
+* Greg Housset -- 
+* Jiashan Wu -- 
+* Hugo  -- 
+* Magdalena --
+* Nikolaj -- 
+
+#### Post Your Question Here:
+   - Your Name (optional) -- your question.
+
 ### Week 5
 * READ AND WATCH:
    - Chapters 7-8 from [Learning Processing](http://www.learningprocessing.com). Reviews this week. Try the examples [here](https://github.com/shiffman/LearningProcessing).
