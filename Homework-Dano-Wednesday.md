@@ -29,6 +29,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 <a name="quest"></a>
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
+*  Why do I keep getting null pointer exception?
 
 
 <a name="hw"></a>
