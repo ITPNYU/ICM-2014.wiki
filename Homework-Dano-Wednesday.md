@@ -46,8 +46,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Melissa Felderman -- 
 * Crystal Brusch -- 
 * Gabriel Andrade --[Armagedon](http://www.gandradep.com/wp-admin/post.php?post=141&action=edit&message=6)
-* Andy Sahlstrom --
-* Francisco Ramirez -- [Mind the Needle] (https://fraco.squarespace.com/icm/2014/10/7/5mind-the-needle-ui-composition)
+* Andy Sahlstrom -- [snowy day] (http://www.abstract-assembly.com/?p=137)
+* Francisco Ramirez -- [Mind the Needl)e] (https://fraco.squarespace.com/icm/2014/10/7/5mind-the-needle-ui-composition)
 * Ava Huang -- [Set the fireflies free] (http://www.imavahuang.com/?p=140)
 * Greg Housset -- [Space Cannon V3] (http://www.madebygreg.co/beginnings-of-classes-arrays-and-object-oriented-programming/)
 * Jiashan Wu -- [Anxious Objects] (http://itp.fromjia.com/?p=219)
