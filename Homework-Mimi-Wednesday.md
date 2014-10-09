@@ -20,6 +20,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * READ, WATCH, RUN
    - PIXELS, IMAGES, VIDEOS
    - [Follow Tutorial on Pixels] (http://processing.org/tutorials/pixels/)
+   - [Computer Vision] (https://itp.nyu.edu/classes/icm-dano-spring2014/vision/)
    - Lesson 7 and Chapters 15-16 of Learning Processing
    - [Run Pixels Examples] (https://github.com/shiffman/LearningProcessing/tree/master/chp15_images_pixels)
    - [Run Video Examples] (https://github.com/shiffman/LearningProcessing/blob/master/chp16_video/example_16_01_Capture/example_16_01_Capture.pde)
