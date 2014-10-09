@@ -6,6 +6,41 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch. 
 4. Place a **copy** of your sketch folder in our class' shared dropbox folder. (Look for it in email.)
 
+## Week 6
+# DO: SUGGESTIONS
+   - Take a class you've created and make lots of them using an array. 
+   - Incorporate object communication (e.g. obj1 is near obj2).
+   - See if you can get objects of different classes communicating with each other.
+   - Lay out your objects in a grid using 2D arrays. [Tutorial](http://processing.org/tutorials/2darray/)
+   - Make a game where you add/remove elements from an ArrayList [Video 1](http://video.natureofcode.com/4.2/) | [Video 2](http://video.natureofcode.com/4.3/) | Chapter 23 | [Run Example](https://github.com/shiffman/The-Nature-of-Code-Examples/tree/master/chp4_systems/NOC_4_02_ArrayListParticles)
+   - Work with text: [A String is like an array of characters](http://processing.org/learning/text/) 
+   - Work with an image: [An image is like an array of pixels](http://processing.org/learning/pixels/) 
+# READ, WATCH, RUN
+   - PIXELS, IMAGES, VIDEOS
+   - [Follow Tutorial on Pixels] (http://processing.org/tutorials/pixels/)
+   - Lesson 7 and Chapters 15-16 of Learning Processing
+   - [Run Pixels Examples] (https://github.com/shiffman/LearningProcessing/tree/master/chp15_images_pixels)
+   - [Run Video Examples] (https://github.com/shiffman/LearningProcessing/blob/master/chp16_video/example_16_01_Capture/example_16_01_Capture.pde)
+   - Video coming!
+
+ASK QUESTIONS: Contribute questions below. (Name optional.) 
+
+### Questions
+* Your Question
+
+### Add Your Homework
+* Your Name -- [Link Here](http://itp.nyu.edu/~dts204/icm2011/week1/).
+* Changyeon -- 
+* In Young -- 
+* Luke  -- 
+* Oryan -- 
+* Sergio -- 
+* Teresa -- 
+* Tigran 
+* Shiloh -- 
+* Yifan  -- 
+* Zhen --
+
 ## Week 5
 * DO
    - Define a class. Turn an element of one of your old sketches into a class. Make sure it works.
