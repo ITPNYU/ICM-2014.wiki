@@ -15,6 +15,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Make a game where you add/remove elements from an ArrayList [Video 1](http://video.natureofcode.com/4.2/) | [Video 2](http://video.natureofcode.com/4.3/) | Chapter 23 | [Run Example](https://github.com/shiffman/The-Nature-of-Code-Examples/tree/master/chp4_systems/NOC_4_02_ArrayListParticles)
    - Work with text: [A String is like an array of characters](http://processing.org/learning/text/) 
    - Work with an image: [An image is like an array of pixels](http://processing.org/learning/pixels/) 
+
 # READ, WATCH, RUN
    - PIXELS, IMAGES, VIDEOS
    - [Follow Tutorial on Pixels] (http://processing.org/tutorials/pixels/)
