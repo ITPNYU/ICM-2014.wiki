@@ -7,7 +7,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 4. Place a **copy** of your sketch folder in our class' shared dropbox folder. (Look for it in email.)
 
 ## Week 6
-# DO: SUGGESTIONS
+* DO: SUGGESTIONS
    - Take a class you've created and make lots of them using an array. 
    - Incorporate object communication (e.g. obj1 is near obj2).
    - Can get objects of different classes communicating with each other?
@@ -16,7 +16,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Work with text: [A String is like an array of characters](http://processing.org/learning/text/) 
    - Work with an image: [An image is like an array of pixels](http://processing.org/learning/pixels/) 
 
-# READ, WATCH, RUN
+* READ, WATCH, RUN
    - PIXELS, IMAGES, VIDEOS
    - [Follow Tutorial on Pixels] (http://processing.org/tutorials/pixels/)
    - Lesson 7 and Chapters 15-16 of Learning Processing
