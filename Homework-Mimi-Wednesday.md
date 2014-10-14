@@ -10,7 +10,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * DO: SUGGESTIONS
    - Take a class you've created and make lots of them using an array. 
    - Incorporate object communication (e.g. obj1 is near obj2).
-   - Can get objects of different classes communicating with each other?
+   - Can you get objects of different classes communicating with each other?
    - Lay out your objects in a grid using 2D arrays. [Tutorial](http://processing.org/tutorials/2darray/) | [Example](https://www.dropbox.com/sh/totuu5krkgeybru/AADF5lncYH_BQhgDv_IxER2Ka?dl=0)
    - Try defining a class that has an array in it. [Like here](https://www.dropbox.com/sh/quzkk3fpo0rvw9e/AAC_T3QfNA9IudeG60o6bTaTa?dl=0)
    - Work with text: [A String is like an array of characters](http://processing.org/learning/text/) 
