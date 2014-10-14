@@ -38,7 +38,7 @@ Using arrays, write a program that creates multiple instances of an object (feel
 
 #### Post Your Question Here:
  * Magdalena - I was wondering if we could go through dfferent types of movement in the array? I have problems to code in the move() function the x and y coordinates combined with speed, direction, turning, +/-/* etc in order to get a certain movement. I tried to look up different types like natural movement, swarms, floating movement, fluid, chopped, around turning, straight, etc.. (actually I am working on flying around leaves) on the open processing webside, but as usual it seems that it really depends on the structure of you code.. that would be great! Ok, I guess that#s rather a request than a question..
-
+ * Magdalena - How can I tell the array that it only draws the objects on a certain location, within a given fraem/circle/etc, or only on an image?
 ### Week 5
 * READ AND WATCH:
    - Chapters 7-8 from [Learning Processing](http://www.learningprocessing.com). Reviews this week. Try the examples [here](https://github.com/shiffman/LearningProcessing).
