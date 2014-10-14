@@ -37,7 +37,7 @@ Using arrays, write a program that creates multiple instances of an object (feel
 * Nikolaj -- 
 
 #### Post Your Question Here:
-   - Your Name (optional) -- your question.
+ * Magdalena - I was wondering if we could go through dfferent types of movement in the array? I have problems to code in the move() function the x and y coordinates combined with speed, direction, turning, +/-/* etc in order to get a certain movement. I tried to look up different types like natural movement, swarms, floating movement, fluid, chopped, around turning, straight, etc.. (actually I am working on flying around leaves) on the open processing webside, but as usual it seems that it really depends on the structure of you code.. that would be great! Ok, I guess that#s rather a request than a question..
 
 ### Week 5
 * READ AND WATCH:
