@@ -20,7 +20,7 @@ Using arrays, write a program that creates multiple instances of an object (feel
 * The same material can be found in chapters 15 and 16 in Learning Processing.  You can also read this [tutorial on processing.org](http://processing.org/tutorials/pixels/).
 
 ### Questions
-* So, I have two questions: 
+* So, I have three questions: 
 One) Originally, I was trying to figure out how to make the cars stop whenever another car would collide/hit another instance of a car. I know it’s possible but how would I do that? 
 Two) Let’s say I have an interactive artwork that makes me input the number of stars I want, how do I write my code to cater to new data? For example, can I dictate the number of stars in my artwork depending on the stars visible in New York?
 Three) I put function stroke(); in my Stars class. It ended up affecting one of my buildings (leftmost) and erasing the border. Why so? Is there something wrong with my code or is it just a program fluke?
