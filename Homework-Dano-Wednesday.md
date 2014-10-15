@@ -35,7 +35,7 @@ Using arrays, write a program that creates multiple instances of an object (feel
 * Brett Stiller -- [color a classic] (http://brettstiller.xyz/?p=315)
 * Ashley Cortez -- 
 * Melissa Felderman -- [fuzzy color] (http://www.feldiblog.com/?p=206)
-* Joseph Mango -- 
+* Joseph Mango -- [Sound Reaction](http://jmangoitp.com/sound-reaction/)
 * Gabriel Andrade --[dusk till dawn](http://www.gandradep.com/?p=166)
 * Ava Huang -- [It’s dating season!] (http://www.imavahuang.com/?p=154#more-154)
 * Greg Housset -- [Space Cannon W/ gameState, minim & thisClass.variables] (https://drive.google.com/file/d/0B0CpYq8VRipwejR5cEdoZEd0d1E/view?usp=sharing)
