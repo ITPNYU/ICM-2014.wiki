@@ -40,7 +40,7 @@ Using arrays, write a program that creates multiple instances of an object (feel
 * Ava Huang -- [It’s dating season!] (http://www.imavahuang.com/?p=154#more-154)
 * Greg Housset -- [Space Cannon W/ gameState, minim & thisClass.variables] (https://drive.google.com/file/d/0B0CpYq8VRipwejR5cEdoZEd0d1E/view?usp=sharing)
 * Jiashan Wu -- 
-* Hugo  -- 
+* Hugo  -- [Shape game] (http://hugoluc.com/?p=81)
 
 
 #### Post Your Question Here:
