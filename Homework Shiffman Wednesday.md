@@ -37,7 +37,7 @@ Three) I put function stroke(); in my Stars class. It ended up affecting one of 
 * Martin -- [Starry starry night](http://www.martsromero.com/icm-hw6-starry-starry-night/) - Skyline redux
 * Song -- [More SL] (http://www.songhitp.com/?p=132)
 * Tommy --
-* Xi --
+* Xi --[TRACE](http://www.ellenxiliu.com/?p=244)
 * AJ --
 * Upasana --
 * Melissa --
