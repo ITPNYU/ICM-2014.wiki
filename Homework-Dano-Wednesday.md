@@ -29,7 +29,7 @@ Using arrays, write a program that creates multiple instances of an object (feel
 * Gabriel Andrade --
 * Andy Sahlstrom --
 * Francisco Ramirez --
-* Ava Huang -- 
+* Ava Huang -- [It’s dating season!] (http://www.imavahuang.com/?p=154#more-154)
 * Greg Housset -- 
 * Jiashan Wu -- 
 * Hugo  -- 
