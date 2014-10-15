@@ -30,7 +30,7 @@ Using arrays, write a program that creates multiple instances of an object (feel
 * Magdalena --
 * Nikolaj -- 
 * Crystal Brusch -- 
-* Andy Sahlstrom --[voltage meter] (http://www.abstract-assembly.com/wp-admin/post-new.php)
+* Andy Sahlstrom --[voltage meter] (http://www.abstract-assembly.com)
 * Francisco Ramirez --
 * Brett Stiller -- [color a classic] (http://brettstiller.xyz/?p=315)
 * Ashley Cortez -- 
