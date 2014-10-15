@@ -37,7 +37,8 @@ Using arrays, write a program that creates multiple instances of an object (feel
 * Nikolaj -- 
 
 #### Post Your Question Here:
- * Magdalena - I was wondering if we could go through dfferent types of movement in the array? I have problems to code in the move() function the x and y coordinates combined with speed, direction, turning, +/-/* etc in order to get a certain movement. I tried to look up different types like natural movement, swarms, floating movement, fluid, chopped, around turning, straight, etc.. (actually I am working on flying around leaves) on the open processing webside, but as usual it seems that it really depends on the structure of you code.. that would be great! Ok, I guess that#s rather a request than a question..
+* Greg - One of my arrays (the planets) keeps on deleting the previous one when I'm birthing a new planet. You can see this on level 2 when I try to have a second planet appear on the frame at the same time. I can't seem to find the solution and I don't understand why the if statement I use is birthing new planets that interfere with the current ones. 
+* Magdalena - I was wondering if we could go through dfferent types of movement in the array? I have problems to code in the move() function the x and y coordinates combined with speed, direction, turning, +/-/* etc in order to get a certain movement. I tried to look up different types like natural movement, swarms, floating movement, fluid, chopped, around turning, straight, etc.. (actually I am working on flying around leaves) on the open processing webside, but as usual it seems that it really depends on the structure of you code.. that would be great! Ok, I guess that#s rather a request than a question..
  * Magdalena - How can I tell the array that it only draws the objects on a certain location, within a given fraem/circle/etc, or only on an image?
 ### Week 5
 * READ AND WATCH:
