@@ -22,7 +22,7 @@ Using arrays, write a program that creates multiple instances of an object (feel
 
 #### Post Your Homework Here:
 * Joseph Mango -- 
-* Brett Stiller -- 
+* Brett Stiller -- [color a classic] (http://brettstiller.xyz/?p=315)
 * Ashley Cortez -- 
 * Melissa Felderman -- 
 * Crystal Brusch -- 
