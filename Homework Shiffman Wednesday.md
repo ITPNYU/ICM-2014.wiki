@@ -26,10 +26,13 @@ Two) Let’s say I have an interactive artwork that makes me input the number of
 Three) I put function stroke(); in my Stars class. It ended up affecting one of my buildings (leftmost) and erasing the border. Why so? Is there something wrong with my code or is it just a program fluke?
 * With the following code, what reason might there be that y less than 0 returns those new y & x values, but y greater than height does not, even when objects clearly exceed height? 
 
+```
 if (y>height || y<0) {    
-      y = y * -1;
-      x = x + (random(-2, 2));
-    }
+  y = y * -1;
+  x = x + (random(-2, 2));
+}
+```
+
 * Can we look at how to create our own img from, as you suggested, a block of code in setup()?
 * Can we clarify variable scope as it relates to objects? For example: I have a function that I wrote outside of my object to draw lines in a certain way, and I’m calling it inside of my object. Right now, the variables are separate but there’s one variable I want them to share (lineWeight), which is currently declared and initialized within the object. Is there a way to pass a variable from the object into this function outside of it? (From what we've learned, I don't think there is). Or is there another way to set up my code so that they can “share” this variable? (Rebecca)
 * I tried to rewrite my IChing hexagram objects so that I can generate random configurations by picking a value of either 0 or 1 and having that dictate whether the line is unbroken or broken. I can't get my code to work and I can't figure out where I'm going wrong. I keep getting the error "Type mistmatch, 'int' doesn't match with 'boolean'" but I'm not currently using boolean variables anywhere in my code. Full code is here https://gist.github.com/rlieberman/d4a3c828b303d911b4ff (Rebecca)
