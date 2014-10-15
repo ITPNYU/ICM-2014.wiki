@@ -30,7 +30,7 @@ if (y>height || y<0) {
       y = y * -1;
       x = x + (random(-2, 2));
     }
-*Can we look at how to create our own img from, as you suggested, a block of code in setup()?
+* Can we look at how to create our own img from, as you suggested, a block of code in setup()?
 
 ### Add Your Homework
 * Cole --
