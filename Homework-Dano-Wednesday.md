@@ -27,20 +27,21 @@ Using arrays, write a program that creates multiple instances of an object (feel
 * The same material can be found in chapters 15 and 16 in Learning Processing.  You can also read this [tutorial on processing.org](http://processing.org/tutorials/pixels/).
 
 #### Post Your Homework Here:
-* Joseph Mango -- 
+* Magdalena --
+* Nikolaj -- 
+* Crystal Brusch -- 
+* Andy Sahlstrom --
+* Francisco Ramirez --
 * Brett Stiller -- [color a classic] (http://brettstiller.xyz/?p=315)
 * Ashley Cortez -- 
 * Melissa Felderman -- 
-* Crystal Brusch -- 
+* Joseph Mango -- 
 * Gabriel Andrade --
-* Andy Sahlstrom --
-* Francisco Ramirez --
 * Ava Huang -- [It’s dating season!] (http://www.imavahuang.com/?p=154#more-154)
 * Greg Housset -- [Space Cannon W/ gameState, minim & thisClass.variables] (https://drive.google.com/file/d/0B0CpYq8VRipwejR5cEdoZEd0d1E/view?usp=sharing)
 * Jiashan Wu -- 
 * Hugo  -- 
-* Magdalena --
-* Nikolaj -- 
+
 
 #### Post Your Question Here:
 * Greg - One of my arrays (the planets) keeps on deleting the previous one when I'm birthing a new planet. You can see this on level 2 when I try to have a second planet appear on the frame at the same time. I can't seem to find the solution and I don't understand why the if statement I use is birthing new planets that interfere with the current ones. 
