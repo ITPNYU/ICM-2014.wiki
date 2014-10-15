@@ -31,7 +31,7 @@ Using arrays, write a program that creates multiple instances of an object (feel
 * Nikolaj -- 
 * Crystal Brusch -- 
 * Andy Sahlstrom --[voltage meter] (http://www.abstract-assembly.com)
-* Francisco Ramirez --
+* Francisco Ramirez -- [Data Vis Redesign] (http://www.fracoix.com/icm/2014/10/15/6data-visualization-redesign)
 * Brett Stiller -- [color a classic] (http://brettstiller.xyz/?p=315)
 * Ashley Cortez -- 
 * Melissa Felderman -- [fuzzy color] (http://www.feldiblog.com/?p=206)
