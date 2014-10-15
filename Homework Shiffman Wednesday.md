@@ -50,7 +50,7 @@ I got an error saying “Array constants can only be used in initializers.” Wh
 * Brady --
 * Binyao --
 * Sehwan -- [Fireworks] (http://thinkingclay.com/index.php/week6_-fireworks/), [Cell division] (http://thinkingclay.com/index.php/week6_-bouncing-ball-2-pvector/)
-* Marc --
+* Marc -- [It's Snowing Microbes](https://marcabbey.squarespace.com/blog/2014/10/15/its-snowing-microbes)
 * Soni --
 * Rebecca --
 * Martin -- [Starry starry night](http://www.martsromero.com/icm-hw6-starry-starry-night/) - Skyline redux
