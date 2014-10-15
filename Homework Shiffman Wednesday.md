@@ -49,7 +49,7 @@ I got an error saying “Array constants can only be used in initializers.” Wh
 * Nick -- [Rockslide with Particles, Phase 2] (http://www.ndhubbard.com/itp/rockslide-with-particles-phase-2/)
 * Brady --
 * Binyao --
-* Sehwan --
+* Sehwan -- [Fireworks] (http://thinkingclay.com/index.php/week6_-fireworks/), Cell division (http://thinkingclay.com/index.php/week6_-bouncing-ball-2-pvector/)
 * Marc --
 * Soni --
 * Rebecca --
