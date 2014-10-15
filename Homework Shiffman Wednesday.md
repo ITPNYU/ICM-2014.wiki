@@ -39,6 +39,12 @@ if (y>height || y<0) {
 * I'm still a little bit confused as to how I'm using the array in [this code] (https://gist.github.com/rlieberman/ee0f34a3823e0cc60dd1), since I'm not declaring it in the way I saw in the book and the syntax looks a little bit different. Am I using an array here as a variable that stores 6 values? Can we go over some uses for using arrays in this way (as opposed to just using one to create 100 instances of an object)? (Rebecca)
 * I'm still stuck on making multiple classes communicate. I think Rebecca's getting at that too, maybe. ©
 * Can you give us some insight into techniques for building a lot of code? I.e where's a good place to start? I'm currently writing sort of haphazardly and then rearranging things into classes and blocks. I have a feeling this is one of those "if your way works, it works" things. But I'm looking to be a bit more efficient. 
+* I’ve used [an array] (https://gist.github.com/rlieberman/ee0f34a3823e0cc60dd1) to store a list of lines that are either unbroken / broken aka a hexagram. Then I created an array of 6 hexagrams, but they all have the same configuration of lines. I tried to access the configuration variable (which is an array) by doing the following:
+
+  hexagrams[1].configuration = {false, false,true,true,false,false,true};
+
+I got an error saying “Array constants can only be used in initializers.” What is the proper syntax to access the configuration variable? Or is there a better way to do this. (Rebecca)
+
 
 
 ### Add Your Homework
