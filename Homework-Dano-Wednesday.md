@@ -16,7 +16,13 @@ Using arrays, write a program that creates multiple instances of an object (feel
 - Create a system that involves a two dimensional grid.  Use a 2D array to store the data of this system.  This [tutorial](http://processing.org/tutorials/2darray/) will help you get started.
 
 ### PREPARE FOR NEXT WEEK
-* Videos????  They do not exist yet, but they will soon for images and pixels.  Stay tuned.
+* Videos
+  - https://vimeo.com/108976427
+  - https://vimeo.com/108975592
+  - https://vimeo.com/108975593
+  - https://vimeo.com/108975591
+  - https://vimeo.com/108975594
+  - https://vimeo.com/108975860
 * [Here is a cheat sheet for the video/pixels material](https://itp.nyu.edu/classes/icm-dano-spring2014/vision/).
 * The same material can be found in chapters 15 and 16 in Learning Processing.  You can also read this [tutorial on processing.org](http://processing.org/tutorials/pixels/).
 
