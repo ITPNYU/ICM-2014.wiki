@@ -31,6 +31,7 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 ### Questions
 * Your Question
 * Oryan- How do u make an array or arrayList from sensors?
+* Luke - How to use PVector?(what is mag() and heading()?)
 
 ### Add Your Homework
 * Your Name -- [Link Here](http://itp.nyu.edu/~dts204/icm2011/week1/).
