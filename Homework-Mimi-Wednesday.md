@@ -33,6 +33,9 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 * Oryan- How do u make an array or arrayList from sensors?
 * Luke - How to use PVector?(what is mag() and heading()?)
 * In Young - How do I place image without background? How do I use popMatrix?
+* Zhen - How to zoom(scale) all the things at the same time/the canvas?
+* Zhen - How to give a ball a tail, and when the ball turns, the tail turns smoothly/in a good look? -^-
+* Zhen, again - How to change the moving speed of the balls base on the frequency of keypressed/mouseclicked?@^@
 
 ### Add Your Homework
 * Your Name -- [Link Here](http://itp.nyu.edu/~dts204/icm2011/week1/).
