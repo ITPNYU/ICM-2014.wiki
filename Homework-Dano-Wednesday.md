@@ -34,7 +34,7 @@ Using arrays, write a program that creates multiple instances of an object (feel
 * Francisco Ramirez --
 * Brett Stiller -- [color a classic] (http://brettstiller.xyz/?p=315)
 * Ashley Cortez -- 
-* Melissa Felderman -- 
+* Melissa Felderman -- [fuzzy color] (http://www.feldiblog.com/?p=206)
 * Joseph Mango -- 
 * Gabriel Andrade --
 * Ava Huang -- [It’s dating season!] (http://www.imavahuang.com/?p=154#more-154)
