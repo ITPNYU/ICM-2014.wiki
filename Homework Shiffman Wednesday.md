@@ -32,6 +32,7 @@ if (y>height || y<0) {
     }
 * Can we look at how to create our own img from, as you suggested, a block of code in setup()?
 * Can we clarify variable scope as it relates to objects? For example: I have a function that I wrote outside of my object to draw lines in a certain way, and I’m calling it inside of my object. Right now, the variables are separate but there’s one variable I want them to share (lineWeight), which is currently declared and initialized within the object. Is there a way to pass a variable from the object into this function outside of it? (From what we've learned, I don't think there is). Or is there another way to set up my code so that they can “share” this variable? (Rebecca)
+*Still stuck on making multiple classes communicate.©
 
 
 ### Add Your Homework
