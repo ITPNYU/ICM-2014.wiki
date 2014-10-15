@@ -55,7 +55,7 @@ I got an error saying “Array constants can only be used in initializers.” Wh
 * Rebecca --
 * Martin -- [Starry starry night](http://www.martsromero.com/icm-hw6-starry-starry-night/) - Skyline redux
 * Song -- [More SL] (http://www.songhitp.com/?p=132)
-* Tommy --
+* Tommy -- [Rays of light] (http://www.tommypayne.org/?p=282)
 * Xi --[TRACE](http://www.ellenxiliu.com/?p=244)
 * AJ -- [Portrait of a Migraine] (http://ajlevine.com/itp/2014/10/09/59/)
 * Upasana --
