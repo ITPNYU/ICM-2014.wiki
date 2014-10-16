@@ -27,8 +27,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * DO: SUGGESTIONS
    - Animate a static image, like the [grass field](https://www.dropbox.com/sh/z84ve8olrmvuz05/AAAH-uJouVMykPk5dpEbI0zfa?dl=0)
    - Make a mirror by combining 2-3 of examples like [what I showed in class](https://www.dropbox.com/sh/so4gsy8zgsw1lzp/AAAvNeuVASCiF1FV_fLKVr-Na?dl=0)
-   - Make a slideshow of images. Check out this [crossfade effect](https://github.com/shiffman/LearningProcessing/tree/master/chp15_images_pixels/exercise_15_11_crossfade)
-   - Make a "VJ turntable" for video. Check out [Movie Scrub](https://github.com/shiffman/LearningProcessing/tree/master/chp16_video/example_16_05_MovieScrub)
+   - Make a slideshow of images. Check out this [Crossfade Effect].(https://github.com/shiffman/LearningProcessing/tree/master/chp15_images_pixels/exercise_15_11_crossfade)
+   - Make a "VJ turntable" for video. Check out [Movie Scrub].(https://github.com/shiffman/LearningProcessing/tree/master/chp16_video/example_16_05_MovieScrub)
 
 * READ, WATCH, RUN
    - Read topics listed here: [Week 8 Syllabus](https://github.com/ITPNYU/ICM-2014/blob/master/Syllabus-2014-All.md#week-8----data)
