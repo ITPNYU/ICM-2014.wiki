@@ -6,6 +6,27 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch. 
 4. Place a **copy** of your sketch folder in our class' shared dropbox folder. (Look for it in email.)
 
+## Week 7
+* REVIEW:
+   - Take a closer look at the following Video examples and post questions below:
+      - [Brightness Mirror](https://github.com/shiffman/LearningProcessing/tree/master/chp16_video/example_16_08_BrightnessMirror)
+      - [Color Track - from class](https://github.com/shiffman/LearningProcessing/tree/master/chp16_video/example_16_11_ColorTrack)
+      - [Motion Sensor] (https://github.com/shiffman/LearningProcessing/tree/master/chp16_video/example_16_14_MotionSensor)
+      - [Background Remove](https://github.com/shiffman/LearningProcessing/blob/master/chp16_video/example_16_12_BackgroundRemove/example_16_12_BackgroundRemove.pde)
+   - Watch new Shiffman videos on pixels and videos.
+* DO
+   - Create a mirror by combining 2-3 of the examples from pixels, video or openCV like in [this example](https://www.dropbox.com/home/icm2014/week7/Class/LiveFaceDetect_scaled_Masked_3D_Explode)
+   - 
+
+* READ, WATCH, RUN
+   - Read select topics outlined here: [Week 8 Syllabus](https://github.com/ITPNYU/ICM-2014/blob/master/Syllabus-2014-All.md#week-8----data)
+   - Chapters 17-18 of Learning Processing (Although Chapter 18 is out of date)
+   - Run Examples: [Strings] (https://github.com/shiffman/LearningProcessing/tree/master/chp17_strings) | [Data] (https://github.com/shiffman/LearningProcessing/tree/master/chp18_data)
+
+ASK QUESTIONS: Contribute questions below. (Name optional.) 
+
+### Questions
+* Your Question
 ## Week 6
 * DO: SUGGESTIONS
    - Take a class you've created and make lots of them using an array. 
