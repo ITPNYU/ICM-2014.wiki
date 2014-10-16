@@ -32,7 +32,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 * READ, WATCH, RUN
    - Read topics listed here: [Week 8 Syllabus](https://github.com/ITPNYU/ICM-2014/blob/master/Syllabus-2014-All.md#week-8----data)
-   - Chapters 17-18 of Learning Processing (Although Chapter 18 is out of date)
+   - Chapters 17-18 of Learning Processing (Chapter 18 is out of date)
    - Run Examples: [Strings] (https://github.com/shiffman/LearningProcessing/tree/master/chp17_strings) | [Data] (https://github.com/shiffman/LearningProcessing/tree/master/chp18_data)
 
 ASK QUESTIONS: Contribute questions below. (Name optional.) 
