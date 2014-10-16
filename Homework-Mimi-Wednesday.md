@@ -11,7 +11,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Take a closer look at the following Video examples and post questions below:
       - [Brightness Mirror](https://github.com/shiffman/LearningProcessing/tree/master/chp16_video/example_16_08_BrightnessMirror)
       - [Color Track - from class](https://github.com/shiffman/LearningProcessing/tree/master/chp16_video/example_16_11_ColorTrack)
-      - [Motion Sensor] (https://github.com/shiffman/LearningProcessing/tree/master/chp16_video/example_16_14_MotionSensor)
+      - [Motion Pixels] https://github.com/shiffman/LearningProcessing/tree/master/chp16_video/example_16_13_MotionPixels
       - [Background Remove](https://github.com/shiffman/LearningProcessing/blob/master/chp16_video/example_16_12_BackgroundRemove/example_16_12_BackgroundRemove.pde)
    - Watch new Shiffman videos.
       - https://vimeo.com/108976427
