@@ -14,6 +14,9 @@ A big part of learning at ITP is learning from each other. So share your work an
       - [Motion Pixels] (https://github.com/shiffman/LearningProcessing/tree/master/chp16_video/example_16_13_MotionPixels)
       - [Background Remove](https://github.com/shiffman/LearningProcessing/blob/master/chp16_video/example_16_12_BackgroundRemove/example_16_12_BackgroundRemove.pde)
    - [OpenCV Face Detection](https://github.com/shiffman/Face-It/tree/master/OpenCV)
+   - Learn more about the Kinect
+      - [Intro 1](https://www.youtube.com/watch?v=OWzjn656kb4) | [Intro 2](https://www.youtube.com/watch?v=49FUfFkHRnQ)
+      - [Processing Library for Windows](https://github.com/ThomasLengeling/KinectPV2)
    - Watch new Shiffman videos.
       - [Intro](https://vimeo.com/108976427)
       - [Animate](https://vimeo.com/108975592)
