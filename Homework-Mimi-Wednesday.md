@@ -14,6 +14,12 @@ A big part of learning at ITP is learning from each other. So share your work an
       - [Motion Sensor] (https://github.com/shiffman/LearningProcessing/tree/master/chp16_video/example_16_14_MotionSensor)
       - [Background Remove](https://github.com/shiffman/LearningProcessing/blob/master/chp16_video/example_16_12_BackgroundRemove/example_16_12_BackgroundRemove.pde)
    - Watch new Shiffman videos on pixels and videos.
+      - https://vimeo.com/108976427
+      - https://vimeo.com/108975592
+      - https://vimeo.com/108975593
+      - https://vimeo.com/108975591
+      - https://vimeo.com/108975594
+      - https://vimeo.com/108975860
 * DO
    - Create a mirror by combining 2-3 of the examples from pixels, video or openCV like in [this example](https://www.dropbox.com/home/icm2014/week7/Class/LiveFaceDetect_scaled_Masked_3D_Explode)
    - 
