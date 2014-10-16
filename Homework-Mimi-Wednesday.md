@@ -8,7 +8,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## Week 7
 * REVIEW:
-   - Take a closer look at the following Video examples and post questions below:
+   - Take a closer look at these Video examples and post questions below:
       - [Brightness Mirror](https://github.com/shiffman/LearningProcessing/tree/master/chp16_video/example_16_08_BrightnessMirror)
       - [Color Track - from class](https://github.com/shiffman/LearningProcessing/tree/master/chp16_video/example_16_11_ColorTrack)
       - [Motion Pixels] (https://github.com/shiffman/LearningProcessing/tree/master/chp16_video/example_16_13_MotionPixels)
