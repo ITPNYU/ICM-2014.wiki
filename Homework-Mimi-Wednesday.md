@@ -13,6 +13,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       - [Color Track - from class](https://github.com/shiffman/LearningProcessing/tree/master/chp16_video/example_16_11_ColorTrack)
       - [Motion Pixels] (https://github.com/shiffman/LearningProcessing/tree/master/chp16_video/example_16_13_MotionPixels)
       - [Background Remove](https://github.com/shiffman/LearningProcessing/blob/master/chp16_video/example_16_12_BackgroundRemove/example_16_12_BackgroundRemove.pde)
+   - [OpenCV Face Detection](https://github.com/shiffman/Face-It/tree/master/OpenCV)
    - Watch new Shiffman videos.
       - [Intro](https://vimeo.com/108976427)
       - [Animate](https://vimeo.com/108975592)
@@ -22,7 +23,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       - [Pixel Neighbors](https://vimeo.com/108975860)
 * DO: SUGGESTIONS
    - Animate a static image, like the [grass field](https://www.dropbox.com/sh/z84ve8olrmvuz05/AAAH-uJouVMykPk5dpEbI0zfa?dl=0)
-   - Create a mirror by combining 2-3 of the examples like [what I showed in class](https://www.dropbox.com/sh/so4gsy8zgsw1lzp/AAAvNeuVASCiF1FV_fLKVr-Na?dl=0)
+   - Make a mirror by combining 2-3 of the examples like [what I showed in class](https://www.dropbox.com/sh/so4gsy8zgsw1lzp/AAAvNeuVASCiF1FV_fLKVr-Na?dl=0)
    - Make a slideshow of images. Check out this [crossfade effect](https://github.com/shiffman/LearningProcessing/tree/master/chp15_images_pixels/exercise_15_11_crossfade)
    - Make a "VJ turntable" for video. Check out [Movie Scrub](https://github.com/shiffman/LearningProcessing/tree/master/chp16_video/example_16_05_MovieScrub)
 
