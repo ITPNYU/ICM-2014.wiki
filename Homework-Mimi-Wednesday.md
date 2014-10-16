@@ -13,7 +13,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       - [Color Track - from class](https://github.com/shiffman/LearningProcessing/tree/master/chp16_video/example_16_11_ColorTrack)
       - [Motion Sensor] (https://github.com/shiffman/LearningProcessing/tree/master/chp16_video/example_16_14_MotionSensor)
       - [Background Remove](https://github.com/shiffman/LearningProcessing/blob/master/chp16_video/example_16_12_BackgroundRemove/example_16_12_BackgroundRemove.pde)
-   - Watch new Shiffman videos on pixels and videos.
+   - Watch new Shiffman videos.
       - https://vimeo.com/108976427
       - https://vimeo.com/108975592
       - https://vimeo.com/108975593
