@@ -6,6 +6,21 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch. 
 4. Place a **copy** of your sketch folder in our class' shared dropbox folder. (Look for it in email.)
 
+## Week 7
+Develop a project that uses images and pixels.  For this project you should document your work in a blog post in addition to creating the Processing sketch.  You can present in class using your laptop or put your sketch into dropbox.  Here are some ideas:
+    - Create a software mirror by designing an abstract drawing machine which you color according to pixels from live video.
+    - Create a video player and build a Processing sketch that allows you to switch between videos, process pixels of a video, scrub a video, etc.  (If you feeling ambitious you could use something from pcomp to create a physical interface to control the video.)
+    - Use OpenCV face tracking and create a particle system that emanates from a person's mouth or eyes or. . . .?
+
+### Questions
+* your question here
+
+### Add Link Your Homework
+Note that only the names in bold (1/2 of the class) on the wiki will present next week. The second half will present the "data" assignment the following week. You should all complete both assignments, however, and of course you can present both weeks if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.
+
+* ***Cole, Brady, Sehwan, Rebecca, Song, Xi, Melissa***
+* Nick, Binyao, Marc, Soni, Martin, Tommy, AJ, Upasana
+
 ## Week 6
 Using arrays, write a program that creates multiple instances of an object (feel free to use an object you developed previously or create something new).  [Here is an example you can use as a model](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week6-arrays/particle_arrays).  You should probably stop here, but here are some additional (more difficult) possibilities.
 - Experiment with the resizable nature of ArrayLists.  Can you add objects one at a time?  Remove them after a certain amount of time or when they leave the screen?  Can objects from on ArrayList trigger the birth of other objects? [See this example as demonstrated in class](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week6-arrays/particle_arraylist).
