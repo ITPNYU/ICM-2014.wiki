@@ -20,7 +20,7 @@
  
 
 
-## Week 8 data project oct 29 (only half the class presents)
+## Week 8 Data project oct 29 (only half the class presents)
 * "Boram Kim" <bk1560@nyu.edu>, 
 * "Rubin Huang" <hh1390@nyu.edu>,
 * "Justin Peake" <jrp505@nyu.edu>,   
