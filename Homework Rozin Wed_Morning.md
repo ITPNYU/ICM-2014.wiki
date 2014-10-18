@@ -10,6 +10,27 @@
     * Just to make things even more confusing, we are also teaching something at ITP called [p5.js](http://p5js.org/).  If you take Commlab: Network Media, you'll encounter this. p5.js is a JavaScript library that starts with the original goal of Processing, to make coding accessible for artists, designers, educators, and beginners, and reinterprets this for today’s web.  p5.js is a framework you want to use if you want to write your code natively in JS whereas processing.js is something that will translate your code behind the scenes for you.
 
 
+
+
+## Week 7 Pixel project Oct 22 (only half the class presents)
+* "Craig Pickard" <csp364@nyu.edu>,
+* "Isabel Paez" <imp252@nyu.edu>,
+* "Jacob Wasserman" <jrw458@nyu.edu>,
+* "Joao Costa" <jmc1148@nyu.edu>,    
+* "Jordan Backhus" <jb3163@nyu.edu>, 
+* "Kaini Zhou" <kz528@nyu.edu>,   
+* "Renata Kuba" <rk2739@nyu.edu>,  
+
+
+## Week 8 data project oct 29 (only half the class presents)
+* "Ainsley O'Connell" <aeo224@nyu.edu>
+* "Daria Bojko" <drb401@nyu.edu>,  
+* "Jonathan Han" <jh4618@nyu.edu>,   
+* "Maya Tal" <mmt440@nyu.edu>, 
+* "Xi Gao" <xg500@nyu.edu>,   
+* "Xiaolong Mou" <xm425@nyu.edu>,
+* "Yurika Mulase" <ym1233@nyu.edu>  
+
 ## Week 6 pairs
 Create a class that has some functionality (possibly more than one class) document its use (what arguments are needed for constructor, what arguments for every function) swap classes with your pair and write a sketch that uses their classes. I encourage the use of arrays to hold multiple objects.
 * "Craig Pickard" <csp364@nyu.edu>, "Daria Bojko" <drb401@nyu.edu>,
