@@ -14,7 +14,7 @@
 * "Chang Liu" <cl3387@nyu.edu>,   
 * "Hub Uy" <hhu203@nyu.edu>,  
 * "Jessica Wilson" <jw1599@nyu.edu>,  
-* "Karthik Patanjali" <knp275@nyu.edu>,   l
+* "Karthik Patanjali" <knp275@nyu.edu>,   
 * "Koen Holtkamp" <kh2212@nyu.edu>,  
 * "Shaun Axani" <swa242@nyu.edu>, 
  
