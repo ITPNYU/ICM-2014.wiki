@@ -21,7 +21,7 @@ Each week you must do the following:
 
 #### Post Your Homework Here:
    - AV: 
-   - Catherine:
+   - Catherine: https://catherine-rehwinkel.squarespace.com/itp-nyu/
    - Caroline: 
    - David B.:
    - David C.:
