@@ -34,6 +34,7 @@ Each week you must do the following:
 
 #### Post Your Question Here:
    - Your Name (optional) -- your question.
+Catherine - how do i pick out one specific object in an array to change its position? 
 
 ### Week 5
 * READ AND WATCH:
