@@ -24,7 +24,7 @@ Each week you must do the following:
    - Catherine: https://catherine-rehwinkel.squarespace.com/itp-nyu/
    - Caroline: http://www.crispythought.com/icm-wk6-arrayarraylists/
    - David B.:
-   - David C.:
+   - David C.: http://www.davidcihelna.com/3d-array-a/
    - Edson: https://medium.com/@edsonsoares/arrays-for-loops-97120815e406
    - Joanna: http://www.iamjoanna.com/blog/?cat=3
    - Jaclyn: http://www.jaclynwickham.com/?cat=3
