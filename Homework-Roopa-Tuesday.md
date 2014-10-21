@@ -34,9 +34,9 @@ Each week you must do the following:
 
 #### Post Your Question Here:
    - Your Name (optional) -- your question.
-Catherine - how do i pick out one specific object in an array to change its position? 
-Catherine - From Ch 9 Learning Processing - Re arrays "This size must be an integer. It can be a hard-coded number, a variable (of type integer), or an expression that evaluates to an integer (like 2 + 2)." How can the size argument be a variable if the size of an array is fixed and cannot be changed? 
-Edson - When using different images in the same class, how can I randomly distribute the images in different layers of visualization? In my attempt, I'm calling them with different For loops, which make the last one overwrites the previous ones? (maybe I'm not being very clear, I'll explain further in class).
+   - Catherine -- how do i pick out one specific object in an array to change its position? 
+   - Catherine -- From Ch 9 Learning Processing - Re arrays "This size must be an integer. It can be a hard-coded number, a variable (of type integer), or an expression that evaluates to an integer (like 2 + 2)." How can the size argument be a variable if the size of an array is fixed and cannot be changed? 
+   - Edson -- When using different images in the same class, how can I randomly distribute the images in different layers of visualization? In my attempt, I'm calling them with different For loops, which make the last one overwrites the previous ones? (maybe I'm not being very clear, I'll explain further in class).
 
 ### Week 5
 * READ AND WATCH:
