@@ -27,7 +27,7 @@ Each week you must do the following:
    - David C.:
    - Edson: https://medium.com/@edsonsoares/arrays-for-loops-97120815e406
    - Joanna: http://www.iamjoanna.com/blog/?cat=3
-   - Jaclyn: 
+   - Jaclyn: http://www.jaclynwickham.com/?cat=3
    - Michael:
    - Natalia: http://nataliasicmbabysteps.tumblr.com/
    - Supreet: http://www.sm-itp.com/?p=223
