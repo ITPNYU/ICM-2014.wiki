@@ -22,7 +22,7 @@ Each week you must do the following:
 #### Post Your Homework Here:
    - AV: 
    - Catherine: https://catherine-rehwinkel.squarespace.com/itp-nyu/
-   - Caroline: 
+   - Caroline: http://www.crispythought.com/icm-wk6-arrayarraylists/
    - David B.:
    - David C.:
    - Edson: https://medium.com/@edsonsoares/arrays-for-loops-97120815e406
