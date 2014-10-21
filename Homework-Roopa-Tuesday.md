@@ -5,6 +5,32 @@ Each week you must do the following:
 2. Post documentation of your work. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch. 
 3. Place a **copy** of your sketch folder in our class' shared dropbox folder. (I will send a link via email.)
 
+### Week 7
+* READ AND WATCH:
+   - Learning Processing, Chapters 15-16
+   - Data Videos (to be added): Previews next week's content.
+
+* DO:
+   - Develop a project that uses images and pixels. For this project you should document your work in a blog post in addition to creating the Processing sketch. You can present in class using your laptop or put your sketch into dropbox. Here are some ideas:
+     - Create a software mirror by designing an abstract drawing machine which you color according to pixels from live video.
+     - Make a slideshow of images. Check out this [Crossfade Effect](https://github.com/shiffman/LearningProcessing/tree/master/chp15_images_pixels/exercise_15_11_crossfade).
+     - Make a "VJ turntable" for video. Check out [Movie Scrub](https://github.com/shiffman/LearningProcessing/tree/master/chp16_video/example_16_05_MovieScrub).
+     - Use [OpenCV](https://github.com/atduskgreg/opencv-processing) face tracking and create a particle system that emanates from a person's mouth or eyes or. . . .?
+   - Note that only the names in bold (1/2 of the class) on the wiki will present next week. The second half will present the "data" assignment the following week. You should all complete both assignments, however, and of course you can present both weeks if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.
+
+#### Post Your Homework Here:
+   - AV: 
+   - <strong>Catherine:</strong>
+   - <strong>Caroline:</strong>
+   - David B.:
+   - David C.:
+   - <strong>Edson:</strong>
+   - Joanna:
+   - <strong>Jaclyn:</strong>
+   - <strong>Michael:</strong>
+   - Natalia:
+   - Supreet:
+
 ### Week 6
 * READ AND WATCH:
    - Chapters 6 and 9, from [Learning Processing](http://www.learningprocessing.com), Chapter 23 for ArrayLists.
