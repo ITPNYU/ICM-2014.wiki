@@ -18,7 +18,7 @@ Develop a project that uses images and pixels.
    - [word counting](http://vimeo.com/109529518)
    - [Manual HTML Parsing or scraping](http://vimeo.com/109530420)
 * [Here is a cheat sheet for the data material](https://itp.nyu.edu/classes/icm-dano-spring2014/data/).
-* The same material can be found in chapters 15 and 16 in Learning Processing.  You can also read this [tutorial on processing.org](http://processing.org/tutorials/pixels/).
+* The same material can be found in chapters 17,18 and 19 in Learning Processing and see [examples](https://github.com/shiffman/LearningProcessing). 
 
 
 ### Questions
