@@ -6,6 +6,33 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch [here](#hw). 
 4. Place a **copy** of your sketch folder in our class' [Google Drive Folder](https://drive.google.com/a/nyu.edu/?tab=mo#folders/0B8tvs6qSwn3lRlhxZTRsSGpqa0U).
 
+
+## Week 7
+Develop a project that uses images and pixels.  For this project you should document your work in a blog post in addition to creating the Processing sketch.  You can present in class using your laptop or put your sketch into dropbox.  Here are some ideas:
+- Create a software mirror by designing an abstract drawing machine which you color according to pixels from live video.
+- Make a slideshow of images. Check out this [Crossfade Effect](https://github.com/shiffman/LearningProcessing/tree/master/chp15_images_pixels/exercise_15_11_crossfade)
+- Make a "VJ turntable" for video. Check out [Movie Scrub](https://github.com/shiffman/LearningProcessing/tree/master/chp16_video/example_16_05_MovieScrub).
+- Use OpenCV face tracking and create a particle system that emanates from a person's mouth or eyes or. . . .?
+
+### Questions
+* Why oh why?
+
+#### Post Your Homework Here:
+* Magdalena --
+* Nikolaj -- 
+* Crystal Brusch -- 
+* Andy Sahlstrom --
+* Francisco Ramirez -- 
+* Brett Stiller --
+* Ashley Cortez -- 
+* Melissa Felderman -- 
+* Joseph Mango -- 
+* Gabriel Andrade --
+* Ava Huang -- 
+* Greg Housset -- 
+* Jiashan Wu -- 
+* Hugo  -- 
+
 ## Week 6
 Using arrays, write a program that creates multiple instances of an object (feel free to use an object you developed previously or create something new).  [Here is an example you can use as a model](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week6-arrays/particle_arrays).  You should probably stop here, but here are some additional (more difficult) possibilities.
 - Experiment with the resizable nature of ArrayLists.  Can you add objects one at a time?  Remove them after a certain amount of time or when they leave the screen?  Can objects from on ArrayList trigger the birth of other objects? [See this example](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week6-arrays/particle_arraylist).
