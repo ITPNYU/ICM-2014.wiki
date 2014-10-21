@@ -14,12 +14,13 @@ Develop a project that uses the concepts outlined in class.  Here are some ideas
 - If you read through the exercises in [Nature of Code](http://natureofcode.com/book/) there are many more ideas.  I would suggest Chapter 2.
 
 ### Questions
-* your question here
+* Will - Could we go over good ways to make buttons, sliders, dials etc. either with or without external libraries?
 
 ### Add Link Your Homework
 Note that only the names in bold (1/3 of the class) on the wiki will present their assignment in class (everyone should complete an assignment though!) Everyone else will either present the other weeks. You Certainly you can present more if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.
 
 * ***Will, Manxue, Paul, Abishek, Jingwen*** (presenters for simulation week)
+* Will - [Orbiter] (http://www.willjfield.com/?p=238)
 * Seth, Dalit, Minju, Matt R, Pat, Yining, Ruudy (will present the next week, images)
      * Ruudy - [unfinished](http://www.liuruudy.com/icm-week6-assignment-improved-dodge-game-non-finished/)
 * Ross, Maria, Louis, Kat, Marce, Matt G, Sam (will present the data week)
