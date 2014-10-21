@@ -8,11 +8,19 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 
 ## Week 7
-Develop a project that uses images and pixels.  For this project you should document your work in a blog post in addition to creating the Processing sketch.  You can present in class using your laptop or put your sketch into dropbox.  Here are some ideas:
-- Create a software mirror by designing an abstract drawing machine which you color according to pixels from live video.
-- Make a slideshow of images. Check out this [Crossfade Effect](https://github.com/shiffman/LearningProcessing/tree/master/chp15_images_pixels/exercise_15_11_crossfade)
-- Make a "VJ turntable" for video. Check out [Movie Scrub](https://github.com/shiffman/LearningProcessing/tree/master/chp16_video/example_16_05_MovieScrub).
-- Use OpenCV face tracking and create a particle system that emanates from a person's mouth or eyes or. . . .?
+Develop a project that uses images and pixels.  
+
+### PREPARE FOR NEXT WEEK
+* Videos
+  - https://vimeo.com/108976427
+  - https://vimeo.com/108975592
+  - https://vimeo.com/108975593
+  - https://vimeo.com/108975591
+  - https://vimeo.com/108975594
+  - https://vimeo.com/108975860
+* [Here is a cheat sheet for the video/pixels material](https://itp.nyu.edu/classes/icm-dano-spring2014/vision/).
+* The same material can be found in chapters 15 and 16 in Learning Processing.  You can also read this [tutorial on processing.org](http://processing.org/tutorials/pixels/).
+
 
 ### Questions
 * Why oh why?
