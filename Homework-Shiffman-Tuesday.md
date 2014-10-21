@@ -21,7 +21,7 @@ Note that only the names in bold (1/3 of the class) on the wiki will present the
 
 * ***Will, Manxue, Paul, Abishek, Jingwen*** (presenters for simulation week)
 * Seth, Dalit, Minju, Matt R, Pat, Yining, Ruudy (will present the next week, images)
-     *Ruudy - [unfinished]http://www.liuruudy.com/
+     * Ruudy - [unfinished](http://www.liuruudy.com/icm-week6-assignment-improved-dodge-game-non-finished/)
 * Ross, Maria, Louis, Kat, Marce, Matt G, Sam (will present the data week)
 
 ## Week 5
