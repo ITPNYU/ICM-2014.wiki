@@ -12,11 +12,11 @@ Develop a project that uses images and pixels.
 
 ### PREPARE FOR NEXT WEEK
 * Videos
-   - [Strings and Drawing Text](http://vimeo.com/109527872)
+   - [Strings and Drawing Text](http://vimeo.com/109527872)  (Might be review)
    - [the loadStrings() function](http://vimeo.com/109529516)
    - [split()](http://vimeo.com/109529517)
    - [word counting](http://vimeo.com/109529518)
-   - [Manual HTML Parsing or scraping](http://vimeo.com/109530420)
+   - [Manual HTML Parsing or scraping](http://vimeo.com/109530420)  (Not really necessary)
 * [Here is a cheat sheet for the data material](https://itp.nyu.edu/classes/icm-dano-spring2014/data/).
 * The same material can be found in chapters 17,18 and 19 in Learning Processing and see [examples](https://github.com/shiffman/LearningProcessing). 
 
