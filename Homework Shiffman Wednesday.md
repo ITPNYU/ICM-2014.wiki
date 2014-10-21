@@ -14,7 +14,7 @@ Develop a project that uses images and pixels.  For this project you should docu
 - Use OpenCV face tracking and create a particle system that emanates from a person's mouth or eyes or. . . .?
 
 ### Questions
-* your question here
+* Why is % "useful for keeping shapes on a screen"? (As used in the linearImage example.) cole
 
 ### Add Link Your Homework
 Note that only the names in bold (1/2 of the class) on the wiki will present next week. The second half will present the "data" assignment the following week. You should all complete both assignments, however, and of course you can present both weeks if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.
