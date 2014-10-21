@@ -19,7 +19,7 @@ Develop a project that uses the concepts outlined in class.  Here are some ideas
 ### Add Link Your Homework
 Note that only the names in bold (1/3 of the class) on the wiki will present their assignment in class (everyone should complete an assignment though!) Everyone else will either present the other weeks. You Certainly you can present more if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.
 
-* ***[Will: Orbiter](http://www.willjfield.com/?p=238), Manxue, Paul, Abishek, Jingwen*** (presenters for simulation week) 
+* ***[Will: Orbiter](http://www.willjfield.com/?p=238), Manxue, [Paul: unfinished carz](https://www.dropbox.com/home/icm2014-shiffman-tues/week6_homework/Paul%20Hiam), Abishek, Jingwen*** (presenters for simulation week) 
 * Seth, Dalit, Minju, Matt R, Pat, Yining, [Ruudy: unfinished](http://www.liuruudy.com/icm-week6-assignment-improved-dodge-game-non-finished/) (will present the next week, images)
 * Ross, Maria, Louis, Kat, [Marce: The Eye -unfinished](http://www.marcesp.com/icm-homework-not-finished-yet/), Matt G, Sam (will present the data week)
 
