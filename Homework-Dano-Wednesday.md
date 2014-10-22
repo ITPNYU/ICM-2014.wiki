@@ -34,7 +34,7 @@ Develop a project that uses images and pixels.
 * Ashley Cortez -- 
 * Melissa Felderman -- 
 * Joseph Mango -- 
-* Gabriel Andrade --
+* Gabriel Andrade --[patience and you'll see you](http://www.gandradep.com/?p=182)
 * Ava Huang -- [Finding Fireflies] (http://www.imavahuang.com/?p=170)
 * Greg Housset -- [Face Tracking] (http://www.madebygreg.co/face-tracking-using-opencv/) 
 * Jiashan Wu -- 
