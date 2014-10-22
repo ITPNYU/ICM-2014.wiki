@@ -24,6 +24,7 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 
 * ***Cole, Brady, Sehwan, Rebecca, Song, Xi, Melissa***
 * Brady -- [Mirror Webcam] (http://www.yingjiebei.com/?p=142)
+* Song -- [Mutant Powers] (http://www.songhitp.com/?p=233)
 * Nick, Binyao, Marc, Soni, Martin, Tommy, AJ, Upasana
 
 ## Week 6
