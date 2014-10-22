@@ -27,7 +27,7 @@ Develop a project that uses images and pixels.
 #### Post Your Homework Here:
 * Magdalena --
 * Nikolaj -- 
-* Crystal Brusch -- 
+* Crystal Brusch -- [lo-fi] (http://www.playlevelone.com/?p=180)
 * Andy Sahlstrom --
 * Francisco Ramirez -- 
 * Brett Stiller --
