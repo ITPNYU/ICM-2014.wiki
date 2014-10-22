@@ -36,7 +36,7 @@ Develop a project that uses images and pixels.
 * Joseph Mango -- 
 * Gabriel Andrade --
 * Ava Huang -- 
-* Greg Housset -- 
+* Greg Housset -- [Face Tracking] (http://www.madebygreg.co/face-tracking-using-opencv/) 
 * Jiashan Wu -- 
 * Hugo  -- 
 
