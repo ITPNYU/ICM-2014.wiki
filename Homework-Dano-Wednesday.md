@@ -37,7 +37,7 @@ Develop a project that uses images and pixels.
 * Ava Huang -- [Finding Fireflies] (http://www.imavahuang.com/?p=170)
 * Greg Housset -- [Face Tracking] (http://www.madebygreg.co/face-tracking-using-opencv/) 
 * Jiashan Wu -- 
-* Hugo  -- [round pixels] (http://hugoluc.com/?p=94)
+* Hugo  -- [Round pixels] (http://hugoluc.com/?p=94)
 
 ## Week 6
 Using arrays, write a program that creates multiple instances of an object (feel free to use an object you developed previously or create something new).  [Here is an example you can use as a model](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week6-arrays/particle_arrays).  You should probably stop here, but here are some additional (more difficult) possibilities.
