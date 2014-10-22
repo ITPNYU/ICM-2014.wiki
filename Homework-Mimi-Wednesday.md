@@ -43,6 +43,7 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 * Luke -I keep encountering error like bellowed during I doing a static image animation when I load some image into the background or make the animation appear under a certain y value:
 "javax.media.opengl.GLException: Caught NullPointerException: null on thread AWT-EventQueue-0"
 what happened?
+* Oryan - Is there a way to change play with the background (e.g. to erase graphics) when using a video?
 
 ## Week 6
 * DO: SUGGESTIONS
