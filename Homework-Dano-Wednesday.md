@@ -28,7 +28,7 @@ Develop a project that uses images and pixels.
 * Magdalena --
 * Nikolaj -- 
 * Crystal Brusch -- [lo-fi] (http://www.playlevelone.com/?p=180)
-* Andy Sahlstrom --
+* Andy Sahlstrom -- [rainy day] (http://www.abstract-assembly.com/?p=170)
 * Francisco Ramirez -- 
 * Brett Stiller --
 * Ashley Cortez -- 
