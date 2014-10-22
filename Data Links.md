@@ -1,6 +1,7 @@
 ## Data sets to explore
 * [open weather map](http://openweathermap.org/)
 * [NY Times API](http://developer.nytimes.com/docs)
+* [Open Notify](http://open-notify.org/): simple programming interface for some of NASA’s data.
 
 ## Relevant / inspirational work
 - [Eyeo Festival Talks](https://vimeo.com/eyeofestival)
