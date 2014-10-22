@@ -8,6 +8,7 @@
 - [Jer Thorp](http://blog.blprnt.com/)
 - [Flowing Data](http://flowingdata.com/)
 - [style.org](http://style.org/)
+- [A Year of Earthquakes](http://fathom.info/latest/9277) (Fathom Information Design)
 - [Visual Complexity](http://www.visualcomplexity.com/vc/)
 - [Allison Parrish](http://www.decontextualize.com/)
 - [Office of Creative Research](http://o-c-r.org/)
