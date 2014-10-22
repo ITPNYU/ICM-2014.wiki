@@ -24,6 +24,7 @@ Develop a project that uses images and pixels.  For this project you should docu
 Note that only the names in bold (1/2 of the class) on the wiki will present next week. The second half will present the "data" assignment the following week. You should all complete both assignments, however, and of course you can present both weeks if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.
 
 * ***Cole, Brady, Sehwan, Rebecca, Song, Xi, Melissa***
+* Cole -- [Sad "Pixel Sorting"] (http://itp.coleorloff.com/processing-pixels/)
 * Brady -- [Mirror Webcam] (http://www.yingjiebei.com/?p=142)
 * Song -- [Mutant Powers] (http://www.songhitp.com/?p=233)
 * Sehwan -- [Case 1](http://thinkingclay.com/index.php/week7_-image-processing1), [Case 2](http://thinkingclay.com/index.php/week7_-image-processing2)
