@@ -24,7 +24,7 @@ Develop a project that uses images and pixels.
 ### Questions
 * Why oh why?
 #### Post Your Homework Here:
-* Magdalena -- [still teh array] (http://www.magdalenakovarik-itp.com/?p=292)
+* Magdalena -- [still the Array] (http://www.magdalenakovarik-itp.com/?p=292)
 * Nikolaj -- 
 * Crystal Brusch -- [lo-fi] (http://www.playlevelone.com/?p=180)
 * Andy Sahlstrom -- [rainy day] (http://www.abstract-assembly.com/?p=170)
