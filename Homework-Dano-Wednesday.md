@@ -23,7 +23,7 @@ Develop a project that uses images and pixels.
 
 ### Questions
 * Why oh why?
-
+*I try the examples provided, but none of them work for me.  I look up examples online and they work just fine. Why is this?
 #### Post Your Homework Here:
 * Magdalena --
 * Nikolaj -- 
