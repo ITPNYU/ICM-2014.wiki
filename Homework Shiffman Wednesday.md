@@ -17,12 +17,13 @@ Develop a project that uses images and pixels.  For this project you should docu
 * Why is % "useful for keeping shapes on a screen"? (As used in the linearImage example.) cole
 * What's the proper use for `createImage`? And where does it go in the sketch? cole
 * Can we walk through the LinearImage and/or the Pixel Array examples in Processing? There are a few things I don't totally understand in that code, for example the use of modulo (like Cole asked about) and the use of set (). (Rebecca)
-* Tried to mirror the webcam by using "(cam.width - x - 1) + y * cam.width)", but ended with funny effect which only change half of the screen into mirror. What is the correct code for mirroring the cam? (Brady) 
+* Tried to mirror the webcam by using "(cam.width - x - 1) + y * cam.width)", but ended with funny effect which only made half of the screen work. What is the correct code for mirroring the cam? (Brady) 
 
 ### Add Link Your Homework
 Note that only the names in bold (1/2 of the class) on the wiki will present next week. The second half will present the "data" assignment the following week. You should all complete both assignments, however, and of course you can present both weeks if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.
 
 * ***Cole, Brady, Sehwan, Rebecca, Song, Xi, Melissa***
+* Bady -- [Mirror Webcam] (http://www.yingjiebei.com/?p=142)
 * Nick, Binyao, Marc, Soni, Martin, Tommy, AJ, Upasana
 
 ## Week 6
