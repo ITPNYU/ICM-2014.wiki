@@ -40,6 +40,10 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 
 ### Questions
 * Your Question
+* Luke -I keep encountering error like bellowed during I doing a static image animation when I load some image into the background or make the animation appear under a certain y value:
+"javax.media.opengl.GLException: Caught NullPointerException: null on thread AWT-EventQueue-0"
+what happened?
+
 ## Week 6
 * DO: SUGGESTIONS
    - Take a class you've created and make lots of them using an array. 
