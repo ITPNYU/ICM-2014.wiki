@@ -3,6 +3,8 @@
 * [NY Times API](http://developer.nytimes.com/docs)
 * [Open Notify](http://open-notify.org/): simple programming interface for some of NASA’s data.
 * [Wordnik](http://developer.wordnik.com/)
+* [Open Corporates](http://api.opencorporates.com/)
+* [CitiBike](http://www.citibikenyc.com/system-data)
 
 ## Relevant / inspirational work
 - [Eyeo Festival Talks](https://vimeo.com/eyeofestival)
