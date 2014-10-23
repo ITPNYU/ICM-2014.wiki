@@ -14,18 +14,13 @@ A big part of learning at ITP is learning from each other. So share your work an
       - Run Examples: [Strings] (https://github.com/shiffman/LearningProcessing/tree/master/chp17_strings) | [Data] (https://github.com/shiffman/LearningProcessing/tree/master/chp18_data)
 * DO: SUGGESTIONS
    - Develop a project that uses an external data source.
-   - Play with parsing and displaying Strings, like in [RhymesWith](https://www.dropbox.com/sh/2i0n20k9z2yrmxt/AABFIaMrjwQnq5TVSD0E3lXMa?dl=0)
-   - Extract hard-coded numbers from an old sketch and bring them in with a "data file." Refactor your code accordingly. See [Teresa's constellations positioned using a JSON data file.](https://www.dropbox.com/sh/1j831l8h0ko3asr/AABE1ucJm9gWHGkrU2YROAfDa?dl=0)
-   - Create a game that saves a high score list to a text file. Check out [saveStrings()](https://www.processing.org/reference/saveStrings_.html)
-   - Track personal data over the course of a few days (exercise, sleep, computer use, eating, etc.). Enter the data into a CSV file, use the [Table class](https://www.dropbox.com/sh/3cas2f13o7w53sh/AADFWIP8Fde42afbpt5UXhO9a?dl=0) and visualize it.
+   - Play with parsing and displaying Strings, like in [RhymesWith](https://www.dropbox.com/sh/2i0n20k9z2yrmxt/AABFIaMrjwQnq5TVSD0E3lXMa?dl=0).
+   - Extract hard-coded numbers from an old sketch and bring them in with a "data file." Refactor your code accordingly. See [Teresa's constellations positioned using a JSON data file.].(https://www.dropbox.com/sh/1j831l8h0ko3asr/AABE1ucJm9gWHGkrU2YROAfDa?dl=0)
+   - Create a game that saves a high score list to a text file. Check out [saveStrings()](https://www.processing.org/reference/saveStrings_.html).
+   - Track personal data over the course of a few days (exercise, sleep, computer use, eating, etc.). Enter the data into a CSV file, use the [Table class](https://www.dropbox.com/sh/3cas2f13o7w53sh/AADFWIP8Fde42afbpt5UXhO9a?dl=0) and visualize!
    - Count word frequencies in two different text sources (i.e. two different authors, two different newspapers, two different political speeches) and visualize the [concordances](https://www.dropbox.com/sh/fd3ns8suaocmj2x/AACQKaSdUDhLqsZtyq7zGE1ma?dl=0).
-   - [Visualize weather data](http://openweathermap.org/api)
-   - [Visualize NYT article data](https://www.dropbox.com/sh/d7yqjkikhqc1v00/AABISmKTTZhqRV2jD56QfkfJa?dl=0)
-
-* READ, WATCH, RUN
-   - Read topics listed here: [Week 8 Syllabus](https://github.com/ITPNYU/ICM-2014/blob/master/Syllabus-2014-All.md#week-8----data)
-   - Chapters 17-18 of Learning Processing (Chapter 18 is out of date)
-   - Run Examples: [Strings] (https://github.com/shiffman/LearningProcessing/tree/master/chp17_strings) | [Data] (https://github.com/shiffman/LearningProcessing/tree/master/chp18_data)
+   - [Visualize weather data](http://openweathermap.org/api).
+   - [Visualize NYT article data](https://www.dropbox.com/sh/d7yqjkikhqc1v00/AABISmKTTZhqRV2jD56QfkfJa?dl=0).
 
 ASK QUESTIONS: Contribute questions below. (Name optional.) 
    * Your Question Here
