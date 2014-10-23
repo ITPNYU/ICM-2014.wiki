@@ -5,6 +5,7 @@
 * [Wordnik](http://developer.wordnik.com/)
 * [Open Corporates](http://api.opencorporates.com/)
 * [CitiBike](http://www.citibikenyc.com/system-data)
+* [MapBox](https://www.mapbox.com/developers/api/static/) - mapbox will give you static PNGs which are easy to load into Processing.
 
 ## Relevant / inspirational work
 - [Eyeo Festival Talks](https://vimeo.com/eyeofestival)
