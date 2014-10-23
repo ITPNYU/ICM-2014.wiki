@@ -15,7 +15,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * DO: SUGGESTIONS
    - Develop a project that uses an external data source.
    - Play with parsing and displaying Strings, like in [RhymesWith](https://www.dropbox.com/sh/2i0n20k9z2yrmxt/AABFIaMrjwQnq5TVSD0E3lXMa?dl=0).
-   - Extract hard-coded numbers from an old sketch and bring them in with a "data file." Refactor your code accordingly. See [constellations positioned using a JSON data file.](https://www.dropbox.com/sh/icd1kydsq7vb91z/AAAFmAz7CVkxzb0K_3OmY_4wa?dl=0). What about using real data from [Google Sky](http://googlemapsapi.blogspot.com/2007/12/maps-from-another-world.html)?
+   - Extract hard-coded numbers from an old sketch and bring them in with a "data file." Refactor your code accordingly. See [constellations positioned using a JSON data file.](https://www.dropbox.com/sh/icd1kydsq7vb91z/AAAFmAz7CVkxzb0K_3OmY_4wa?dl=0).
    - Create a game that saves a high score list to a text file. Check out [saveStrings()](https://www.processing.org/reference/saveStrings_.html).
    - Track personal data over the course of a few days (exercise, sleep, computer use, eating, etc.). Enter the data into a CSV file, use the [Table class](https://www.dropbox.com/sh/3cas2f13o7w53sh/AADFWIP8Fde42afbpt5UXhO9a?dl=0) and visualize!
    - Count word frequencies in two different text sources (i.e. two different authors, two different newspapers, two different political speeches) and visualize the [concordances](https://www.dropbox.com/sh/fd3ns8suaocmj2x/AACQKaSdUDhLqsZtyq7zGE1ma?dl=0).
