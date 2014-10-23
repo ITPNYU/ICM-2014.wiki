@@ -8,7 +8,15 @@ Each week you must do the following:
 ### Week 7
 * READ AND WATCH:
    - Learning Processing, Chapters 15-16
-   - Data Videos (to be added): Previews next week's content.
+   - Data Videos: Previews next week's content.
+     - [Strings and Drawing Text](https://vimeo.com/109527872)
+     - [The loadStrings() Function](https://vimeo.com/109529516)
+     - [split() and join()](https://vimeo.com/109631915)
+     - [Word Counting](https://vimeo.com/109529518)
+     - [Tabular Data](https://vimeo.com/109833981)
+     - Manual Parsing
+     - XML and JSON
+     - Threads
 
 * DO:
    - Develop a project that uses images and pixels. For this project you should document your work in a blog post in addition to creating the Processing sketch. You can present in class using your laptop or put your sketch into dropbox. Here are some ideas:
