@@ -19,9 +19,9 @@ Develop a project that uses images and pixels.  For this project you should docu
 ### Add Link Your Homework
 Note that only the names in bold on the wiki will present next week. The rest of you half will present the "data" assignment the following week. You should all complete both assignments, however, and of course you can present more if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.
 
-* ***Seth, Dalit, Minju, Matt R, Pat, Yining, Ruudy, Paul*** (presenters!)
+* ***Seth, Dalit, Minju, Matt R, Yining, Ruudy, Paul*** (presenters!)
+* Ross, Maria, Louis, Kat, Pat, Marce, Matt G, Sam
 * Will, Manxue, Abishek, Jingwen
-* Ross, Maria, Louis, Kat, Marce, Matt G, Sam
 
 ## Week 6
 Develop a project that uses the concepts outlined in class.  Here are some ideas.
