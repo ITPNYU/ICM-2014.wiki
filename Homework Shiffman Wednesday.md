@@ -14,7 +14,7 @@ Develop a project that uses an external data source.  For this project you shoul
 - [Visualize weather data](http://openweathermap.org/)
 
 ### Questions
-* Your questions here
+* When using the splitTokens() function to clean the data. What does "\b" "\t" "\n" "\f" "\n" "\" "\\" each represents for? (Brady)
 
 ### Add Link Your Homework
 * ***Nick, Binyao, Marc, Soni, Martin, Tommy, AJ, Upasana*** (presenters!)
