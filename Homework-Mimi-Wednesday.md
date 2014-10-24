@@ -27,6 +27,7 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 
 ### Questions
 * Your Question
+
 ## Week 7
 * REVIEW:
    - Take a closer look at these Video examples and post questions below:
