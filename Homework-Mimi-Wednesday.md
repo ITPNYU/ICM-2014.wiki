@@ -24,6 +24,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ASK QUESTIONS: Contribute questions below. (Name optional.) 
    * Your Question Here
+* Teresa - What is the difference between having two variables pointing to the same image file, and duplicating an image to edit the pixels? Does creating separate variables for the same image allow you to change it in different ways? Does that become two instances of the same object?
 
 ### Questions
 * Your Question
@@ -66,6 +67,7 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 "javax.media.opengl.GLException: Caught NullPointerException: null on thread AWT-EventQueue-0"
 what happened?
 * Oryan - Is there a way to change play with the background (e.g. to erase graphics) when using a video?
+* Teresa - What is the difference between having two variables pointing to the same image file, and duplicating an image to edit the pixels? Does creating separate variables for the same image allow you to change it in different ways? Does that become two instances of the same object?
 
 ## Week 6
 * DO: SUGGESTIONS
