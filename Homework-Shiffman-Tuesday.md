@@ -6,6 +6,23 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch. 
 4. Place a **copy** of your sketch folder in our class' shared dropbox folder. (Look for it in email.)
 
+## Week 7
+Develop a project that uses images and pixels.  For this project you should document your work in a blog post in addition to creating the Processing sketch.  You can present in class using your laptop or put your sketch into dropbox.  Here are some ideas:
+- Create a software mirror by designing an abstract drawing machine which you color according to pixels from live video.
+- Make a slideshow of images. Check out this [Crossfade Effect](https://github.com/shiffman/LearningProcessing/tree/master/chp15_images_pixels/exercise_15_11_crossfade)
+- Make a "VJ turntable" for video. Check out [Movie Scrub](https://github.com/shiffman/LearningProcessing/tree/master/chp16_video/example_16_05_MovieScrub).
+- Use OpenCV face tracking and create a particle system that emanates from a person's mouth or eyes or. . . .?
+
+### Questions
+* your question here
+
+### Add Link Your Homework
+Note that only the names in bold on the wiki will present next week. The rest of you half will present the "data" assignment the following week. You should all complete both assignments, however, and of course you can present more if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.
+
+* ***Seth, Dalit, Minju, Matt R, Pat, Yining, Ruudy, Paul*** (presenters!)
+* Will, Manxue, Abishek, Jingwen
+* Ross, Maria, Louis, Kat, Marce, Matt G, Sam
+
 ## Week 6
 Develop a project that uses the concepts outlined in class.  Here are some ideas.
 - Take a Processing sketch you made earlier this semester that involves motion and re-write the sketch using PVector.
