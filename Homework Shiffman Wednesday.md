@@ -45,7 +45,8 @@ Note that only the names in bold (1/2 of the class) on the wiki will present nex
 * Xi--[Happy face](http://www.ellenxiliu.com/?p=265)
 * Song -- [Mutant Powers] (http://www.songhitp.com/?p=233)
 * Sehwan -- [Case 1](http://thinkingclay.com/index.php/week7_-image-processing1), [Case 2](http://thinkingclay.com/index.php/week7_-image-processing2)
-* Nick, Binyao, Marc, Soni, Martin, Tommy, AJ, Upasana
+* Nick - [History/Contemporary] (http://www.ndhubbard.com/itp/pimage-pixels-image-processing/)
+* Binyao, Marc, Soni, Martin, Tommy, AJ, Upasana
 
 ## Week 6
 Using arrays, write a program that creates multiple instances of an object (feel free to use an object you developed previously or create something new).  [Here is an example you can use as a model](https://github.com/ITPNYU/ICM-2014/tree/master/exercises-inclass/week6-arrays/particle_arrays).  You should probably stop here, but here are some additional (more difficult) possibilities.
