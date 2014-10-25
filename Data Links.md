@@ -1,11 +1,72 @@
 ## Data sets to explore
-* [open weather map](http://openweathermap.org/)
 * [NY Times API](http://developer.nytimes.com/docs)
 * [Open Notify](http://open-notify.org/): simple programming interface for some of NASA’s data.
 * [Wordnik](http://developer.wordnik.com/)
 * [Open Corporates](http://api.opencorporates.com/)
 * [CitiBike](http://www.citibikenyc.com/system-data)
 * [MapBox](https://www.mapbox.com/developers/api/static/) - mapbox will give you static PNGs which are easy to load into Processing.
+* [Encyclopedia of Life](http://eol.org/api)
+* Art & Design
+  * [Artsy](https://developers.artsy.net/)
+  * [Behance](https://www.behance.net/dev)
+  * [Cooper-Hewitt Museum](https://collection.cooperhewitt.org/api/)
+  * [Metropolitan Museum of Art](http://scrapi.org/)
+* Commerce
+  * [Etsy](https://www.etsy.com/developers/documentation)
+  * [Fixer Exchange Rates](http://fixer.io/)
+  * [Gifts](http://developer.gifts.com/)
+* Communities
+  * [Facebook](https://developers.facebook.com/docs/javascript) 
+  * [Reddit](http://www.reddit.com/dev/api) 
+* Education & Code
+  * [Github](https://developer.github.com/v3/#json-p-callbacks)
+  * [Numbers](http://numbersapi.com/#42)
+  * [OpenLibrary](https://openlibrary.org/developers/api)
+  * [Encyclopedia of Life](http://eol.org/api)
+* Environment
+  * [Into the Okavango](http://intotheokavango.org/api)
+* Governemnt & Politics
+  * [Dronestream](http://dronestre.am/)
+  * [HealthCare.gov](https://www.healthcare.gov/developers/)
+  * [OpenSpending](http://community.openspending.org/help/api/)
+  * [Sunlight Foundation](http://sunlightfoundation.com/api/)
+  * [Data.gov](https://www.data.gov/developers/apis)
+  * [USA.gov](http://www.usa.gov/About/developer-resources/developers.shtml#APIs)
+* Images
+  * [Flickr](https://www.flickr.com/services/api/)
+  * [Google Images](https://developers.google.com/custom-search/json-api/v1/overview)
+  * [Instagram](http://instagram.com/developer/)
+  * [Marvel Comics](http://developer.marvel.com/)
+* Location
+  * [Foursquare](https://developer.foursquare.com/)
+  * [Google Maps](https://developers.google.com/maps/documentation/javascript/tutorial)
+* Live Events
+  * [Bandsintown](https://www.bandsintown.com/api/overview)
+  * [SeatGeek](http://platform.seatgeek.com/)
+* Music & Sounds
+  * [FreeSound](https://www.freesound.org/help/developers/)
+  * [LastFM](http://www.last.fm/api)
+  * [SoundCloud](http://developers.soundcloud.com/docs)
+  * [Spotify](https://developer.spotify.com/)
+  * [NPR](http://dev.npr.org/)
+* News
+  * [The Guardian](http://www.theguardian.com/open-platform)
+  * [The New York Times](http://developer.nytimes.com/page)
+  * [USA Today](http://developer.usatoday.com/)
+* Outer Space
+  * [NASA](http://data.nasa.gov/api-info/)
+  * [People In Space](http://open-notify.org/Open-Notify-API/People-In-Space/)
+* Search
+  * [Duck Duck Go](https://api.duckduckgo.com/api) 
+* Transportation
+  * [NYC - MTA](http://web.mta.info/developers/)
+* Video
+  * [The Movie Database](http://docs.themoviedb.apiary.io/)
+  * [Open IMDB](http://www.omdbapi.com/)
+  * [Youtube Data](https://developers.google.com/youtube/v3/)
+* Weather
+  * [OpenWeatherMap](http://openweathermap.org/api)
+
 
 ## Relevant / inspirational work
 - [Eyeo Festival Talks](https://vimeo.com/eyeofestival)
