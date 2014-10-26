@@ -21,7 +21,7 @@ Note that only the names in bold on the wiki will present next week. The rest of
 
 * ***Seth, Dalit, Minju, Matt R, Yining, Ruudy, Paul*** (presenters!)
 * Ross, Maria, Louis, Kat, Pat, Marce, Matt G, Sam
-* Will, Manxue, Abishek, Jingwen
+* [Will - Video Mirror (From week 5. Currently working on final.)] (http://www.willjfield.com/?p=219), Manxue, Abishek, Jingwen
 
 ## Week 6
 Develop a project that uses the concepts outlined in class.  Here are some ideas.
