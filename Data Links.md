@@ -1,4 +1,5 @@
 ## Data sets to explore
+(Thank you to [Craig Protzel's Mashups](https://github.com/craigprotzel/Mashups))
 * [NY Times API](http://developer.nytimes.com/docs)
 * [Open Notify](http://open-notify.org/): simple programming interface for some of NASA’s data.
 * [Wordnik](http://developer.wordnik.com/)
