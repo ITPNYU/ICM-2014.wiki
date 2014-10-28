@@ -22,7 +22,7 @@ Note that only the names in bold on the wiki will present next week. The rest of
 
 * ***Seth, Dalit, [Minju - Art Wall](http://mjviviana.com/icm/324), [Matt R - Alpha Feedback Hack & Face Scrambler] (http://www.itp-mromein.com/?p=146), Yining, [Ruudy - Color Customizer Improved](http://www.liuruudy.com/icm-week7-assignment-color-customizer-tool-improved/), Paul*** (presenters!)
 * [Ross](https://www.dropbox.com/sh/dmkshnjtbw1o3yl/AABnC0x_U7Lj90LY_i39__Mia?dl=0), Maria, Louis, Kat, Pat, [Marce - Hats](http://www.marcesp.com/icm-homework-hats-opencv-face-tracking/) , Matt G, Sam
-* [Will - Video Mirror (From week 5. Currently working on final.)] (http://www.willjfield.com/?p=219), ［Manxue］（http://www.manxuew.com/?p=237）, Abishek, Jingwen
+* [Will - Video Mirror (From week 5. Currently working on final.)] (http://www.willjfield.com/?p=219),[Manxue - Ink painting](http://www.manxuew.com/?p=237), Abishek, Jingwen
 
 ## Week 6
 Develop a project that uses the concepts outlined in class.  Here are some ideas.
