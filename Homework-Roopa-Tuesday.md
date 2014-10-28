@@ -38,6 +38,7 @@ Each week you must do the following:
    - <strong>Michael:</strong>
    - Natalia:
    - Supreet: http://www.sm-itp.com/?p=344
+   -Jaclyn: http://www.jaclynwickham.com/?p=384
 
 ### Week 6
 * READ AND WATCH:
