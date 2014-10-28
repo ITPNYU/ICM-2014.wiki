@@ -32,7 +32,7 @@ Each week you must do the following:
    - <strong>Caroline:</strong>
    - David B.:
    - David C.: http://www.davidcihelna.com/kinnecting/
-   - <strong>Edson:</strong>
+   - <strong>Edson:</strong> http://hiedson.com/#icm
    - Joanna: http://www.iamjoanna.com/blog/
    - <strong>Jaclyn:</strong>
    - <strong>Michael:</strong>
