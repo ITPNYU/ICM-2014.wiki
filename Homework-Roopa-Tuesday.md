@@ -7,7 +7,7 @@ Each week you must do the following:
 
 ### Week 8
 * READ:
-   - Chapters 18 and 19 in Learning Processing.
+   - Chapters 18 and 19 in Learning Processing (use the PDF, not the hard copy book, as there are tons of changes to the data objects in Processing 2 and 3).
 
 * DO:
    - Develop a project that uses an external data source. For this project you should document your work in a blog post (and link below) in addition to creating the Processing sketch. You can present in class using your laptop or put your sketch into dropbox. Here are some ideas:
