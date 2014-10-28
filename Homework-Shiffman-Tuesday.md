@@ -20,7 +20,7 @@ Develop a project that uses images and pixels.  For this project you should docu
 ### Add Link Your Homework
 Note that only the names in bold on the wiki will present next week. The rest of you half will present the "data" assignment the following week. You should all complete both assignments, however, and of course you can present more if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.
 
-* ***Seth, Dalit, Minju, [Matt R - Alpha Feedback Hack & Face Scrambler] (http://www.itp-mromein.com/?p=146), Yining, [Ruudy - Color Customizer Improved](http://www.liuruudy.com/icm-week7-assignment-color-customizer-tool-improved/), Paul*** (presenters!)
+* ***Seth, Dalit, [Minju - Art Wall(http://mjviviana.com/icm/324)], [Matt R - Alpha Feedback Hack & Face Scrambler] (http://www.itp-mromein.com/?p=146), Yining, [Ruudy - Color Customizer Improved](http://www.liuruudy.com/icm-week7-assignment-color-customizer-tool-improved/), Paul*** (presenters!)
 * [Ross](https://www.dropbox.com/sh/dmkshnjtbw1o3yl/AABnC0x_U7Lj90LY_i39__Mia?dl=0), Maria, Louis, Kat, Pat, Marce, Matt G, Sam
 * [Will - Video Mirror (From week 5. Currently working on final.)] (http://www.willjfield.com/?p=219), Manxue, Abishek, Jingwen
 
