@@ -15,6 +15,9 @@ Develop a project that uses an external data source.  For this project you shoul
 
 ### Questions
 * When using the splitTokens() function to clean the data. What does "\b" "\t" "\n" "\f" "\n" "\\" each represents for? (Brady)
+* What's protocol for using images in a database? (cole)
+* Can you go over accessing all rows in a data base then using that info to create multiple objects? I understand there's a `for()` loop involved, but I've got a mental block on how it works when you want to pull from specific rows instead of all of them by invoking `i++`. (cole)
+* Why can't you initialize a `Table` before `setup()`? 
 
 ### Add Link Your Homework
 * ***Nick, Binyao, Marc, Soni, Martin, Tommy, AJ, Upasana*** (presenters!)
