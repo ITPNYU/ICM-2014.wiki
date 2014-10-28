@@ -5,6 +5,31 @@ Each week you must do the following:
 2. Post documentation of your work. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch. 
 3. Place a **copy** of your sketch folder in our class' shared dropbox folder. (I will send a link via email.)
 
+### Week 8
+* READ:
+   - Chapters 18 and 19 in Learning Processing.
+
+* DO:
+   - Develop a project that uses an external data source. For this project you should document your work in a blog post (and link below) in addition to creating the Processing sketch. You can present in class using your laptop or put your sketch into dropbox. Here are some ideas:
+     - Create a game that saves a high score list to a text file.
+     - Track personal data over the course of a few days (exercise, sleep, computer use, eating, etc.). Enter the data into a CSV file and visualize.
+     - Count word frequencies in two different text sources (i.e. two different authors, two different newspapers, two different political speeches) and visualize the concordance.
+     - [Visualize weather data](http://openweathermap.org/)
+   - The people in <strong>bold</strong> will present their work next week.
+   - [Email me](mailto:roopa.vasudevan@nyu.edu) <strong>by Sunday night</strong> with a topic not yet covered in class that you'd like to explore next week. Examples: 3D, sound, PVector, p5.js, etc.
+
+#### Post Homework Here:
+   - <strong>AV</strong>:
+   - Catherine:
+   - Caroline:
+   - <strong>David C.</strong>:
+   - Edson:
+   - <strong>Joanna</strong>:
+   - Jaclyn:
+   - Michael:
+   - <strong>Natalia</strong>:
+   - <strong>Supreet</strong>:
+
 ### Week 7
 * READ AND WATCH:
    - Learning Processing, Chapters 15-16
