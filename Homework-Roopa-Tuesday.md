@@ -31,7 +31,7 @@ Each week you must do the following:
    - <strong>Catherine:</strong>
    - <strong>Caroline:</strong>
    - David B.:
-   - David C.:
+   - David C.: http://www.davidcihelna.com/kinnecting/
    - <strong>Edson:</strong>
    - Joanna: http://www.iamjoanna.com/blog/
    - <strong>Jaclyn:</strong>
