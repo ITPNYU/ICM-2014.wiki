@@ -34,7 +34,7 @@ Each week you must do the following:
    - David C.: http://www.davidcihelna.com/kinnecting/
    - <strong>Edson:</strong> http://hiedson.com/#icm
    - Joanna: http://www.iamjoanna.com/blog/
-   - <strong>Jaclyn:</strong>
+   - <strong>Jaclyn:http://www.jaclynwickham.com/?p=384
    - <strong>Michael:</strong>
    - Natalia:
    - Supreet: http://www.sm-itp.com/?p=344
