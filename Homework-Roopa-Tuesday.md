@@ -36,7 +36,7 @@ Each week you must do the following:
    - Joanna: http://www.iamjoanna.com/blog/
    - <strong>Jaclyn:http://www.jaclynwickham.com/?p=384
    - <strong>Michael:</strong>
-   - Natalia:
+   - Natalia: http://nataliasicmbabysteps.tumblr.com/
    - Supreet: http://www.sm-itp.com/?p=344
    -Jaclyn: http://www.jaclynwickham.com/?p=384
 
