@@ -6,6 +6,32 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch [here](#hw). 
 4. Place a **copy** of your sketch folder in our class' [Google Drive Folder](https://drive.google.com/a/nyu.edu/?tab=mo#folders/0B8tvs6qSwn3lRlhxZTRsSGpqa0U).
 
+## Week 8
+Develop a project that uses an external data source.  For this project you should document your work in a blog post (and link below) in addition to creating the Processing sketch. You can present in class using your laptop or put your sketch into dropbox.  Here are some ideas:
+- Create a game that saves a high score list to a text file.
+- Track personal data over the course of a few days (exercise, sleep, computer use, eating, etc.).  Enter the data into a CSV file and visualize.
+- Count word frequencies in two different text sources (i.e. two different authors, two different newspapers, two different political speeches) and visualize the results.
+- [Visualize weather data](http://openweathermap.org/)
+
+### Questions
+*What does a computer call its father?
+
+#### Post Your Homework Here:
+* Magdalena -- 
+* Nikolaj -- 
+* Crystal Brusch --
+* Andy Sahlstrom -- 
+* Francisco Ramirez -- 
+* Brett Stiller --
+* Ashley Cortez -- 
+* Melissa Felderman -- 
+* Joseph Mango -- 
+* Gabriel Andrade --
+* Ava Huang -- 
+* Greg Housset -- 
+* Jiashan Wu -- 
+* Hugo  --
+
 
 ## Week 7
 Develop a project that uses images and pixels.  
