@@ -52,7 +52,7 @@ Each week you must do the following:
    - Note that only the names in bold (1/2 of the class) on the wiki will present next week. The second half will present the "data" assignment the following week. You should all complete both assignments, however, and of course you can present both weeks if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.
 
 #### Post Your Homework Here:
-   - AV: 
+   - AV: [AV's Blog](http://kimsehyun.kr/2012/itp/pixel-manipulating/)
    - <strong>Catherine:</strong> https://catherine-rehwinkel.squarespace.com/itp-nyu/2014/10/28/pixelstix
    - <strong>Caroline:</strong>
    - David B.:
@@ -80,7 +80,7 @@ Each week you must do the following:
   - Post a question about this week's assignment or content below.
 
 #### Post Your Homework Here:
-   - AV: 
+   - AV: [AV's Blog](http://kimsehyun.kr/2012/itp/running-arcade-game/)
    - Catherine: https://catherine-rehwinkel.squarespace.com/itp-nyu/
    - Caroline: http://www.crispythought.com/icm-wk6-arrayarraylists/
    - David B.:
