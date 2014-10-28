@@ -28,7 +28,7 @@ Each week you must do the following:
 
 #### Post Your Homework Here:
    - AV: 
-   - <strong>Catherine:</strong>
+   - <strong>Catherine:</strong> https://catherine-rehwinkel.squarespace.com/itp-nyu/2014/10/28/pixelstix
    - <strong>Caroline:</strong>
    - David B.:
    - David C.: http://www.davidcihelna.com/kinnecting/
