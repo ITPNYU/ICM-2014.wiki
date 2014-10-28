@@ -33,7 +33,7 @@ Each week you must do the following:
    - David B.:
    - David C.:
    - <strong>Edson:</strong>
-   - Joanna:
+   - Joanna: http://www.iamjoanna.com/blog/
    - <strong>Jaclyn:</strong>
    - <strong>Michael:</strong>
    - Natalia:
