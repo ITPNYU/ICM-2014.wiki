@@ -21,7 +21,8 @@ Develop a project that uses an external data source.  For this project you shoul
 * How can I get my program to automatically parse the text and pull in images that match? Right now I've ghetto-rigged it to pull in images from pre-matched strings. (cole)
 * When using data from a CSV file, do you have suggestions for working with something that has multiple tabs or worksheets? Something like this [file] (https://www.dropbox.com/s/e42xzfk5l6vo1rt/Cables%20analysis.xlsx?dl=0), for example. (Rebecca)
 * Can we go over how to convert strings to ints or floats from a table? When I loaded in my CSV file, Processing would only load in certain numerical data as a string. I got a bunch of great suggestions over the ICM list but am still having trouble implementing them. (Rebecca)
-* How can I load text data from several files and make it all together at once? What I want to do is to read 100 articles and count word. And how can I sort top 10 out from the lists I counted ? (Sehwan)
+* How can I load text data from several files and make it all together at once? What I want to do is to read 100 articles and count word. And how can I sort top 10 out from the lists I counted ? (Sehwan)
+* How can I get rid of the article(a, an, the) and conjunctions (and, but, etc) when I use 'splitToken'? Or, is there any other function to do that? (Sehwan)
 * How do you go about plotting data on a map? I know you've got to have latitude and longitude to plot, but do you need to work with another map API? or is there a library in Processing for this? Not sure where to start as far as geo data goes. (Rebecca)
 * Can we go through an example of using array functions? I'm sure I could have written my program in a much more efficient and less confusing way, but I'm struggling wrapping my head around them. (Song)
 
