@@ -25,6 +25,7 @@ Develop a project that uses an external data source.  For this project you shoul
 * How can I get rid of the article(a, an, the) and conjunctions (and, but, etc) when I use 'splitToken'? Or, is there any other function to do that? (Sehwan)
 * How do you go about plotting data on a map? I know you've got to have latitude and longitude to plot, but do you need to work with another map API? or is there a library in Processing for this? Not sure where to start as far as geo data goes. (Rebecca)
 * Can we go through an example of using array functions? I'm sure I could have written my program in a much more efficient and less confusing way, but I'm struggling wrapping my head around them. (Song)
+* Probably a REALLY silly question but: how do you download a file from github? I'm trying to download a CSV from [here] (https://github.com/abrookins/go_iching) but it will only download as an HTML file. (Rebecca)
 
 ### Add Link Your Homework
 * ***Nick, Binyao, Marc, Soni, Martin, Tommy, AJ, Upasana*** (presenters!)
