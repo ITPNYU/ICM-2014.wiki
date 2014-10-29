@@ -14,9 +14,9 @@ Develop a project that uses an external data source.  For this project you shoul
 - [Visualize weather data](http://openweathermap.org/)
 
 ### Questions
-*What does a computer call its father?
-*Jia -- If many values in one column (4) of a table are the same, but their corresponding values in another column (5) are different. What is the best way to count the numbers of the same values in (4), visualize the same values in (4) only once, and still be able to visualize all values in (5)? 
-*Melissa -- How can you load many .txt files, join the lines and split the tokens, while still keeping each files string separate?  
+* What does a computer call its father?
+* Jia -- If many values in one column (4) of a table are the same, but their corresponding values in another column (5) are different. What is the best way to count the numbers of the same values in (4), visualize the same values in (4) only once, and still be able to visualize all values in (5)? 
+* Melissa -- How can you load many .txt files, join the lines and split the tokens, while still keeping each files string separate?  
 
 #### Post Your Homework Here:
 * Magdalena -- 
