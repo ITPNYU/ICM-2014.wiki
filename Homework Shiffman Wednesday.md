@@ -23,6 +23,7 @@ Develop a project that uses an external data source.  For this project you shoul
 * Can we go over how to convert strings to ints or floats from a table? When I loaded in my CSV file, Processing would only load in certain numerical data as a string. I got a bunch of great suggestions over the ICM list but am still having trouble implementing them. (Rebecca)
 * How can I load text data from several files and make it all together at once? What I want to do is to read 100 articles and count word. (Sehwan)
 * How do you go about plotting data on a map? I know you've got to have latitude and longitude to plot, but do you need to work with another map API? or is there a library in Processing for this? Not sure where to start as far as geo data goes. (Rebecca)
+* Can we go through an example of using array functions? I'm sure I could have written my program in a much more efficient and less confusing way, but I'm struggling wrapping my head around them. (Song)
 
 ### Add Link Your Homework
 * ***Nick, Binyao, Marc, Soni, Martin, Tommy, AJ, Upasana*** (presenters!)
