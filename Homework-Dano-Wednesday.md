@@ -28,7 +28,7 @@ Develop a project that uses an external data source.  For this project you shoul
 * Ashley Cortez -- [So I creep....](http://www.ashleyaplomb.com/2014/10/week-8-data-visualization-sneakin-on-peeps/)
 * Melissa Felderman -- [Song Text] (http://www.feldiblog.com/?p=330)
 * Joseph Mango -- 
-* Gabriel Andrade --
+* Gabriel Andrade --[homicide NYC](http://www.gandradep.com/?p=185)
 * Ava Huang -- [Humidity Map] (http://www.imavahuang.com/?p=245#more-245)
 * Greg Housset -- [What Nationality is the Drunkest?] (http://www.madebygreg.co/basic-data-visualization/)
 * Jiashan Wu -- [Data Leak] (http://itp.fromjia.com/?p=323)
