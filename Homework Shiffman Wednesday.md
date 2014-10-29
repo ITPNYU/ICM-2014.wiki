@@ -25,7 +25,7 @@ Develop a project that uses an external data source.  For this project you shoul
 ### Add Link Your Homework
 * ***Nick, Binyao, Marc, Soni, Martin, Tommy, AJ, Upasana*** (presenters!)
 * Cole: [Visual Reading] (http://itp.coleorloff.com/visual-reading-with-strings-and-data/)
-* Song: [Catcordance] (http://www.songhitp.com/?p=284_
+* Song: [Catcordance] (http://www.songhitp.com/?p=284)
 * Brady, Sehwan, Rebecca, Xi, Melissa
 
 
