@@ -28,7 +28,7 @@ Develop a project that uses an external data source.  For this project you shoul
 * Joseph Mango -- 
 * Gabriel Andrade --
 * Ava Huang -- 
-* Greg Housset -- 
+* Greg Housset -- [What Nationality is the Drunkest?] (http://www.madebygreg.co/basic-data-visualization/)
 * Jiashan Wu -- 
 * Hugo  --
 
