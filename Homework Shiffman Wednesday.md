@@ -26,6 +26,7 @@ Develop a project that uses an external data source.  For this project you shoul
 * ***Nick, Binyao, Marc, Soni, Martin, Tommy, AJ, Upasana*** (presenters!)
 * Cole: [Visual Reading] (http://itp.coleorloff.com/visual-reading-with-strings-and-data/)
 * Song: [Catcordance] (http://www.songhitp.com/?p=284)
+* Tommy: [The useless sounds] (http://www.tommypayne.org/?p=317)
 * Brady, Sehwan, Rebecca, Xi, Melissa
 
 
