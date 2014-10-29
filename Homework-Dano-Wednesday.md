@@ -29,7 +29,7 @@ Develop a project that uses an external data source.  For this project you shoul
 * Melissa Felderman -- [Song Text] (http://www.feldiblog.com/?p=330)
 * Joseph Mango -- 
 * Gabriel Andrade --
-* Ava Huang -- 
+* Ava Huang -- [Humidity Map] (http://www.imavahuang.com/?p=245#more-245)
 * Greg Housset -- [What Nationality is the Drunkest?] (http://www.madebygreg.co/basic-data-visualization/)
 * Jiashan Wu -- [Data Leak] (http://itp.fromjia.com/?p=323)
 * Hugo  --[IMDB REVIEWS] (http://hugoluc.com/?p=122)
