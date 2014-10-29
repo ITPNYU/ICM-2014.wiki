@@ -30,7 +30,7 @@ Develop a project that uses an external data source.  For this project you shoul
 * Ava Huang -- 
 * Greg Housset -- [What Nationality is the Drunkest?] (http://www.madebygreg.co/basic-data-visualization/)
 * Jiashan Wu -- 
-* Hugo  --
+* Hugo  --[IMDB REVIEWS] (http://hugoluc.com/?p=122)
 
 
 ## Week 7
