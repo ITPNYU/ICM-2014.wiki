@@ -25,7 +25,7 @@ Develop a project that uses an external data source.  For this project you shoul
 * Andy Sahlstrom -- 
 * Francisco Ramirez -- 
 * Brett Stiller -- [Putting the Selfie in Shiffman] (http://brettstiller.xyz/?p=342)
-* Ashley Cortez -- 
+* Ashley Cortez -- [So I creep....](http://www.ashleyaplomb.com/2014/10/week-8-data-visualization-sneakin-on-peeps/)
 * Melissa Felderman -- [Song Text] (http://www.feldiblog.com/?p=330)
 * Joseph Mango -- 
 * Gabriel Andrade --
