@@ -15,6 +15,7 @@ Develop a project that uses an external data source.  For this project you shoul
 
 ### Questions
 *What does a computer call its father?
+*Jia -- If many values in one column (4) of a table are the same, but their corresponding values in another column (5) are different. What is the best way to count the numbers of the same values in (4), visualize the same values in (4) only once, and still be able to visualize all values in (5)? 
 
 #### Post Your Homework Here:
 * Magdalena -- 
@@ -29,7 +30,7 @@ Develop a project that uses an external data source.  For this project you shoul
 * Gabriel Andrade --
 * Ava Huang -- 
 * Greg Housset -- [What Nationality is the Drunkest?] (http://www.madebygreg.co/basic-data-visualization/)
-* Jiashan Wu -- 
+* Jiashan Wu -- [Data Leak] (http://itp.fromjia.com/?p=323)
 * Hugo  --[IMDB REVIEWS] (http://hugoluc.com/?p=122)
 
 
