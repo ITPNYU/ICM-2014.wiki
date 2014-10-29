@@ -24,7 +24,7 @@ Develop a project that uses an external data source.  For this project you shoul
 * Crystal Brusch -- [repetition as explanation] (http://www.playlevelone.com/?p=199)
 * Andy Sahlstrom -- 
 * Francisco Ramirez -- 
-* Brett Stiller --
+* Brett Stiller -- [Putting the Selfie in Shiffman] (http://brettstiller.xyz/?p=342)
 * Ashley Cortez -- 
 * Melissa Felderman -- [Song Text] (http://www.feldiblog.com/?p=330)
 * Joseph Mango -- 
