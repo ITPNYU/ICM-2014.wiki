@@ -20,6 +20,7 @@ Develop a project that uses an external data source.  For this project you shoul
 * Why can't you initialize a `Table` before `setup()`? (cole)
 * How can I get my program to automatically parse the text and pull in images that match? Right now I've ghetto-rigged it to pull in images from pre-matched strings. (cole)
 * When using data from a CSV file, do you have suggestions for working with something that has multiple tabs or worksheets? Something like this [file] (https://www.dropbox.com/s/e42xzfk5l6vo1rt/Cables%20analysis.xlsx?dl=0), for example. (Rebecca)
+* Can we go over how to convert strings to ints or floats from a table? When I loaded in my CSV file, Processing would only load in certain numerical data as a string. I got a bunch of great suggestions over the ICM list but am still having trouble implementing them. (Rebecca)
 
 ### Add Link Your Homework
 * ***Nick, Binyao, Marc, Soni, Martin, Tommy, AJ, Upasana*** (presenters!)
