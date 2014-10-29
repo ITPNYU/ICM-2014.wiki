@@ -54,7 +54,7 @@ Each week you must do the following:
 #### Post Your Homework Here:
    - AV: [AV's Blog](http://kimsehyun.kr/2012/itp/pixel-manipulating/)
    - <strong>Catherine:</strong> https://catherine-rehwinkel.squarespace.com/itp-nyu/2014/10/28/pixelstix
-   - <strong>Caroline:</strong>
+   - <strong>Caroline:</strong> http://www.crispythought.com/icm-wk7-pixels/
    - David B.:
    - David C.: http://www.davidcihelna.com/kinnecting/
    - <strong>Edson:</strong> http://hiedson.com/#icm
