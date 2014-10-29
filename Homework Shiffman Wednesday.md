@@ -29,6 +29,7 @@ Develop a project that uses an external data source.  For this project you shoul
 * Cole: [Visual Reading] (http://itp.coleorloff.com/visual-reading-with-strings-and-data/)
 * Song: [Catcordance] (http://www.songhitp.com/?p=284)
 * Tommy: [The useless sounds] (http://www.tommypayne.org/?p=317)
+* Rebecca [Wikileaks Cable Data] (http://www.peachriot.com/icm-week-9-wikileaks-data/)
 * Brady, Sehwan, Rebecca, Xi, Melissa
 
 
