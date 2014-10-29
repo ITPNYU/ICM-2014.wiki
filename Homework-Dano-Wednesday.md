@@ -21,7 +21,7 @@ Develop a project that uses an external data source.  For this project you shoul
 #### Post Your Homework Here:
 * Magdalena -- 
 * Nikolaj -- 
-* Crystal Brusch --
+* Crystal Brusch -- [repetition as explanation] (http://www.playlevelone.com/?p=199)
 * Andy Sahlstrom -- 
 * Francisco Ramirez -- 
 * Brett Stiller --
