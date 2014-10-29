@@ -26,7 +26,7 @@ Each week you must do the following:
    - Edson:
    - <strong>Joanna</strong>:
    - Jaclyn:
-   - Michael:
+   - Michael: 
    - <strong>Natalia</strong>:
    - <strong>Supreet</strong>:
 
@@ -60,7 +60,7 @@ Each week you must do the following:
    - <strong>Edson:</strong> http://hiedson.com/#icm
    - Joanna: http://www.iamjoanna.com/blog/
    - <strong>Jaclyn:http://www.jaclynwickham.com/?p=384
-   - <strong>Michael:</strong>
+   - <strong>Michael: http://www.imtheonewhodocs.com/?p=193</strong>
    - Natalia: http://nataliasicmbabysteps.tumblr.com/
    - Supreet: http://www.sm-itp.com/?p=344
    -Jaclyn: http://www.jaclynwickham.com/?p=384
