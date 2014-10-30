@@ -6,6 +6,22 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch. 
 4. Place a **copy** of your sketch folder in our class' shared dropbox folder. (Look for it in email.)
 
+## Week 9
+* REVIEW:
+   - [Videos on PVectors: 1.1-1.4](http://video.natureofcode.com/) | [Chapter 1 from Nature of Code](http://natureofcode.com/book/chapter-1-vectors/)
+   - [Videos on ArrayList: 4.2-4.3](http://video.natureofcode.com/) | [Section 4.3 from Nature of Code](http://natureofcode.com/book/chapter-4-particle-systems/)
+   - [Examples from Class](https://www.dropbox.com/sh/6vcgif068ud3nzk/AAAvyCapHtcZ6my-pfxMdc3Ja?dl=0)
+   - [Look at past final projects](https://github.com/ITPNYU/ICM-2014/wiki/Final-project-samples)
+* DO:
+  - Prepare a 5-minute presentation of a proposal for your final project.
+  - Title
+  - 2 to 3 sentence description of your concept.
+  - Collect assets: video, images, sound, data, APIs
+  - Collect libraries
+  - Collect code: Your code | [Learning Processing](https://github.com/shiffman/LearningProcessing) | [Examples from Class] | [Printing Code](https://github.com/runemadsen/printing-code) | [Data Art](https://github.com/blprnt/dataart) | [Open Processing](http://www.openprocessing.org/)
+   - **Test out code.** Try changing some of the code you collected to understand it better. Try calling your APIs.
+   - **Plan your code ingredients:** Interactive elements? (Hold button? Toggle button? Slider?) What variables do you need? What classes will you have? What variables and functions will each class need? Any arrays/ArrayLists?
+
 ## Week 8
 * REVIEW:
    - Take a closer look at the [examples we reviewed in class.](https://www.dropbox.com/sh/o7ara1ep346h60c/AACB2fQJie2rhwwDabW04Z9ja?dl=0)
