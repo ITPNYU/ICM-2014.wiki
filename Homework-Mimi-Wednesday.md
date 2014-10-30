@@ -21,6 +21,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   - Collect code: Your code | [Learning Processing](https://github.com/shiffman/LearningProcessing) | [Examples from Class](https://www.dropbox.com/sh/6vcgif068ud3nzk/AAAvyCapHtcZ6my-pfxMdc3Ja?dl=0) | [Printing Code](https://github.com/runemadsen/printing-code) | [Data Art](https://github.com/blprnt/dataart) | [Open Processing](http://www.openprocessing.org/)
    - **Test out code.** Try changing some of the code you collected to understand it better. Try calling your APIs.
    - **Plan your code ingredients:** Interactive elements? (Hold button? Toggle button? Slider?) What variables do you need? What classes will you have? What variables and functions will each class need? Any arrays/ArrayLists?
+   - Post a link to your presentation below.
 
 ASK QUESTIONS: Contribute questions below. (Name optional.) 
    * Your Question Here
