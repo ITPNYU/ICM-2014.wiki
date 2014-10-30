@@ -8,6 +8,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## Final Project Proposals
 Please link your name below to your final project proposal.  It's up to you to figure out how to best demonstrate your idea, but I suggest you include the following:
+
+###Get Laptop and phone use out of your system before class.  This is astrict lids down session.
+
 * Title
 * One sentence "What is it"?
 * How did you become interested in it?
