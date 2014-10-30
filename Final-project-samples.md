@@ -1,6 +1,10 @@
 ## Examples of Final Projects
 
 ### Proposals
+* [Vocal Vibrations](http://yourfriendtk.wordpress.com/2013/11/06/icm-final-project-proposal/), TK Broderick
+* [Graffiti](http://www.byunnnn.com/icm-00000e-graffiti-as-a-component-of-art-a-drawing-sculpture/), Karam Byun
+* [Glitchtchtchlitch](http://jhclaura.com/Glitchtchtchlitch_proposal/assets/player/KeynoteDHTMLPlayer.html#0), Laura Chen
+* [Collage](http://www.michellechandra.com/processing/processing-final-project-color-collage-animation/), Michelle Chandra
 * [Slapstream](http://itp.nyu.edu/~arc509/projects/slapstream.pdf), Andrew Cerrito
 * [Flexible Data Visualization Tool](http://itp.nyu.edu/~shk479/su_itp_blog/?p=239) Su Kim
 * [Economz](http://economz.tumblr.com/about), Sam Slover
