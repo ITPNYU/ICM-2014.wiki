@@ -22,6 +22,22 @@ A big part of learning at ITP is learning from each other. So share your work an
    - **Test out code.** Try changing some of the code you collected to understand it better. Try calling your APIs.
    - **Plan your code ingredients:** Interactive elements? (Hold button? Toggle button? Slider?) What variables do you need? What classes will you have? What variables and functions will each class need? Any arrays/ArrayLists?
 
+ASK QUESTIONS: Contribute questions below. (Name optional.) 
+   * Your Question Here
+
+### Add Your Homework
+* Your Name -- [Link Here](http://itp.nyu.edu/~dts204/icm2011/week1/).
+* Changyeon -- 
+* In Young -- 
+* Luke  -- 
+* Oryan -- 
+* Sergio -- 
+* Teresa -- 
+* Tigran 
+* Shiloh -- 
+* Yifan  -- 
+* Zhen --
+
 ## Week 8
 * REVIEW:
    - Take a closer look at the [examples we reviewed in class.](https://www.dropbox.com/sh/o7ara1ep346h60c/AACB2fQJie2rhwwDabW04Z9ja?dl=0)
@@ -40,10 +56,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ASK QUESTIONS: Contribute questions below. (Name optional.) 
    * Your Question Here
-* Teresa - What is the difference between having two variables pointing to the same image file, and duplicating an image to edit the pixels? Does creating separate variables for the same image allow you to change it in different ways? Does that become two instances of the same object?
-
-### Questions
-* Your Question
+   * Teresa - What is the difference between having two variables pointing to the same image file, and duplicating an image to edit the pixels? Does creating separate variables for the same image allow you to change it in different ways? Does that become two instances of the same object?
 
 ## Week 7
 * REVIEW:
