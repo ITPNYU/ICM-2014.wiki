@@ -7,23 +7,23 @@ A big part of learning at ITP is learning from each other. So share your work an
 4. Place a **copy** of your sketch folder in our class' shared dropbox folder. (Look for it in email.)
 
 ## Final Project Proposals
-* Please link your name below to your final project proposal.  It's up to you to figure out how to best demonstrate your idea, but I suggest you include the following:
-   * Title
-   * One sentence "What is it"?
-   * Who is the audience?
-   * Something visual for us to look at in class: drawings, images, video, etc.
-   * A sample Processing sketch that demonstrates a first step
-   * References: links to related projects, code samples, etc.
-   * Questions for the class (conceptual or technical)
-   * If you are collaborating, please consolidate the list below! 
-   * Plan to present your idea in ~5 minutes leaving about 5 minutes for discussion.
-   * [Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2014/wiki/Final-project-samples).
+Please link your name below to your final project proposal.  It's up to you to figure out how to best demonstrate your idea, but I suggest you include the following:
+* Title
+* One sentence "What is it"?
+* Who is the audience?
+* Something visual for us to look at in class: drawings, images, video, etc.
+* A sample Processing sketch that demonstrates a first step
+* References: links to related projects, code samples, etc.
+* Questions for the class (conceptual or technical)
+* If you are collaborating, please consolidate the list below! 
+* Plan to present your idea in ~5 minutes leaving about 5 minutes for discussion.
+* [Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2014/wiki/Final-project-samples).
 
+### Proposals
 * Name, [link](link), some questions I have about my project
 * Nick --
 * Cole --
 * Binyao --
-* Marc --
 * Sony --
 * Martin --
 * Tommy --
