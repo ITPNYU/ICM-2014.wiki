@@ -18,7 +18,9 @@
   * [Gifts](http://developer.gifts.com/)
 * Communities
   * [Facebook](https://developers.facebook.com/docs/javascript) 
-  * [Reddit](http://www.reddit.com/dev/api) 
+  * [Reddit](http://www.reddit.com/dev/api)
+  * [Twitter](https://dev.twitter.com/overview/documentation)
+  * [Tumblr](https://www.tumblr.com/docs/en/api/v2)
 * Education & Code
   * [Github](https://developer.github.com/v3/#json-p-callbacks)
   * [Numbers](http://numbersapi.com/#42)
@@ -44,12 +46,14 @@
 * Live Events
   * [Bandsintown](https://www.bandsintown.com/api/overview)
   * [SeatGeek](http://platform.seatgeek.com/)
+  * [EventBrite](http://developer.eventbrite.com/)
 * Music & Sounds
   * [FreeSound](https://www.freesound.org/help/developers/)
   * [LastFM](http://www.last.fm/api)
   * [SoundCloud](http://developers.soundcloud.com/docs)
   * [Spotify](https://developer.spotify.com/)
   * [NPR](http://dev.npr.org/)
+  * [Echonest](http://developer.echonest.com/)
 * News
   * [The Guardian](http://www.theguardian.com/open-platform)
   * [The New York Times](http://developer.nytimes.com/page)
