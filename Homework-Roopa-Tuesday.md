@@ -22,7 +22,7 @@ Each week you must do the following:
    - <strong>AV</strong>:
    - Catherine:
    - Caroline: http://www.crispythought.com/icm-wk8-data/
-   - <strong>David C.</strong>:
+   - <strong>David C.</strong>: http://www.davidcihelna.com/ny-times-api/
    - Edson: http://hiedson.com/#icm
    - <strong>Joanna</strong>: http://www.iamjoanna.com/blog/?p=181
    - Jaclyn: http://www.jaclynwickham.com/?p=412
