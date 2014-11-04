@@ -27,7 +27,7 @@ Each week you must do the following:
    - <strong>Joanna</strong>: http://www.iamjoanna.com/blog/?p=181
    - Jaclyn: http://www.jaclynwickham.com/?p=412
    - Michael: 
-   - <strong>Natalia</strong>:
+   - <strong>Natalia</strong>:https://www.tumblr.com/blog/nataliasicmbabysteps
    - <strong>Supreet</strong>:
 
 ### Week 7
