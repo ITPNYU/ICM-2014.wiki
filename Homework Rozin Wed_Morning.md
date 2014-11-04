@@ -23,20 +23,20 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Plan to present your idea in ~5 minutes leaving about 5 minutes for discussion.
 * [Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2014/wiki/Final-project-samples).
 
-*O'Connell, Ainsley
-*Pickard, Craig
-*Bojko, Daria
-*Paez, Isabel
-*Wasserman, Jacob
-*Marins Costa, Joao Pedro
-*Han, Jonathan
-*Backhus, Jordan
-*Zhou, Kaini
-*Tal, Maya
-*Kuba, Renata
-*Gao, Xi
-*Mou, Xiaolong
-*Mulase, Yurika
+* O'Connell, Ainsley
+* Pickard, Craig
+* Bojko, Daria
+* Paez, Isabel
+* Wasserman, Jacob
+* Marins Costa, Joao Pedro
+* Han, Jonathan
+* Backhus, Jordan
+* Zhou, Kaini
+* Tal, Maya
+* Kuba, Renata
+* Gao, Xi
+* Mou, Xiaolong
+* Mulase, Yurika
 
 
 ## Week 7 Pixel project Oct 22 (only half the class presents)
