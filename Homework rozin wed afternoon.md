@@ -24,6 +24,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Plan to present your idea in ~5 minutes leaving about 5 minutes for discussion.
 * [Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2014/wiki/Final-project-samples).
 
+#proposals:
 * Kim, Boram
 * Liu, Chang
 * Sarioglu, Danara
