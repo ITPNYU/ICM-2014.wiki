@@ -20,14 +20,14 @@ Each week you must do the following:
 
 #### Post Homework Here:
    - <strong>AV</strong>:
-   - Catherine:
+   - Catherine: https://catherine-rehwinkel.squarespace.com/itp-nyu/2014/11/4/computational-media-data-project
    - Caroline: http://www.crispythought.com/icm-wk8-data/
-   - <strong>David C.</strong>: http://www.davidcihelna.com/ny-times-api/
-   - Edson: http://hiedson.com/#icm
+   - <strong>David C.</strong>:
+   - <strong>Edson</strong>: http://hiedson.com/#icm
    - <strong>Joanna</strong>: http://www.iamjoanna.com/blog/?p=181
-   - Jaclyn: http://www.jaclynwickham.com/?p=412
+   - Jaclyn:
    - Michael: 
-   - <strong>Natalia</strong>:https://www.tumblr.com/blog/nataliasicmbabysteps
+   - <strong>Natalia</strong>:
    - <strong>Supreet</strong>:
 
 ### Week 7
