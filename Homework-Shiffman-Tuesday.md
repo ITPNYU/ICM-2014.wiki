@@ -18,7 +18,7 @@ Develop a project that uses an external data source.  For this project you shoul
 * your questions here
 
 ### Add Link Your Homework
-* ***[Ross - Typing Tutor for Stenogloves](https://github.com/rossgoodwin/typingtutor), [Maria - Marijuana, 1926 to 2013] (http://www.mariafangitp.com/2014/11/data-visualization-marijuana-1926-to-2013/), [Louis - Citibike Visualizer](http://www.louisminsky.com/?q=blog/computational-media/homework-8), Kat, Pat, Marce, Matt G, Sam*** (Presenters!)
+* ***[Ross - Typing Tutor for Stenogloves](https://github.com/rossgoodwin/typingtutor), [Maria - Marijuana, 1926 to 2013] (http://www.mariafangitp.com/2014/11/data-visualization-marijuana-1926-to-2013/), [Louis - Citibike Visualizer](http://www.louisminsky.com/?q=blog/computational-media/homework-8), Kat, Pat, [Marce - Playing with APIs](http://www.marcesp.com/icm-homework-data-using-json/), Matt G, Sam*** (Presenters!)
 * Seth, Dalit, [Minju - Photo Wall] (http://mjviviana.com/icm/345), [Matt R - Most Popular Story] (http://www.itp-mromein.com/?p=151), Yining, [Ruudy - GameDatabase](http://www.liuruudy.com/icm-week8-assignment-game-database/), Paul
 * [Will - Observable Galaxies (Sort of)](http://www.willjfield.com/?page_id=40), Manxue, Abishek, [Jingwen - The Little Prince](http://www.jingwenzhu.com/2014/11/week8-assignment/)
 
