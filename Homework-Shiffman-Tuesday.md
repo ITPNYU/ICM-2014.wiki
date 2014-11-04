@@ -20,7 +20,7 @@ Develop a project that uses an external data source.  For this project you shoul
 ### Add Link Your Homework
 * ***[Ross - Typing Tutor for Stenogloves](https://github.com/rossgoodwin/typingtutor), [Maria - Marijuana, 1926 to 2013] (http://www.mariafangitp.com/2014/11/data-visualization-marijuana-1926-to-2013/), [Louis - Citibike Visualizer](http://www.louisminsky.com/?q=blog/computational-media/homework-8), Kat, Pat, [Marce - Playing with APIs](http://www.marcesp.com/icm-homework-data-using-json/), Matt G, Sam*** (Presenters!)
 * Seth, Dalit, [Minju - Photo Wall] (http://mjviviana.com/icm/345), [Matt R - Most Popular Story] (http://www.itp-mromein.com/?p=151), Yining, [Ruudy - GameDatabase](http://www.liuruudy.com/icm-week8-assignment-game-database/), Paul
-* [Will - Observable Galaxies (Sort of)](http://www.willjfield.com/?page_id=40), Manxue, Abishek, [Jingwen - The Little Prince](http://www.jingwenzhu.com/2014/11/week8-assignment/)
+* [Will - Observable Galaxies (Sort of)](http://www.willjfield.com/?page_id=40), [Manxue - Sales Data] (http://www.manxuew.com/?p=263), Abishek, [Jingwen - The Little Prince](http://www.jingwenzhu.com/2014/11/week8-assignment/)
 
 
 ## Week 7
@@ -202,6 +202,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
   - The same material can be found in chapter 7 in Learning Processing.
 
 * ASK QUESTIONS: Contribute at least 1 question below. (Name optional.) 
+  
 
 ### Questions | [Examples](https://github.com/ITPNYU/ICM-2013/wiki/Examples-Questions)
 * Your question here.
@@ -223,6 +224,7 @@ Using arrays and/or ArrayLists, write a program that creates multiple instances 
 * Seth -- Can you discuss using the vectors, particularly vectors and 2D arrays? There seems to be a variety of ways to implement them.
 * Abhishek -- How is height different from displayHeight?
 * Yining -- I'm trying to draw another bouncing bubble after the last bubble is stuck in a smaller rectangle. I tried many ways, but they didn't work out. How should I think the logic of this problem?
+* Manxue -- Can not connect API successfully, can you explain more about API things..?
 * Abhishek - Can you explain bezierVertex()
 
 
