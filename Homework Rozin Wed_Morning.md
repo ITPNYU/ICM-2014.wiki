@@ -9,6 +9,20 @@
     * [Instructions for JavaScript Mode](JavaScript-Mode-Instructions)
     * Just to make things even more confusing, we are also teaching something at ITP called [p5.js](http://p5js.org/).  If you take Commlab: Network Media, you'll encounter this. p5.js is a JavaScript library that starts with the original goal of Processing, to make coding accessible for artists, designers, educators, and beginners, and reinterprets this for today’s web.  p5.js is a framework you want to use if you want to write your code natively in JS whereas processing.js is something that will translate your code behind the scenes for you.
 
+## Final Project Proposals
+Please link your name below to your final project proposal.  It's up to you to figure out how to best demonstrate your idea, but I suggest you include the following:
+* Title
+* One sentence "What is it"?
+* How did you become interested in it?
+* Who is the audience?
+* Something visual for us to look at in class: drawings, images, video, etc.
+* A sample Processing sketch that demonstrates a first step
+* References: links to related projects, code samples, etc.
+* Questions for the class (conceptual or technical)
+* If you are collaborating, please consolidate the list below! 
+* Plan to present your idea in ~5 minutes leaving about 5 minutes for discussion.
+* [Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2014/wiki/Final-project-samples).
+
 
 
 
