@@ -54,7 +54,7 @@ Please link your name below to your final project proposal. It's up to you to fi
    - <strong>AV</strong>:
    - Catherine: https://catherine-rehwinkel.squarespace.com/itp-nyu/2014/11/4/computational-media-data-project
    - Caroline: http://www.crispythought.com/icm-wk8-data/
-   - <strong>David C.</strong>:
+   - <strong>David C.</strong>: http://www.davidcihelna.com/ny-times-api/
    - <strong>Edson</strong>: http://hiedson.com/#icm
    - <strong>Joanna</strong>: http://www.iamjoanna.com/blog/?p=181
    - Jaclyn: http://www.jaclynwickham.com/?p=412
