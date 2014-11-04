@@ -24,7 +24,7 @@ Each week you must do the following:
    - Caroline:
    - <strong>David C.</strong>:
    - Edson:
-   - <strong>Joanna</strong>:
+   - <strong>Joanna</strong>: http://www.iamjoanna.com/blog/?p=181
    - Jaclyn:
    - Michael: 
    - <strong>Natalia</strong>:
