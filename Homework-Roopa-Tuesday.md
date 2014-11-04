@@ -29,7 +29,7 @@ Please link your name below to your final project proposal. It's up to you to fi
    - AV:
    - Catherine:
    - Caroline: 
-   - David C.:
+   - David C.: http://www.davidcihelna.com/?p=1714
    - Edson: 
    - Joanna: 
    - Jaclyn:
