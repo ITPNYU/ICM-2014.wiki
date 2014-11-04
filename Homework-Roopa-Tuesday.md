@@ -30,7 +30,7 @@ Please link your name below to your final project proposal. It's up to you to fi
    - Catherine:
    - Caroline: 
    - David C.: http://www.davidcihelna.com/?p=1714
-   - Edson: 
+   - Edson: https://medium.com/@edsonsoares/final-project-proposal-17cd84461c1e 
    - Joanna: 
    - Jaclyn:
    - Michael: 
