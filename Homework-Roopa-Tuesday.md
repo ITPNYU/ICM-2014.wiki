@@ -51,7 +51,7 @@ Please link your name below to your final project proposal. It's up to you to fi
    - [Email me](mailto:roopa.vasudevan@nyu.edu) <strong>by Sunday night</strong> with a topic not yet covered in class that you'd like to explore next week. Examples: 3D, sound, PVector, p5.js, etc.
 
 #### Post Homework Here:
-   - <strong>AV</strong>:
+   - <strong>AV</strong>: [AV's blog](http://kimsehyun.kr/2012/itp/)
    - Catherine: https://catherine-rehwinkel.squarespace.com/itp-nyu/2014/11/4/computational-media-data-project
    - Caroline: http://www.crispythought.com/icm-wk8-data/
    - <strong>David C.</strong>: http://www.davidcihelna.com/ny-times-api/
