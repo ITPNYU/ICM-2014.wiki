@@ -25,7 +25,7 @@ Each week you must do the following:
    - <strong>David C.</strong>:
    - Edson: http://hiedson.com/#icm
    - <strong>Joanna</strong>: http://www.iamjoanna.com/blog/?p=181
-   - Jaclyn:
+   - Jaclyn: http://www.jaclynwickham.com/?p=412
    - Michael: 
    - <strong>Natalia</strong>:
    - <strong>Supreet</strong>:
