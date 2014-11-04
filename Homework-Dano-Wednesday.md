@@ -53,7 +53,7 @@ Develop a project that uses an external data source.  For this project you shoul
 * Melissa -- How can you load many .txt files, join the lines and split the tokens, while still keeping each files string separate?  
 
 #### Post Your Homework Here:
-* Magdalena -- 
+* Magdalena -- [the word counts] (http://www.magdalenakovarik-itp.com/?cat=12)
 * Nikolaj -- 
 * Crystal Brusch -- [repetition as explanation] (http://www.playlevelone.com/?p=199)
 * Andy Sahlstrom -- 
