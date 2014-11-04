@@ -5,6 +5,38 @@ Each week you must do the following:
 2. Post documentation of your work. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch. 
 3. Place a **copy** of your sketch folder in our class' shared dropbox folder. (I will send a link via email.)
 
+### WEEK 9
+
+###Final Project Proposals
+
+Please link your name below to your final project proposal. It's up to you to figure out how to best demonstrate your idea, but I suggest you include the following:
+
+### Get laptop and phone use out of your system before class. This is a strict lids down session.
+
+   - Title
+   - One sentence "What is it"?
+   - How did you become interested in it?
+   - Who is the audience?
+   - Something visual for us to look at in class: drawings, images, video, etc.
+   - A sample Processing sketch that demonstrates a first step
+   - References: links to related projects, code samples, etc.
+   - Questions for the class (conceptual or technical)
+   - Plan to present your idea in ~5 minutes leaving about 5 minutes for discussion.
+   - If you are collaborating with anyone (inside or outside of class), please let me know!
+   - [Here are some sample final project proposals.](https://github.com/ITPNYU/ICM-2014/wiki/Final-project-samples)
+
+#### Post Proposal Here:
+   - AV:
+   - Catherine:
+   - Caroline: 
+   - David C.:
+   - Edson: 
+   - Joanna: 
+   - Jaclyn:
+   - Michael: 
+   - Natalia:
+   - Supreet:
+
 ### Week 8
 * READ:
    - Chapters 18 and 19 in Learning Processing (use the PDF, not the hard copy book, as there are tons of changes to the data objects in Processing 2 and 3).
