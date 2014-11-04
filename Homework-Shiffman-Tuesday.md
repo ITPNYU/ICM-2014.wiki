@@ -18,10 +18,9 @@ Develop a project that uses an external data source.  For this project you shoul
 * your questions here
 
 ### Add Link Your Homework
-* ***Ross, Maria, Louis, Kat, Pat, Marce, Matt G, Sam*** (Presenters!)
+* ***Ross, Maria, [Louis - Citibike Visualizer](http://www.louisminsky.com/?q=blog/computational-media/homework-8), Kat, Pat, Marce, Matt G, Sam*** (Presenters!)
 * Seth, Dalit, Minju, [Matt R - Most Popular Story] (http://www.itp-mromein.com/?p=151), Yining, Ruudy, Paul
 * [Will - Observable Galaxies (Sort of)](http://www.willjfield.com/?page_id=40), Manxue, Abishek, Jingwen
-* Louis - [Citibike Visualization](http://www.louisminsky.com/?q=blog/computational-media/homework-8)
 
 
 ## Week 7
