@@ -24,6 +24,22 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Plan to present your idea in ~5 minutes leaving about 5 minutes for discussion.
 * [Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2014/wiki/Final-project-samples).
 
+* Kim, Boram
+* Liu, Chang
+* Sarioglu, Danara
+* Huang, Heqing
+* Uy, Hubert
+* Wilson, Jessica
+* Peake, Justin
+* Patanjali, Karthik
+* Holtkamp, Koen
+* Hafil Putri, Namira
+* Bratton, Nicholas
+* Axani, Shaun
+* Campbell, Tanya
+* Douglass, Thea
+* Zhang, Yilei
+
 ## Week 7 Pixel project Oct 22 (only half the class presents)
 * "Danara Sarioglu" <ds4489@nyu.edu>,
 * "Chang Liu" <cl3387@nyu.edu>,   
