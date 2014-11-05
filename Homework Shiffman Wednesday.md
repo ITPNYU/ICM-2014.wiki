@@ -26,7 +26,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Nick -- [Clue Return] (http://www.ndhubbard.com/itp/clue-return-icm-final-project-proposal/)
 * Cole -- [Pixel Sort (of)](http://itp.coleorloff.com/icm-final-semi-proposal/)
 * Binyao --
-* Soni --
+* Soni -- [??](http://www.sonihahn.com/icm/w9)
 * Martin --
 * Tommy --
 * AJ --
