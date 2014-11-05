@@ -32,7 +32,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Uy, Hubert
 * Wilson, Jessica
 * Peake, Justin - [M.A.N.T.I.S.] (http://www.justinpeake.com/icm-proposal-summary/)
-* Patanjali, Karthik
+* Patanjali, Karthik - [Augmented Video Mirror](http://www.karthikpatanjali.com/Blogs/?p=143)
 * Holtkamp, Koen
 * Hafil Putri, Namira
 * Bratton, Nicholas
