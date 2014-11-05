@@ -36,7 +36,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Holtkamp, Koen
 * Hafil Putri, Namira
 * Bratton, Nicholas
-* Axani, Shaun
+* Axani, Shaun - [Twitter Universe] (http://shaunaxani.com/2014/11/05/icm-final-project-proposal-the-twitter-universe/)
 * Campbell, Tanya
 * Douglass, Thea
 * Zhang, Yilei
