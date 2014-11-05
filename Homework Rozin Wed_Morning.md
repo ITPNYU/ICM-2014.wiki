@@ -29,7 +29,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Bojko, Daria
 * Paez, Isabel
 * Wasserman, Jacob
-* Marins Costa, Joao Pedro
+* Marins Costa, João Pedro -- [Untitled] (http://blog.costajoao.com/subs/icm/untitled-2/)
 * Han, Jonathan
 * Backhus, Jordan
 * Zhou, Kaini
