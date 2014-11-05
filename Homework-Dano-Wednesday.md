@@ -27,7 +27,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Name, [link](link), some questions I have about my project
 * Magdalena --
 * Nikolaj -- 
-* Crystal Brusch -- 
+* Crystal Brusch -- [Noise City] (http://www.playlevelone.com/?p=242)
 * Andy Sahlstrom --
 * Francisco Ramirez -- [Processing to OF] (http://www.fracoix.com/icm/2014/11/4/9-generative-gesltaltung-of-translation)
 * Brett Stiller -- 
