@@ -33,7 +33,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Han, Jonathan -- [Pixelized Rorschach] (http://www.jonathanhanitp.com/icm-final-proposal/)
 * Backhus, Jordan
 * Zhou, Kaini -- [Painter] (http://www.kainizhou.me/?p=118)
-* Tal, Maya
+* Tal, Maya -- [Tokyo Escape] (http://www.mayamoosh.com/?p=189)
 * Kuba, Renata -- [Burton Style Factory] (http://www.renatakuba.com/?p=136)
 * Gao, Xi
 * Mou, Xiaolong
