@@ -25,7 +25,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 
 ###proposals:
 * O'Connell, Ainsley
-* Pickard, Craig
+* Pickard, Craig -- [Viral] (http://www.craigwentdigital.com/2014/11/icm-final-project-proposal/)
 * Bojko, Daria
 * Paez, Isabel
 * Wasserman, Jacob -- [EYE_CM] (http://www.jacobinthe.house/?p=90)
