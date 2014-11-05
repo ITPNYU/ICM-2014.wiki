@@ -25,7 +25,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Song -- [murakami too] (http://www.songhitp.com/?p=311)
 * Nick -- [Clue Return] (http://www.ndhubbard.com/itp/clue-return-icm-final-project-proposal/)
 * Cole -- [Pixel Sort (of)](http://itp.coleorloff.com/icm-final-semi-proposal/)
-* Binyao -- [the Moon] (http://www.yingjiebei.com/?p=165)
+* Binyao -- 
 * Soni -- [??](http://www.sonihahn.com/icm/w9)
 * Upasana & Martin --[Data Visualisation](http://www.upasanajain.com/?p=74)
 * Tommy --
@@ -33,7 +33,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Rebecca --
 * Martin -- 
 * Marc -- [Better Half](http://104.131.178.99:3000/betterhalf/)
-* Brady --
+* Brady -- [the Moon] (http://www.yingjiebei.com/?p=165)
 * Sehwan --
 * Xi --[PEEP](http://www.ellenxiliu.com/?p=281)
 * Melissa --
