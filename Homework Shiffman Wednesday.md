@@ -33,7 +33,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Upasana --
 * Rebecca --
 * Martin -- 
-* Marc --
+* Marc -- [Better Half](http://104.131.178.99:3000/betterhalf/)
 * Brady --
 * Sehwan --
 * Xi --[PEEP](http://www.ellenxiliu.com/?p=281)
