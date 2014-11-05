@@ -27,10 +27,9 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Cole -- [Pixel Sort (of)](http://itp.coleorloff.com/icm-final-semi-proposal/)
 * Binyao --
 * Soni -- [??](http://www.sonihahn.com/icm/w9)
-* Martin --
+* Upasana & Martin --[Data Visualisation](http://www.upasanajain.com/?p=74)
 * Tommy --
 * AJ --
-* Upasana --
 * Rebecca --
 * Martin -- 
 * Marc -- [Better Half](http://104.131.178.99:3000/betterhalf/)
