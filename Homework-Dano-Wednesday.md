@@ -35,7 +35,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Melissa Felderman -- 
 * Joseph Mango -- 
 * Gabriel Andrade --
-* Ava Huang -- 
+* Ava Huang -- [VJ Music player] (http://www.imavahuang.com/?p=320)
 * Greg Housset -- [Well Tap] (http://www.madebygreg.co/icm-final-project-proposal-well-tap/)
 * Jiashan Wu -- 
 * Hugo  -- 
