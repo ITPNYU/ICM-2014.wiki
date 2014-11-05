@@ -31,7 +31,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Huang, Heqing
 * Uy, Hubert
 * Wilson, Jessica
-* Peake, Justin
+* Peake, Justin - [M.A.N.T.I.S.] (http://www.justinpeake.com/icm-proposal-summary/)
 * Patanjali, Karthik
 * Holtkamp, Koen
 * Hafil Putri, Namira
