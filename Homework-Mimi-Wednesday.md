@@ -34,7 +34,7 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 * Oryan -- 
 * Sergio -- 
 * Teresa -- [Knit & Code](http://blog.teresaflourlamb.com/post/101826527402/knit-code-proposal)
-* Tigran 
+* Tigran [How does the world feel today?] (http://itp.openthy.com/icm/2014/11/6/final-proposal)
 * Shiloh -- 
 * Yifan  -- 
 * Zhen -- [SPACEBEATS](http://www.kathsome.com/itp2014/?p=215)
