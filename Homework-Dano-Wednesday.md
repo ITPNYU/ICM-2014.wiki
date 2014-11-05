@@ -25,7 +25,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 
 ### Proposals
 * Name, [link](link), some questions I have about my project
-* Magdalena -- [Inner Polaroid] {http://www.magdalenakovarik-itp.com/?p=364)
+* Magdalena -- [Inner Polaroid] (http://www.magdalenakovarik-itp.com/?p=364)
 * Nikolaj -- 
 * Crystal Brusch -- [Noise City] (http://www.playlevelone.com/?p=242)
 * Andy Sahlstrom --[Motion sense and control ](http://www.abstract-assembly.com/?p=192)
