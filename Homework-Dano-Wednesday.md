@@ -29,7 +29,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Nikolaj -- 
 * Crystal Brusch -- 
 * Andy Sahlstrom --
-* Francisco Ramirez -- 
+* Francisco Ramirez -- [Processing to OF] (http://www.fracoix.com/icm/2014/11/4/9-generative-gesltaltung-of-translation)
 * Brett Stiller -- 
 * Ashley Cortez -- 
 * Melissa Felderman -- 
