@@ -11,8 +11,6 @@ Each week you must do the following:
 
 Please link your name below to your final project proposal. It's up to you to figure out how to best demonstrate your idea, but I suggest you include the following:
 
-### Get laptop and phone use out of your system before class. This is a strict lids down session.
-
    - Title
    - One sentence "What is it"?
    - How did you become interested in it?
@@ -24,6 +22,8 @@ Please link your name below to your final project proposal. It's up to you to fi
    - Plan to present your idea in ~5 minutes leaving about 5 minutes for discussion.
    - If you are collaborating with anyone (inside or outside of class), please let me know!
    - [Here are some sample final project proposals.](https://github.com/ITPNYU/ICM-2014/wiki/Final-project-samples)
+
+### Get laptop and phone use out of your system before class. This is a strict lids down session.
 
 #### Post Proposal Here:
    - AV:
