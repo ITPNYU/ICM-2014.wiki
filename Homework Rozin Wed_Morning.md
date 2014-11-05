@@ -32,7 +32,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Marins Costa, João Pedro -- [Untitled] (http://blog.costajoao.com/subs/icm/untitled-2/)
 * Han, Jonathan -- [Pixelized Rorschach] (http://www.jonathanhanitp.com/icm-final-proposal/)
 * Backhus, Jordan
-* Zhou, Kaini
+* Zhou, Kaini -- [Painter] (http://www.kainizhou.me/?p=118)
 * Tal, Maya
 * Kuba, Renata -- [Burton Style Factory] (http://www.renatakuba.com/?p=136)
 * Gao, Xi
@@ -122,4 +122,3 @@ WEEK 4
 WEEK 5
 * Maya Moosh -- [Aztec] (http://mayamoosh.com/wp-content/uploads/projects/ICM_week5/web-export/index.html)
 * Craig Pickard -- [Pendulum motion Blur] (http://www.craigwentdigital.com/2014/10/pendula/)
-
