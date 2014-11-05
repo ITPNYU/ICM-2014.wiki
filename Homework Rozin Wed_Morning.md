@@ -34,7 +34,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Backhus, Jordan
 * Zhou, Kaini
 * Tal, Maya
-* Kuba, Renata
+* Kuba, Renata -- [Burton Style Factory] (http://www.renatakuba.com/?p=136)
 * Gao, Xi
 * Mou, Xiaolong
 * Mulase, Yurika -- [DrawMidi] (http://www.yurikamulase.com/?p=390)
