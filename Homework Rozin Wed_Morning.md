@@ -26,7 +26,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 ###proposals:
 * O'Connell, Ainsley
 * Pickard, Craig -- [Viral] (http://www.craigwentdigital.com/2014/11/icm-final-project-proposal/)
-* Bojko, Daria
+* Bojko, Daria -- [Mapping locations] (http://dariarosedesigns.com/icm-final-heat-maps/)
 * Paez, Isabel
 * Wasserman, Jacob -- [EYE_CM] (http://www.jacobinthe.house/?p=90)
 * Marins Costa, João Pedro -- [Untitled] (http://blog.costajoao.com/subs/icm/untitled-2/)
