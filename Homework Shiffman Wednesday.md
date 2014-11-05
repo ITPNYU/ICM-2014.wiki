@@ -24,7 +24,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Name, [link](link), some questions I have about my project
 * Song -- [murakami too] (http://www.songhitp.com/?p=311)
 * Nick -- [Clue Return] (http://www.ndhubbard.com/itp/clue-return-icm-final-project-proposal/)
-* Cole --
+* Cole -- [Pixel Sort (of)](http://itp.coleorloff.com/icm-final-semi-proposal/)
 * Binyao --
 * Sony --
 * Martin --
