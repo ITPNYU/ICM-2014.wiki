@@ -37,7 +37,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Kuba, Renata
 * Gao, Xi
 * Mou, Xiaolong
-* Mulase, Yurika
+* Mulase, Yurika -- [DrawMidi] (http://www.yurikamulase.com/?p=390)
 
 
 ## Week 7 Pixel project Oct 22 (only half the class presents)
