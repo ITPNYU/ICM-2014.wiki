@@ -26,7 +26,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 
 ###proposals:
 * Kim, Boram - [Yoga Sequencer](http://www.aboutboram.com/?p=189)
-* Liu, Chang -[ICM Final Ideas:1 & 2](http://www.liuchangitp.com/icm-final-ideas/)
+* Liu, Chang
 * Sarioglu, Danara
 * Huang, Heqing
 * Uy, Hubert
@@ -38,7 +38,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Bratton, Nicholas
 * Axani, Shaun - [Twitter Universe] (http://shaunaxani.com/2014/11/05/icm-final-project-proposal-the-twitter-universe/)
 * Campbell, Tanya
-* Douglass, Thea
+* Douglass, Thea [pristhimsical] (http://thea-rae.tumblr.com/tagged/ICM)
 * Zhang, Yilei
 
 ## Week 7 Pixel project Oct 22 (only half the class presents)
