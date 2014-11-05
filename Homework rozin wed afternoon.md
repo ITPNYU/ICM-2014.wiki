@@ -26,7 +26,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 
 ###proposals:
 * Kim, Boram - [Yoga Sequencer](http://www.aboutboram.com/?p=189)
-* Liu, Chang
+* Liu, Chang -[ICM Final Ideas:1 & 2](http://www.liuchangitp.com/icm-final-ideas/)
 * Sarioglu, Danara
 * Huang, Heqing
 * Uy, Hubert
