@@ -36,7 +36,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Marc --
 * Brady --
 * Sehwan --
-* Xi -[PEEP](http://www.ellenxiliu.com/?p=281)
+* Xi --[PEEP](http://www.ellenxiliu.com/?p=281)
 * Melissa --
 
 ## Week 8
