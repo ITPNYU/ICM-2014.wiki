@@ -59,7 +59,7 @@ Please link your name below to your final project proposal. It's up to you to fi
    - <strong>Joanna</strong>: http://www.iamjoanna.com/blog/?p=181
    - Jaclyn: http://www.jaclynwickham.com/?p=412
    - Michael: 
-   - <strong>Natalia</strong>:
+   - <strong>Natalia</strong>: http://nataliasicmbabysteps.tumblr.com/
    - <strong>Supreet</strong>:
 
 ### Week 7
