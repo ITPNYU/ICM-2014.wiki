@@ -33,7 +33,7 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 * Luke  -- 
 * Oryan -- 
 * Sergio -- 
-* Teresa -- [Knit & Code](http://blog.teresaflourlamb.com/post/101826527402/computational-media-final-project-idea)
+* Teresa -- [Knit & Code](http://blog.teresaflourlamb.com/post/101826527402/knit-code-proposal)
 * Tigran 
 * Shiloh -- 
 * Yifan  -- 
