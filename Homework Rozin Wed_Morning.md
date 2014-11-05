@@ -30,7 +30,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Paez, Isabel
 * Wasserman, Jacob -- [EYE_CM] (http://www.jacobinthe.house/?p=90)
 * Marins Costa, João Pedro -- [Untitled] (http://blog.costajoao.com/subs/icm/untitled-2/)
-* Han, Jonathan
+* Han, Jonathan -- [Pixelized Rorschach] (http://www.jonathanhanitp.com/icm-final-proposal/)
 * Backhus, Jordan
 * Zhou, Kaini
 * Tal, Maya
