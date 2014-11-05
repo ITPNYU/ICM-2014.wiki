@@ -22,6 +22,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 
 ### Proposals
 * Name, [link](link), some questions I have about my project
+* Song -- [murakami too] (http://www.songhitp.com/?p=311)
 * Nick --
 * Cole --
 * Binyao --
