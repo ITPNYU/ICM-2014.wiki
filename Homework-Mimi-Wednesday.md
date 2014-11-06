@@ -29,7 +29,7 @@ ASK QUESTIONS: Contribute questions below. (Name optional.)
 ### Add Your Homework
 * Your Name -- [Link Here](http://itp.nyu.edu/~dts204/icm2011/week1/).
 * Changyeon -- [Take This Poem, Mr.Shakespeare](http://www.changyeonlee.com/computational-media/2014/11/5/computational-media-final-project-ideation)
-* In Young -- 
+* In Young -- (http://lisaisong.com/intro-to-computational-media)
 * Luke  -- 
 * Oryan -- 
 * Sergio -- 
