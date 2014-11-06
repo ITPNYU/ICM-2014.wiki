@@ -35,7 +35,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Patanjali, Karthik - [Augmented Video Mirror](http://www.karthikpatanjali.com/Blogs/?p=143)
 * Holtkamp, Koen
 * Hafil Putri, Namira
-* Bratton, Nicholas - [Signal to Noise] (http://nickbratton.com/itp/computational-media/final-project-proposal/)
+* Bratton, Nicholas - [Signal to Noise] (http://nickbratton.com/itp/computational-media/signal-to-noise/)
 * Axani, Shaun - [Twitter Universe] (http://shaunaxani.com/2014/11/05/icm-final-project-proposal-the-twitter-universe/)
 * Campbell, Tanya
 * Douglass, Thea [pristhimsical] (http://thea-rae.tumblr.com/tagged/ICM)
