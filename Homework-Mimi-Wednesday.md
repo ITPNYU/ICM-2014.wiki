@@ -6,6 +6,15 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch. 
 4. Place a **copy** of your sketch folder in our class' shared dropbox folder. (Look for it in email.)
 
+## Week 10:
+* REVIEW:
+   - [Moving Points on Moving Lines Example](https://www.dropbox.com/sh/g4sse3d3qzdzc5g/AACuDx4JMxvpma0a5uDCxyxja?dl=0)
+* DO
+   - Come with working code to test on your classmates! They can be several small sketches to try out different interactions, different colors, different images. It doesn't need to be a complete experience!
+
+ASK QUESTIONS: Contribute questions below. (Name optional.) 
+   * Your Question Here
+
 ## Week 9
 * REVIEW:
    - [Videos on PVectors: 1.1-1.4](http://video.natureofcode.com/) | [Chapter 1 from Nature of Code](http://natureofcode.com/book/chapter-1-vectors/)
