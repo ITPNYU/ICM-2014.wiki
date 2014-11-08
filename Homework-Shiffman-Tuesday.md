@@ -54,7 +54,7 @@ Develop a project that uses an external data source.  For this project you shoul
 * your questions here
 
 ### Add Link Your Homework
-* ***[Ross - Typing Tutor for Stenogloves](https://github.com/rossgoodwin/typingtutor), [Maria - Marijuana, 1926 to 2013] (http://www.mariafangitp.com/2014/11/data-visualization-marijuana-1926-to-2013/), [Louis - Citibike Visualizer](http://www.louisminsky.com/?q=blog/computational-media/homework-8), Kat, [Pat - Instagram to Glitch] (https://www.dropbox.com/sh/eovxjca85yarjg3/AACdjpOvqzWgxKork93qP4Swa?dl=0), [Marce - Playing with APIs](http://www.marcesp.com/icm-homework-data-using-json/), Matt G, Sam*** (Presenters!)
+* ***[Ross - Typing Tutor for Stenogloves](https://github.com/rossgoodwin/typingtutor), [Maria - Marijuana, 1926 to 2013] (http://www.mariafangitp.com/2014/11/data-visualization-marijuana-1926-to-2013/), [Louis - Citibike Visualizer](http://www.louisminsky.com/?q=blog/computational-media/homework-8), [Kat - Twitter Rabbit Hole] (http://katsully.com/down-the-twitter-rabbit-hole-with-processing/), [Pat - Instagram to Glitch] (https://www.dropbox.com/sh/eovxjca85yarjg3/AACdjpOvqzWgxKork93qP4Swa?dl=0), [Marce - Playing with APIs](http://www.marcesp.com/icm-homework-data-using-json/), Matt G, Sam*** (Presenters!)
 * Seth, Dalit, [Minju - Photo Wall] (http://mjviviana.com/icm/345), [Matt R - Most Popular Story] (http://www.itp-mromein.com/?p=151), [Yining - Comparing Words](http://www.yining1023.com/?p=303), [Ruudy - GameDatabase](http://www.liuruudy.com/icm-week8-assignment-game-database/),
 * [Will - Observable Galaxies (Sort of)](http://www.willjfield.com/?page_id=40), [Manxue - Sales Data] (http://www.manxuew.com/?p=263), Abishek, [Jingwen - The Little Prince](http://www.jingwenzhu.com/2014/11/week8-assignment/), 
 Paul - [movie posters v1] (https://gist.github.com/paulh1am/85b16b34f06894751a09)
@@ -75,7 +75,7 @@ Develop a project that uses images and pixels.  For this project you should docu
 Note that only the names in bold on the wiki will present next week. The rest of you half will present the "data" assignment the following week. You should all complete both assignments, however, and of course you can present more if you have a question or something you really want to get feedback on. Feel free to switch with each other or e-mail me if you would like to switch.
 
 * ***Seth, Dalit, [Minju - Art Wall](http://mjviviana.com/icm/324), [Matt R - Alpha Feedback Hack & Face Scrambler] (http://www.itp-mromein.com/?p=146), [Yining - TextMirror] (http://www.yining1023.com/?p=271), [Ruudy - Color Customizer Improved](http://www.liuruudy.com/icm-week7-assignment-color-customizer-tool-improved/), Paul [bees] (http://www.pshiam-projects.net/itp/?p=77)*** (presenters!)
-* [Ross](https://www.dropbox.com/sh/dmkshnjtbw1o3yl/AABnC0x_U7Lj90LY_i39__Mia?dl=0), Maria, Louis, Kat, Pat, [Marce - Hats](http://www.marcesp.com/icm-homework-hats-opencv-face-tracking/) , Matt G, Sam
+* [Ross](https://www.dropbox.com/sh/dmkshnjtbw1o3yl/AABnC0x_U7Lj90LY_i39__Mia?dl=0), Maria, Louis, [Kat - Uncover](http://katsully.com/uncover-the-pixels/), Pat, [Marce - Hats](http://www.marcesp.com/icm-homework-hats-opencv-face-tracking/) , Matt G, Sam
 * [Will - Video Mirror (From week 5. Currently working on final.)] (http://www.willjfield.com/?p=219),[Manxue - Ink painting](http://www.manxuew.com/?p=237), Abishek, Jingwen
 
 ## Week 6
@@ -93,7 +93,7 @@ Note that only the names in bold (1/3 of the class) on the wiki will present the
 
 * ***[Will: Orbiter](http://www.willjfield.com/?p=238), [Manxue: Octopus](http://www.manxuew.com/?p=233), [Paul: disco, unfinished carz](https://www.dropbox.com/home/icm2014-shiffman-tues/week6_homework/Paul%20Hiam), Abishek, [Jingwen: Sands](http://www.jingwenzhu.com/2014/10/week6-assignment/)*** (presenters for simulation week) 
 * Seth, Dalit, Minju, Matt R, Pat, Yining, Ruudy (will present the next week, images)
-* Ross, Maria, Louis, Kat, [Marce: The Eye -unfinished](http://www.marcesp.com/icm-homework-not-finished-yet/), Matt G, Sam (will present the data week)
+* Ross, Maria, Louis, [Kat: Red Rocket](http://katsully.com/build-your-own/), [Marce: The Eye -unfinished](http://www.marcesp.com/icm-homework-not-finished-yet/), Matt G, Sam (will present the data week)
 
 ## Week 5
 Using arrays and/or ArrayLists, write a program that creates multiple instances of an object (feel free to use an object you developed previously or create something new). Here are some additional ideas if you are stuck.
