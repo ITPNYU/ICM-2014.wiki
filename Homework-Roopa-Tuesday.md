@@ -33,7 +33,7 @@ Please link your name below to your final project proposal. It's up to you to fi
    - Edson: https://medium.com/@edsonsoares/final-project-proposal-17cd84461c1e 
    - Joanna: 
    - Jaclyn:
-   - Michael: 
+   - Michael: http://www.imtheonewhodocs.com/?p=208
    - Natalia:
    - Supreet:
 
