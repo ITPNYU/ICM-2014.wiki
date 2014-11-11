@@ -29,7 +29,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Jingwen
 * Abishek
 * Sam
-* Ross
+* Ross [Fiction Generator](http://www.thehypertext.com/2014/11/11/fiction-generator/)
 * Maria [Data Viz] (http://www.mariafangitp.com/2014/11/icm-final-data-visualization/)
 * Louis
 * Seth
