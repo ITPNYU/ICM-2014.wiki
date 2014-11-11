@@ -41,7 +41,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Matt R
 * Ruudy
 * Will [Explorer](http://www.willjfield.com/?p=306)
-* Yining
+* Yining [visualizing music](http://www.yining1023.com/?p=319)
 * Manxue
 * Paul [Graffiti] (http://www.pshiam-projects.net/itp/?p=104)
 * Matt G
