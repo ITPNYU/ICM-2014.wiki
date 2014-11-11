@@ -28,7 +28,7 @@ Please link your name below to your final project proposal.  It's up to you to f
     Design ideas
     Thinking of starting with BBC (What do people think of that?) to generate the main story, how do I go about extracting the correct keywords from the headlines to use as query words in the other APIs?
 * Marce
-* Dalit
+* Dalit [Recipe Search Accompanying Allergens](http://www.onmydiskette.com/recipe-search-accompanying-allergens/) 
 * Jingwen [Big Data Rain](http://www.jingwenzhu.com/2014/11/icm-final-project-proposal-big-data-cloud/)
 * Abishek [Tennis Particles](http://shek.it/post/102351215567/visualizing-grand-slam-champions)
 * Sam [Haptic App] (http://www.itp-sadtler.com/icm-final-haptic-app/)
