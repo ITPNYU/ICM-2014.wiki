@@ -36,7 +36,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Maria [Data Viz] (http://www.mariafangitp.com/2014/11/icm-final-data-visualization/)
 * Louis [Connected 4](http://www.louisminsky.com/?q=blog/computational-media/final-idea-connected-4)
 * Seth [Wavetable Synthesizer](http://www.skranzler.com/blog/2014/11/10/the-wavetable-synthesizer/)
-* Pat
+* Pat [Glitch Toolbox](http://obsesstheprocess.com/icm/icm-finals-glitchness/)
 * Minju [Swan] (http://mjviviana.com/icm/352)
 * Matt R [3D Puppet Avatar with KinectV2] (http://www.itp-mromein.com/?p=176)
 * Ruudy [Proposal - plus example to show] (http://www.liuruudy.com/category/f14/pcomp/)
