@@ -38,7 +38,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Seth [Wavetable Synthesizer](http://www.skranzler.com/blog/2014/11/10/the-wavetable-synthesizer/)
 * Pat
 * Minju [Swan] (http://mjviviana.com/icm/352)
-* Matt R
+* Matt R [3D Puppet Avatar with KinectV2] (http://www.itp-mromein.com/?p=176)
 * Ruudy
 * Will [Explorer](http://www.willjfield.com/?p=306)
 * Yining [Visualizing Music](http://www.yining1023.com/?p=319)
