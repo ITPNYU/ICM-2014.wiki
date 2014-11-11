@@ -34,7 +34,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Sam
 * Ross [Fiction Generator](http://www.thehypertext.com/2014/11/11/fiction-generator/)
 * Maria [Data Viz] (http://www.mariafangitp.com/2014/11/icm-final-data-visualization/)
-* Louis
+* Louis [Wavetable Synthesizer](http://www.skranzler.com/blog/2014/11/10/the-wavetable-synthesizer/)
 * Seth
 * Pat
 * Minju
