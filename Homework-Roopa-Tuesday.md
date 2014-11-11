@@ -32,7 +32,7 @@ Please link your name below to your final project proposal. It's up to you to fi
    - David C.: http://www.davidcihelna.com/?p=1714
    - Edson: https://medium.com/@edsonsoares/final-project-proposal-17cd84461c1e 
    - Joanna: 
-   - Jaclyn:
+   - Jaclyn: http://www.jaclynwickham.com/?p=459
    - Michael: http://www.imtheonewhodocs.com/?p=208
    - Natalia:
    - Supreet:
