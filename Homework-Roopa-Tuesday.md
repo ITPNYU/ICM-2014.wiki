@@ -26,7 +26,7 @@ Please link your name below to your final project proposal. It's up to you to fi
 ### Get laptop and phone use out of your system before class. This is a strict lids down session.
 
 #### Post Proposal Here:
-   - AV:
+   - AV: (http://kimsehyun.kr/2012/itp/icmfinal-project-proposal/)[AV's Blog]
    - Catherine:https://catherine-rehwinkel.squarespace.com/itp-nyu/2014/11/8/m-i-n-d-m-a-p-project-proposal
    - Caroline: 
    - David C.: http://www.davidcihelna.com/?p=1714
