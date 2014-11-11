@@ -37,7 +37,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Minju
 * Matt R
 * Ruudy
-* Will
+* Will [Explorer](http://www.willjfield.com/?p=306)
 * Yining
 * Manxue
 * Paul
