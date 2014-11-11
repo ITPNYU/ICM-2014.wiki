@@ -37,7 +37,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Louis [Connected 4](http://www.louisminsky.com/?q=blog/computational-media/final-idea-connected-4)
 * Seth [Wavetable Synthesizer](http://www.skranzler.com/blog/2014/11/10/the-wavetable-synthesizer/)
 * Pat
-* Minju
+* Minju [Swan] (http://mjviviana.com/icm/352)
 * Matt R
 * Ruudy
 * Will [Explorer](http://www.willjfield.com/?p=306)
