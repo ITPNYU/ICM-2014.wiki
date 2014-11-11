@@ -43,7 +43,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Will [Explorer](http://www.willjfield.com/?p=306)
 * Yining
 * Manxue
-* Paul
+* Paul [Graffiti] (http://www.pshiam-projects.net/itp/?p=104)
 * Matt G
 
 ## Week 8
