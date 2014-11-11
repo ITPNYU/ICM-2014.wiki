@@ -30,7 +30,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Abishek
 * Sam
 * Ross
-* Maria
+* Maria [Data Viz] (http://www.mariafangitp.com/2014/11/icm-final-data-visualization/)
 * Louis
 * Seth
 * Pat
