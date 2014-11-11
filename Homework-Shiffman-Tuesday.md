@@ -23,7 +23,9 @@ Please link your name below to your final project proposal.  It's up to you to f
 
 ### Proposals
 * Name, [link](link), some questions I have about my project
-* Kat
+* Kat [Likes, Retweets, and Karma: News in the 21st Century](http://katsully.com/?p=315)
+    What news/social media sources do you think I should use?
+    Design ideas
 * Marce
 * Dalit
 * Jingwen
