@@ -35,7 +35,7 @@ Please link your name below to your final project proposal. It's up to you to fi
    - Jaclyn: http://www.jaclynwickham.com/?p=459
    - Michael: http://www.imtheonewhodocs.com/?p=208
    - Natalia:
-   - Supreet:
+   - Supreet: http://www.sm-itp.com/?p=384
 
 ### Week 8
 * READ:
