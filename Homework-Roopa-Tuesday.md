@@ -28,7 +28,7 @@ Please link your name below to your final project proposal. It's up to you to fi
 #### Post Proposal Here:
    - AV: [AV's Blog](http://kimsehyun.kr/2012/itp/icmfinal-project-proposal/)
    - Catherine:https://catherine-rehwinkel.squarespace.com/itp-nyu/2014/11/8/m-i-n-d-m-a-p-project-proposal
-   - Caroline: 
+   - Caroline: http://www.crispythought.com/icm-wk9-final-project-proposal/
    - David C.: http://www.davidcihelna.com/?p=1714
    - Edson: https://medium.com/@edsonsoares/final-project-proposal-17cd84461c1e 
    - Joanna: 
