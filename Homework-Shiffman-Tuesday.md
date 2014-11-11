@@ -39,7 +39,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Pat
 * Minju [Swan] (http://mjviviana.com/icm/352)
 * Matt R [3D Puppet Avatar with KinectV2] (http://www.itp-mromein.com/?p=176)
-* Ruudy
+* Ruudy [Proposal - plus example to show] (http://www.liuruudy.com/category/f14/pcomp/)
 * Will [Explorer](http://www.willjfield.com/?p=306)
 * Yining [Visualizing Music](http://www.yining1023.com/?p=319)
 * Manxue
