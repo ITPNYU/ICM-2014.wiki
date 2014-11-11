@@ -42,7 +42,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Ruudy [Proposal - plus example to show] (http://www.liuruudy.com/category/f14/pcomp/)
 * Will [Explorer](http://www.willjfield.com/?p=306)
 * Yining [Visualizing Music](http://www.yining1023.com/?p=319)
-* Manxue
+* Manxue[Drink your paintings](http://www.manxuew.com/?p=306)
 * Paul [Graffiti] (http://www.pshiam-projects.net/itp/?p=104)
 * Matt G
 
