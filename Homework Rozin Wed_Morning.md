@@ -15,9 +15,9 @@ The testing will follow a "speed-dating" format.   The class will be divided int
 
 
 
-### Break 10:10-10:30
+### Break 10:20-10:35
 
-### Group B Presenters 10:30 - 11:40
+### Group B Presenters 10:35 - 11:45
 * Backhus, Jordan
 * Zhou, Kaini 
 * Tal, Maya 
@@ -26,7 +26,7 @@ The testing will follow a "speed-dating" format.   The class will be divided int
 * Mou, Xiaolong
 * Mulase, Yurika 
 
-### 11:40: Course Evaluations
+### 11:45: Course Evaluations
 
 
 
