@@ -8,16 +8,16 @@ The testing will follow a "speed-dating" format.   The class will be divided int
 * Liu, Chang
 * Sarioglu, Danara
 * Huang, Heqing
-* Uy, Hubert
+* Uy, Hubert (absent?)
 * Wilson, Jessica 
 * Peake, Justin 
-
+* Patanjali, Karthik
 
 
 ### Break 4:40-4:55
 
 ### Group B Presenters 4:55 - 5:05
-* Patanjali, Karthik
+
 * Holtkamp, Koen
 * Hafil Putri, Namira
 * Bratton, Nicholas 
