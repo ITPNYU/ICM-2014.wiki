@@ -7,7 +7,7 @@ The testing will follow a "speed-dating" format.   The class will be divided int
 * Kim, Boram  (absent?)
 * Liu, Chang
 * Sarioglu, Danara
-* Huang, Heqing
+* Rubin Huang, Heqing
 * Uy, Hubert (absent?)
 * Wilson, Jessica 
 * Peake, Justin 
