@@ -14,10 +14,10 @@ It's up to you to design your "user testing".  It can mean something different f
 If you are not sure how to design your testing, e-mail me or come and see me and we'll discuss.
 
 ### Group A Presenters: 12:10 - 1:25
-* Song, Nick, Cole, Binyao, Soni, Upasana/Martin, Tommy
+* Song, Nick, Cole, Binyao, Soni, Upasana/Martin
 
 ### Group B Presenters: 1:50 - 3:05
-* AJ, Rebecca, Martin, Marc, Brady, Xi, Melissa
+* AJ, Rebecca, Marc, Brady, Xi, Melissa, Tommy
 
 ## Final Project Proposals
 Please link your name below to your final project proposal.  It's up to you to figure out how to best demonstrate your idea, but I suggest you include the following:
