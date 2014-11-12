@@ -1,3 +1,34 @@
+## User Testing
+The testing will follow a "speed-dating" format.   The class will be divided into two groups and we'll do two rounds.  For each round half the students will set up on a laptop in the class room and the other half will "view" or "interact with" or "listen to" your project for ~10 minutes.   We'll rotate so that all 7 "testers" will try each project and provide feedback.
+
+
+
+### Group A Presenters: 9:10 - 10:20
+* David
+* Hellyn
+* John
+* Azure
+* Jaewoong/Ilwon
+
+### Break 10:10-10:30
+
+### Group B Presenters 10:30 - 11:40
+* Ziv
+* Erin
+* Haylee
+* Pedro/Alejandra
+
+### 1:45: Course Evaluations
+
+
+
+
+
+
+
+
+
+
 ### Guidelines
 
 * Each week you must complete two items for your homework.
