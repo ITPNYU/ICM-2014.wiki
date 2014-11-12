@@ -4,21 +4,29 @@ The testing will follow a "speed-dating" format.   The class will be divided int
 
 
 ### Group A Presenters: 9:10 - 10:20
-* David
-* Hellyn
-* John
-* Azure
-* Jaewoong/Ilwon
+* O'Connell, Ainsley 
+* Pickard, Craig 
+* Bojko, Daria 
+* Paez, Isabel
+* Wasserman, Jacob 
+* Marins Costa, João Pedro 
+* Han, Jonathan 
+
+
+
 
 ### Break 10:10-10:30
 
 ### Group B Presenters 10:30 - 11:40
-* Ziv
-* Erin
-* Haylee
-* Pedro/Alejandra
+* Backhus, Jordan
+* Zhou, Kaini 
+* Tal, Maya 
+* Kuba, Renata 
+* Gao, Xi
+* Mou, Xiaolong
+* Mulase, Yurika 
 
-### 1:45: Course Evaluations
+### 11:40: Course Evaluations
 
 
 
