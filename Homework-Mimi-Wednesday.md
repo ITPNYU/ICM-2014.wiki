@@ -6,6 +6,21 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch. 
 4. Place a **copy** of your sketch folder in our class' shared dropbox folder. (Look for it in email.)
 
+## Week 11:
+   * [Suggested Guidelines](https://github.com/ITPNYU/ICM-2014/wiki/Final-Project-Presentation-Guidelines)
+   * [Kinect Examples from Class](https://www.dropbox.com/sh/qopzczsly3z69h2/AABVFmviIlHKuW0QQMdvF_Uba?dl=0)
+### Add Your Homework
+   * Your Name -- [Link Here](http://itp.nyu.edu/~dts204/icm2011/week1/).
+   * Changyeon -- 
+   * In Young -- 
+   * Luke  -- 
+   * Oryan -- 
+   * Sergio -- 
+   * Teresa -- 
+   * Tigran --
+   * Shiloh -- 
+   * Yifan  -- 
+   * Zhen -- 
 ## Week 10:
 * REVIEW:
    - [Moving Points on Moving Lines Example](https://www.dropbox.com/sh/g4sse3d3qzdzc5g/AACuDx4JMxvpma0a5uDCxyxja?dl=0)
