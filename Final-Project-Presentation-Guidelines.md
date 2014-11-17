@@ -5,6 +5,11 @@
    * Physical object. Where does it live? In a gallery? On your desk? In your pocket?
    * Full room installation?
 
+### Describe your user / audience.
+   * Regular new media art gallery goers.
+   * General commuting public that passes through Grand Central Station.
+   * ITP students trying to build stuff.
+
 ### How will people know how to engage?
    * Just by looking at it?
    * Written instructions?
