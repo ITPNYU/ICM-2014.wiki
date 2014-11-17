@@ -1,9 +1,12 @@
 ###  Title
 
 ### Describe the setting for how people will encounter and engage with your project. 
-   * Browser? Mobile app? What's the context? Learning materials? Game? Went viral? 
-   * Physical object. Where does it live? In a gallery? On your desk? In your pocket?
+   * Browser? Mobile app?
+      * What's the context? Learning materials? Game? Went viral? Search?
+   * If it's a physical object. 
+      * Where does it live? In a gallery? On your desk? In your pocket?
    * Full room installation?
+      * Describe the room to us.
 
 ### Describe your user / audience.
    * Regular new media art gallery goers.
