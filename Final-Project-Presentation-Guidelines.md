@@ -9,6 +9,7 @@
    * Regular new media art gallery goers.
    * General commuting public that passes through Grand Central Station.
    * ITP students trying to build stuff.
+   * Just me, in the context of...?
 
 ### How will people know how to engage?
    * Just by looking at it?
