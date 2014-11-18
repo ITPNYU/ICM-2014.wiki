@@ -31,7 +31,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Andy Sahlstrom --[Motion sense and control ](http://www.abstract-assembly.com/?p=192)
 * Francisco Ramirez -- [Processing to OF] (http://www.fracoix.com/icm/2014/11/4/9-generative-gesltaltung-of-translation)
 * Brett Stiller -- 
-* Ashley Cortez -- 
+* Ashley Cortez -- [Snoopi] (http://www.ashleyaplomb.com/2014/11/snoopi-the-data-sniffing-dog/)
 * Melissa Felderman -- 
 * Joseph Mango -- 
 * Gabriel Andrade --
