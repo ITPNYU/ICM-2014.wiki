@@ -38,7 +38,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Ava Huang -- [VJ Music player] (http://www.imavahuang.com/?p=320)
 * Greg Housset -- [Well Tap] (http://www.madebygreg.co/icm-final-project-proposal-well-tap/)
 * Jiashan Wu -- 
-* Hugo  -- 
+* Hugo  -- [MineGame] (http://hugoluc.com/?p=142)
 
 ## Week 8
 Develop a project that uses an external data source.  For this project you should document your work in a blog post (and link below) in addition to creating the Processing sketch. You can present in class using your laptop or put your sketch into dropbox.  Here are some ideas:
