@@ -18,7 +18,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Oryan -- 
    * Sergio -- 
    * Teresa -- 
-   * Tigran --
+   * Tigran -- [InspireMe] (http://itp.openthy.com/icm/2014/11/20/quote-generator-icm-final)
    * Shiloh -- 
    * Yifan  -- 
    * Zhen -- 
