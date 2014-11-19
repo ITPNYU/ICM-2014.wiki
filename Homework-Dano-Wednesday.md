@@ -28,7 +28,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Magdalena -- [Inner Polaroid] (http://www.magdalenakovarik-itp.com/?p=364)
 * Nikolaj -- 
 * Crystal Brusch -- [Noise City] (http://www.playlevelone.com/?p=242)
-* Andy Sahlstrom --[Motion sense and control ](http://www.abstract-assembly.com/?p=192)
+* Andy Sahlstrom --[Motion sense and control ](http://www.abstract-assembly.com)
 * Francisco Ramirez -- [Processing to OF] (http://www.fracoix.com/icm/2014/11/4/9-generative-gesltaltung-of-translation)
 * Brett Stiller -- 
 * Ashley Cortez -- [Snoopi] (http://www.ashleyaplomb.com/2014/11/snoopi-the-data-sniffing-dog/)
