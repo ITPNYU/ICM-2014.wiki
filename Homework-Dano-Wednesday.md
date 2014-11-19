@@ -1,3 +1,23 @@
+## Documentation
+You will not receive a passing grade for the ICM without good documentation of your final project.  You will be glad you did this.  At a minimum you need a image and a description.  Better is video and some description of your journey. A link to your code is required but you might want to make that separate if it is on your portfolio blog.
+
+### Final Project Documentation
+* Magdalena --
+* Nikolaj -- 
+* Crystal Brusch -- 
+* Andy Sahlstrom --
+* Francisco Ramirez -- 
+* Brett Stiller -- 
+* Ashley Cortez --
+* Melissa Felderman -- 
+* Joseph Mango -- 
+* Gabriel Andrade --
+* Ava Huang -- 
+* Greg Housset --
+* Jiashan Wu -- 
+* Hugo  --
+
+
 ### Guidelines
 A big part of learning at ITP is learning from each other. So share your work and in exchange you'll get to see everyone else's!
 
@@ -9,7 +29,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ## Final Project Proposals
 Please link your name below to your final project proposal.  It's up to you to figure out how to best demonstrate your idea, but I suggest you include the following:
 
-###Get Laptop and phone use out of your system before class.  This is astrict lids down session.
+###Get Laptop and phone use out of your system before class.  This is a strict lids down session.
 
 * Title
 * One sentence "What is it"?
