@@ -184,7 +184,7 @@ Andy- I have a idifficult time understanding how classes and arrays work.  I am 
 ### Add Your Homework
 * Joseph Mango -- [classes](http://jmangoitp.com/experiments-with-classes/)
 * Brett Stiller -- 
-* Ashley Cortez -- 
+* Ashley Cortez -- [Hugo's Particle] (http://www.ashleyaplomb.com/2014/11/week-5-hugos-particle/)
 * Melissa Felderman -- [classes] (https://drive.google.com/a/nyu.edu/folderview?id=0BxteigeP9912R3JUazZKdDZCbGM&usp=sharing)
 * Crystal Brusch -- 
 * Gabriel Andrade --[Armagedon](http://www.gandradep.com/wp-admin/post.php?post=141&action=edit&message=6)
