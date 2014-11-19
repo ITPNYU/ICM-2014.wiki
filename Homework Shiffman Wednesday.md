@@ -23,7 +23,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Upasana --
 * Melissa --
 * Binyao -- 
-* Rebecca --
+* Rebecca -- [Visually Similar Images (Presentation Download Link)] (https://www.dropbox.com/s/g78u7b3wmfltfoc/visuallysimilar_ICMfinal_fall2014.pdf?dl=0)
 * Soni -- 
 * Sehwan -- [FOUR SEASONS] (http://thinkingclay.com/index.php/final-project_fourseasons)
 * Martin --
