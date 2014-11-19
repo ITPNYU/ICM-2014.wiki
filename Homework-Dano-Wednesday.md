@@ -92,7 +92,7 @@ Develop a project that uses images and pixels.
 * Andy Sahlstrom -- [rainy day] (http://www.abstract-assembly.com/?p=170)
 * Francisco Ramirez -- 
 * Brett Stiller --
-* Ashley Cortez -- 
+* Ashley Cortez -- [Oh Lisa] (http://www.ashleyaplomb.com/2014/11/week-7-pixels-and-picchas/)
 * Melissa Felderman -- 
 * Joseph Mango -- 
 * Gabriel Andrade --[patience and you'll see you](http://www.gandradep.com/?p=182)
