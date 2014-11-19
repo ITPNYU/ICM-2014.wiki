@@ -6,7 +6,7 @@
 * Bojko, Daria 
 * Paez, Isabel
 * Wasserman, Jacob 
-* Marins Costa, João Pedro -- (http://blog.costajoao.com/subs/icm/icm-final-project/)
+* Marins Costa, João Pedro -- [fim] (http://blog.costajoao.com/subs/icm/icm-final-project/)
 * Han, Jonathan 
 * Backhus, Jordan
 * Zhou, Kaini 
