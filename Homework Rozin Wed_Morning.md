@@ -1,3 +1,22 @@
+## Documentation
+
+### LINKS TO FINAL PROJECT DOCUMENTATION
+* O'Connell, Ainsley 
+* Pickard, Craig 
+* Bojko, Daria 
+* Paez, Isabel
+* Wasserman, Jacob 
+* Marins Costa, João Pedro 
+* Han, Jonathan 
+* Backhus, Jordan
+* Zhou, Kaini 
+* Tal, Maya 
+* Kuba, Renata 
+* Gao, Xi
+* Mou, Xiaolong
+* Mulase, Yurika 
+
+
 ## User Testing
 The testing will follow a "speed-dating" format.   The class will be divided into two groups and we'll do two rounds.  For each round half the students will set up on a laptop in the class room and the other half will "view" or "interact with" or "listen to" your project for ~10 minutes.   We'll rotate so that all 7 "testers" will try each project and provide feedback.
 
