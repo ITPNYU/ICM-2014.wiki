@@ -128,7 +128,7 @@ Using arrays, write a program that creates multiple instances of an object (feel
 * Andy Sahlstrom --[voltage meter] (http://www.abstract-assembly.com)
 * Francisco Ramirez -- [Data Vis Redesign] (http://www.fracoix.com/icm/2014/10/15/6data-visualization-redesign)
 * Brett Stiller -- [color a classic] (http://brettstiller.xyz/?p=315)
-* Ashley Cortez -- 
+* Ashley Cortez -- [peace be with me & you] (http://www.ashleyaplomb.com/2014/11/week-6-arrays-objects/)
 * Melissa Felderman -- [fuzzy color] (http://www.feldiblog.com/?p=206)
 * Joseph Mango -- [Sound Reaction](http://jmangoitp.com/sound-reaction/)
 * Gabriel Andrade --[dusk till dawn](http://www.gandradep.com/?p=166)
