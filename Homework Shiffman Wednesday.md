@@ -25,11 +25,11 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Binyao -- 
 * Rebecca --
 * Soni -- 
-* Sehwan --
+* Sehwan -- [FOUR SEASONS] (http://thinkingclay.com/index.php/final-project_fourseasons)
 * Martin --
 * Cole -- 
 * BREAK
-* Tommy --[Glitch Toolbox]
+* Tommy -- [Glitch Toolbox]
 * Song -- [ITP Project Improv: NYT Most Shared Ed] (http://www.songhitp.com/?p=368)
 * AJ --
 * Xi --
