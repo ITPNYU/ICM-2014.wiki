@@ -6,7 +6,7 @@ You will not receive a passing grade for the ICM without good documentation of y
 * Nikolaj -- 
 * Crystal Brusch -- 
 * Andy Sahlstrom --
-* Francisco Ramirez -- 
+* Francisco Ramirez -- [Processing to OF] (https://fraco.squarespace.com/config#collectionId=540dcb43e4b0bf848359802a)
 * Brett Stiller -- 
 * Ashley Cortez --
 * Melissa Felderman -- 
