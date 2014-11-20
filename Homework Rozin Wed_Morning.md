@@ -11,7 +11,7 @@
 * Backhus, Jordan
 * Zhou, Kaini 
 * Tal, Maya 
-* Kuba, Renata 
+* Kuba, Renata -- Tim Burton Factory (http://www.renatakuba.com/?cat=3)
 * Gao, Xi
 * Mou, Xiaolong
 * Mulase, Yurika 
