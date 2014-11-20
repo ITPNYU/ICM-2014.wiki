@@ -14,7 +14,7 @@ You will not receive a passing grade for the ICM without good documentation of y
 * Gabriel Andrade --
 * Ava Huang -- 
 * Greg Housset --
-* Jiashan Wu -- 
+* Jiashan Wu -- [Snoopi](http://itp.fromjia.com/?p=365)
 * Hugo  --
 
 
