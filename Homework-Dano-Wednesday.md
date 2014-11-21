@@ -12,7 +12,7 @@ You will not receive a passing grade for the ICM without good documentation of y
 * Melissa Felderman -- 
 * Joseph Mango -- 
 * Gabriel Andrade --
-* Ava Huang -- 
+* Ava Huang -- [Parallel Universe](http://www.imavahuang.com/?p=446#more-446)
 * Greg Housset --
 * Jiashan Wu -- [Snoopi](http://itp.fromjia.com/?p=365)
 * Hugo  --
