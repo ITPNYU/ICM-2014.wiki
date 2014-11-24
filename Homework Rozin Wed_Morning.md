@@ -12,7 +12,7 @@
 * Zhou, Kaini 
 * Tal, Maya 
 * Kuba, Renata -- [Tim Burton Factory] (http://www.renatakuba.com/?cat=3)
-* Gao, Xi
+* Gao, Xi --[White Jade 3D Rendering] (http://streamgao.com/?p=640)
 * Mou, Xiaolong
 * Mulase, Yurika 
 
