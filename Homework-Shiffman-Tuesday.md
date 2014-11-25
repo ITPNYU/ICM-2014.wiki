@@ -6,6 +6,40 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch. 
 4. Place a **copy** of your sketch folder in our class' shared dropbox folder. (Look for it in email.)
 
+## Final Project Documentation
+* Please post your final project documentation to a web page (blog post is fine) and link next to your name below.
+* In class presentations will be approximately 7 minutes each (including questions and comments).
+* It's up to you to figure out how to best document your project, but I suggest you include the following:
+    * Title
+    * Brief written description
+    * Visual Documentation: web applet, images, video, etc.
+    * References: links to related projects, code samples, etc.
+    * Source code (please cite your sources in the code comments)
+
+### Final Projects
+* This is the arbitrary randomized order, please shuffle your names as you wish.
+* If you are presenting outside of room 50, please indicate below.
+* Will
+* Dalit
+* Kat
+* Maria
+* Pat
+* Jingwen
+* Sam
+* Seth
+* Abishek
+* Matt R
+* BREAK
+* Ross
+* Marce
+* Minju
+* Louis
+* Matt G
+* Manxue
+* Paul
+* Yining
+* Ruudy
+
 ## Final Project User Testing
 The testing will follow a "speed-dating" format.   The class will be divided into two groups and we'll do two rounds.  For each round half the students will set up on a laptop in the class room and the other half will "view" or "interact with" or "listen to" your project for ~7 minutes.   We'll rotate so that all "testers" will try each project and provide feedback.
 
