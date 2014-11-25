@@ -24,7 +24,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Kat
 * Maria
 * Pat
-* Jingwen
+* Jingwen[Please interact with the Big Data Cloud](http://goo.gl/forms/lScqsyzdvC)
 * Sam
 * Seth
 * Abishek
