@@ -34,7 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Marce
 * Minju
 * Louis
-* Matt G
+* Matt G - [Shutterscrape] (http://www.mattgoral-itp.com/?p=57)
 * Manxue
 * Paul
 * Yining
