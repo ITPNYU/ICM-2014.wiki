@@ -9,7 +9,7 @@
 * Marins Costa, João Pedro -- [fim] (http://blog.costajoao.com/subs/icm/icm-final-project/)
 * Han, Jonathan 
 * Backhus, Jordan
-* Zhou, Kaini 
+* Zhou, Kaini --[painter] (http://www.kainizhou.me/?p=147)
 * Tal, Maya 
 * Kuba, Renata -- [Tim Burton Factory] (http://www.renatakuba.com/?cat=3)
 * Gao, Xi --[White Jade 3D Rendering] (http://streamgao.com/?p=640)
