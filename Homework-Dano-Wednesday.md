@@ -74,7 +74,7 @@ Develop a project that uses an external data source.  For this project you shoul
 
 #### Post Your Homework Here:
 * Magdalena -- [the word counts] (http://www.magdalenakovarik-itp.com/?cat=12)
-* Nikolaj -- 
+* Nikolaj -- [Manhattan News] (http://nikolajpetersen.com/?p=169)
 * Crystal Brusch -- [repetition as explanation] (http://www.playlevelone.com/?p=199)
 * Andy Sahlstrom -- 
 * Francisco Ramirez -- 
@@ -107,7 +107,7 @@ Develop a project that uses images and pixels.
 * Why oh why?
 #### Post Your Homework Here:
 * Magdalena -- [still the Array] (http://www.magdalenakovarik-itp.com/?p=292)
-* Nikolaj -- 
+* Nikolaj -- [Corn Manhattan] (http://nikolajpetersen.com/?p=160)
 * Crystal Brusch -- [lo-fi] (http://www.playlevelone.com/?p=180)
 * Andy Sahlstrom -- [rainy day] (http://www.abstract-assembly.com/?p=170)
 * Francisco Ramirez -- 
@@ -143,7 +143,7 @@ Using arrays, write a program that creates multiple instances of an object (feel
 
 #### Post Your Homework Here:
 * Magdalena --
-* Nikolaj -- 
+* Nikolaj -- [Walking NYC] (http://nikolajpetersen.com/?p=118)
 * Crystal Brusch -- 
 * Andy Sahlstrom --[voltage meter] (http://www.abstract-assembly.com)
 * Francisco Ramirez -- [Data Vis Redesign] (http://www.fracoix.com/icm/2014/10/15/6data-visualization-redesign)
