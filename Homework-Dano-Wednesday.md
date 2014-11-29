@@ -3,7 +3,7 @@ You will not receive a passing grade for the ICM without good documentation of y
 
 ### Final Project Documentation
 * Magdalena --
-* Nikolaj -- 
+* Nikolaj -- [SpeadRead through today's local news in Manhattan] (http://nikolajpetersen.com/?p=201)
 * Crystal Brusch -- 
 * Andy Sahlstrom --
 * Francisco Ramirez -- [Processing to OF] (https://fraco.squarespace.com/icm/2014/11/20/10translated-code)
