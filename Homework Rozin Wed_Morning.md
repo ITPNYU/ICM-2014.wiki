@@ -2,7 +2,7 @@
 
 ### LINKS TO FINAL PROJECT DOCUMENTATION
 * O'Connell, Ainsley 
-* Pickard, Craig 
+* Pickard, Craig [Viral] (http://www.craigwentdigital.com/projects/viral-a-real-time-data-visualisation-tool/)
 * Bojko, Daria 
 * Paez, Isabel
 * Wasserman, Jacob 
