@@ -94,7 +94,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Tal, Maya -- [Tokyo Escape] (http://www.mayamoosh.com/?p=189)
 * Kuba, Renata -- [Burton Style Factory] (http://www.renatakuba.com/?p=136)
 * Gao, Xi
-* Mou, Xiaolong
+* Mou, Xiaolong -- [Be Water] (http://xiaolongmou.com/icmfinalproject/)
 * Mulase, Yurika -- [DrawMidi] (http://www.yurikamulase.com/?p=390)
 
 
