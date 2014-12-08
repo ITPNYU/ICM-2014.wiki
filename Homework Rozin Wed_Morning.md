@@ -13,7 +13,7 @@
 * Tal, Maya 
 * Kuba, Renata -- [Tim Burton Factory] (http://www.renatakuba.com/?cat=3)
 * Gao, Xi --[White Jade 3D Rendering] (http://streamgao.com/?p=640)
-* Mou, Xiaolong
+* Mou, Xiaolong -- [Be Water] (http://xiaolongmou.com/icmfinalproject/)
 * Mulase, Yurika  -- [DrawMidi] (http://www.yurikamulase.com/icm-final-project-drawmidi/)
 
 
