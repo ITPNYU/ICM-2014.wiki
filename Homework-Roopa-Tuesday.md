@@ -5,6 +5,22 @@ Each week you must do the following:
 2. Post documentation of your work. Something visual + your code. e.g. Blog post with code, screenshots, video, or [a web version](#js) of your sketch. 
 3. Place a **copy** of your sketch folder in our class' shared dropbox folder. (I will send a link via email.)
 
+### Final Project Documentation
+
+Post a link to your final project documentation here by **Friday, December 12**.
+
+- AV:
+- Caroline:
+- Catherine:
+- David:
+- Edson:
+- Jaclyn:
+- Joanna:
+- Michael:
+- Natalia:
+- Supreet:
+
+
 ### WEEK 9
 
 ###Final Project Proposals
