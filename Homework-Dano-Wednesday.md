@@ -13,7 +13,7 @@ You will not receive a passing grade for the ICM without good documentation of y
 * Joseph Mango -- [3D Maze in processing](http://jmangoitp.com/icm-final-3d-maze-in-processing/) 
 * Gabriel Andrade --
 * Ava Huang -- [Parallel Universe](http://www.imavahuang.com/?p=446#more-446)
-* Greg Housset --
+* Greg Housset -- [Save Water](http://www.madebygreg.co/well-tap-dashboard-icm-final/)
 * Jiashan Wu -- [Snoopi](http://itp.fromjia.com/?p=365)
 * Hugo  -- [MineGame] (http://hugoluc.com/?p=142)
 
