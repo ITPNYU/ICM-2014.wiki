@@ -8,7 +8,7 @@ You will not receive a passing grade for the ICM without good documentation of y
 * Andy Sahlstrom --
 * Francisco Ramirez -- [Processing to OF] (https://fraco.squarespace.com/icm/2014/11/20/10translated-code)
 * Brett Stiller -- 
-* Ashley Cortez --
+* Ashley Cortez -- [Snoopi](http://itp.fromjia.com/?p=365)
 * Melissa Felderman -- [Drawing Booth] (http://www.feldiblog.com/?p=395)
 * Joseph Mango -- [3D Maze in processing](http://jmangoitp.com/icm-final-3d-maze-in-processing/) 
 * Gabriel Andrade --
