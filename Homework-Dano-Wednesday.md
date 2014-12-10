@@ -2,7 +2,7 @@
 You will not receive a passing grade for the ICM without good documentation of your final project.  You will be glad you did this.  At a minimum you need a image and a description.  Better is video and some description of your journey. A link to your code is required but you might want to make that separate if it is on your portfolio blog.
 
 ### Final Project Documentation
-* Magdalena --
+* Magdalena -- [FaceHacks()] (http://www.magdalenakovarik-itp.com/?p=416)
 * Nikolaj -- [SpeadRead through today's local news in Manhattan] (http://nikolajpetersen.com/?p=201)
 * Crystal Brusch -- [Noise City Coda] (http://www.playlevelone.com/?p=290)
 * Andy Sahlstrom --
