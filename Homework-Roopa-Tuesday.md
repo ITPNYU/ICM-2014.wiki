@@ -12,7 +12,7 @@ Post a link to your final project documentation here by **Friday, December 12**.
 - AV:
 - Caroline:
 - Catherine:[Blog Post] (https://catherine-rehwinkel.squarespace.com/itp-nyu/2014/11/25/icm-final-documentation-m-i-n-d-m-a-p-demo-proto-10)
-- David:
+- David:http://www.davidcihelna.com/category/fall2014/icm/
 - Edson:
 - Jaclyn:
 - Joanna:
