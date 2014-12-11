@@ -27,7 +27,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Soni -- 
 * Sehwan -- [FOUR SEASONS] (http://thinkingclay.com/index.php/final-project_fourseasons)
 * Martin --
-* Cole -- 
+* Cole -- [pixelFall] (http://itp.coleorloff.com/fall-2014/icm/pixelfall/)
 * BREAK
 * Tommy -- [Glitch Toolbox] (http://www.tommypayne.org/?p=492)
 * Song -- [ITP Project Improv: NYT Most Shared Ed] (http://www.songhitp.com/?p=368)
