@@ -19,7 +19,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Final Projects
 * This is the arbitrary randomized order, please shuffle your names as you wish.
 * If you are presenting outside of room 50, please indicate below.
-* Will
+* Will [Explorer] (http://www.willjfield.com/?p=382)
 * Dalit
 * Kat
 * Maria [Marijuana Data Viz] (http://www.mariafangitp.com/?p=366)
