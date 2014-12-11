@@ -31,7 +31,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Matt R
 * BREAK
 * Ross - Fiction Generator: [Blog Posts](http://www.thehypertext.com/tag/fiction-generator/) + [Web App](http://www.fictiongenerator.com)
-* Marce
+* Marce - [Posture Corrector](http://www.marcesp.com/icmphysical-computing-final-project/)
 * Minju - [Swans] (http://mjviviana.com/icm/377)
 * Louis
 * Matt G - [Shutterscrape] (http://www.mattgoral-itp.com/?p=57)
