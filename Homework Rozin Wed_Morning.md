@@ -1,7 +1,7 @@
 ## Documentation
 
 ### LINKS TO FINAL PROJECT DOCUMENTATION
-* O'Connell, Ainsley 
+* O'Connell, Ainsley [Wild Iris] (http://www.ainsleyoc.com/comp-media/icm-final-reading-wild-iris-out-loud/)
 * Pickard, Craig [Viral] (http://www.craigwentdigital.com/projects/viral-a-real-time-data-visualisation-tool/)
 * Bojko, Daria 
 * Paez, Isabel
