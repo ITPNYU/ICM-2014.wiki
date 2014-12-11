@@ -37,7 +37,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Matt G - [Shutterscrape] (http://www.mattgoral-itp.com/?p=57)
 * Manxue
 * Paul
-* Yining
+* Yining - [Already Home] (http://www.yining1023.com/?p=386)
 * Ruudy
 
 ## Final Project User Testing
