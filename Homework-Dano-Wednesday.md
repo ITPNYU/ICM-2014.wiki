@@ -5,7 +5,7 @@ You will not receive a passing grade for the ICM without good documentation of y
 * Magdalena -- [FaceHacks()] (http://www.magdalenakovarik-itp.com/?p=416)
 * Nikolaj -- [SpeadRead through today's local news in Manhattan] (http://nikolajpetersen.com/?p=201)
 * Crystal Brusch -- [Noise City Coda] (http://www.playlevelone.com/?p=290)
-* Andy Sahlstrom --
+* Andy Sahlstrom --[face tracking photos] (http://www.abstract-assembly.com/?p=213)
 * Francisco Ramirez -- [Processing to OF] (https://fraco.squarespace.com/icm/2014/11/20/10translated-code)
 * Brett Stiller -- [Independant Particle System] (http://brettstiller.xyz/?p=424) & [Video] (http://brettstiller.xyz/?p=427)
 * Ashley Cortez -- I revisited all Past Assignments and early help on [Snoopi](http://itp.fromjia.com/?p=365)
