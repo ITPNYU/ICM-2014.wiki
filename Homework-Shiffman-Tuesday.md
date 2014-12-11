@@ -22,7 +22,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Will
 * Dalit
 * Kat
-* Maria [Marijuana Article Count] (http://www.mariafangitp.com/?p=366)
+* Maria [Marijuana Data Viz] (http://www.mariafangitp.com/?p=366)
 * Pat
 * Jingwen-[Please interact with the Big Data Cloud](http://goo.gl/forms/lScqsyzdvC)
 * Sam
