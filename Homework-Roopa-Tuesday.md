@@ -16,7 +16,7 @@ Post a link to your final project documentation here by **Friday, December 12**.
 - Edson:
 - Jaclyn:
 - Joanna:
-- Michael:
+- Michael: http://www.imtheonewhodocs.com/?p=251
 - Natalia:
 - Supreet:
 
