@@ -18,7 +18,7 @@ Post a link to your final project documentation here by **Friday, December 12**.
 - Joanna:
 - Michael: http://www.imtheonewhodocs.com/?p=251
 - Natalia:
-- Supreet:
+- Supreet: http://www.sm-itp.com/?p=427
 
 
 ### WEEK 9
