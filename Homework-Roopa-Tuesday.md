@@ -9,7 +9,7 @@ Each week you must do the following:
 
 Post a link to your final project documentation here by **Friday, December 12**.
 
-- AV:
+- AV:[AV] (http://kimsehyun.kr/2012/itp/icmfinal-project-proposal/)
 - Caroline:
 - Catherine:[Blog Post] (https://catherine-rehwinkel.squarespace.com/itp-nyu/2014/11/25/icm-final-documentation-m-i-n-d-m-a-p-demo-proto-10)
 - David:http://www.davidcihelna.com/category/fall2014/icm/
