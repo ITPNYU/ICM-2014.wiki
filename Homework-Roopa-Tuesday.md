@@ -15,7 +15,7 @@ Post a link to your final project documentation here by **Friday, December 12**.
 - David:http://www.davidcihelna.com/category/fall2014/icm/
 - Edson: https://medium.com/@edsonsoares/would-you-dare-vogue-d134247c82be
 - Jaclyn:[Blog Post] (http://www.jaclynwickham.com/?p=497)
-- Joanna:[http://www.iamjoanna.com/blog/?p=261](BRANCH)
+- Joanna: http://www.iamjoanna.com/blog/?p=261
 - Michael: http://www.imtheonewhodocs.com/?p=251
 - Natalia:
 - Supreet: http://www.sm-itp.com/?p=427
