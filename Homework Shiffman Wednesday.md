@@ -33,7 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Song -- [ITP Project Improv: NYT Most Shared Ed] (http://www.songhitp.com/?p=368)
 * AJ --
 * Xi --[SNOOPING EYES] (http://www.ellenxiliu.com/?p=334)
-* Martin -- 
+* Martin -- [Cultural Events in New York City](http://www.martsromero.com/icm-x-nm-remix-data-viz-of-cultural-events-in-new-york-city/)
 * Marc -- 
 * Brady -- 
 
