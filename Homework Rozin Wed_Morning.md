@@ -7,7 +7,7 @@
 * Paez, Isabel
 * Wasserman, Jacob 
 * Marins Costa, João Pedro -- [fim] (http://blog.costajoao.com/subs/icm/icm-final-project/)
-* Han, Jonathan 
+* Han, Jonathan -- [Pixelized Rorschach] (http://www.jonathanhanitp.com/pixelized-rorschach-icm-final-documentation/)
 * Backhus, Jordan
 * Zhou, Kaini --[painter] (http://www.kainizhou.me/?p=147)
 * Tal, Maya 
