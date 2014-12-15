@@ -35,7 +35,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Minju - [Swans] (http://mjviviana.com/icm/377)
 * Louis
 * Matt G - [Shutterscrape] (http://www.mattgoral-itp.com/?p=57)
-* Manxue
+* Manxue-[Final Documentary](http://www.manxuew.com/?p=434)
 * Paul - [digital graffiti wall] (http://bit.ly/1z1Uxuy)
 * Yining - [Already Home] (http://www.yining1023.com/?p=386)
 * Ruudy
