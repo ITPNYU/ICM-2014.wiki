@@ -21,7 +21,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * If you are presenting outside of room 50, please indicate below.
 * Will [Explorer] (http://www.willjfield.com/?p=382)
 * Dalit [Recipe Search by Item] (http://www.onmydiskette.com/recipe-search-by-item/), my code is [here] (https://gist.github.com/dashalom/8c6d6f49fef279b79764)
-* Kat
+* Kat [News in the 21st century] (http://katsully.com/icm-final-likes-retweets-and-karma-news-in-the-21st-century/)
 * Maria [Marijuana Data Viz] (http://www.mariafangitp.com/?p=366)
 * Pat
 * Jingwen-[Please interact with the Big Data Cloud](http://goo.gl/forms/lScqsyzdvC)
