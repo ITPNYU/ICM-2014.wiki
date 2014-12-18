@@ -21,7 +21,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * If you are presenting outside of room 50, please indicate below.
 * Nick -- [Resignation] (http://www.ndhubbard.com/itp/resignation-icm-final/)
 * Upasana --
-* Melissa --
+* Melissa --[Catch Your Shadow] (http://www.jinumeli.com/VL/452)
 * Binyao -- [Kirlian Ray] (http://www.binyosun.com/category/icm)
 * Rebecca -- [Visually Similar Images (Presentation Download Link)] (https://www.dropbox.com/s/g78u7b3wmfltfoc/visuallysimilar_ICMfinal_fall2014.pdf?dl=0)
 * Soni -- 
