@@ -33,7 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ross - Fiction Generator: [Blog Posts](http://www.thehypertext.com/tag/fiction-generator/) + [Web App](http://www.fictiongenerator.com)
 * Marce - [Posture Corrector](http://www.marcesp.com/icmphysical-computing-final-project/)
 * Minju - [Swans] (http://mjviviana.com/icm/377)
-* Louis
+* Louis - [Connected 4] (http://www.louisminsky.com/?q=blog/computational-media/final-project-connected-four)
 * Matt G - [Shutterscrape] (http://www.mattgoral-itp.com/?p=57)
 * Manxue-[Final Documentary](http://www.manxuew.com/?p=434)
 * Paul - [digital graffiti wall] (http://bit.ly/1z1Uxuy)
