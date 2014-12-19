@@ -33,7 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * AJ --
 * Xi --[SNOOPING EYES] (http://www.ellenxiliu.com/?p=334)
 * Martin -- [Cultural Events in New York City](http://www.martsromero.com/icm-x-nm-remix-data-viz-of-cultural-events-in-new-york-city/)
-* Marc -- 
+* Marc -- [Magic is Real](http://abbey.land)
 * Brady -- 
 
 ## Final Project User Testing
