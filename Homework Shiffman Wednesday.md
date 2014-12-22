@@ -30,7 +30,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * BREAK
 * Tommy -- [Glitch Toolbox] (http://www.tommypayne.org/?p=492)
 * Song -- [ITP Project Improv: NYT Most Shared Ed] (http://www.songhitp.com/?p=368)
-* AJ --
+* AJ -- [Image Algorithms] (https://github.com/aj701/NegDev-Algorithms-)
 * Xi --[SNOOPING EYES] (http://www.ellenxiliu.com/?p=334)
 * Martin -- [Cultural Events in New York City](http://www.martsromero.com/icm-x-nm-remix-data-viz-of-cultural-events-in-new-york-city/)
 * Marc -- [Magic is Real](http://abbey.land)
