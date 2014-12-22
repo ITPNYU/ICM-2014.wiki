@@ -38,7 +38,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Manxue-[Final Documentary](http://www.manxuew.com/?p=434)
 * Paul - [digital graffiti wall] (http://bit.ly/1z1Uxuy)
 * Yining - [Already Home] (http://www.yining1023.com/?p=386)
-* Ruudy
+* Ruudy - [Space Scale] (http://www.liuruudy.com/final-space-scale-last-blog/)
 
 ## Final Project User Testing
 The testing will follow a "speed-dating" format.   The class will be divided into two groups and we'll do two rounds.  For each round half the students will set up on a laptop in the class room and the other half will "view" or "interact with" or "listen to" your project for ~7 minutes.   We'll rotate so that all "testers" will try each project and provide feedback.
