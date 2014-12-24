@@ -25,7 +25,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Maria [Marijuana Data Viz] (http://www.mariafangitp.com/?p=366)
 * Pat
 * Jingwen-[Please interact with the Big Data Cloud](http://goo.gl/forms/lScqsyzdvC)
-* Sam
+* Sam - [Final Blog] (itp-sadtler.com) and [Haptec](www.haptec.io)
 * Seth
 * Abhishek - [Grand Slam Tennis Visualizer](http://shek.it/post/105124025332/grand-slam-tennis-visualizer)
 * Matt R
