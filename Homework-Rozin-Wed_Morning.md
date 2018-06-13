@@ -81,7 +81,7 @@ Please link your name below to your final project proposal.  It's up to you to f
 * Plan to present your idea in ~5 minutes leaving about 5 minutes for discussion.
 * [Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2014/wiki/Final-project-samples).
 
-###proposals:
+### proposals:
 * O'Connell, Ainsley -- [The Wild Iris] (http://www.ainsleyoc.com/comp-media/icm-final-project-proposal/)
 * Pickard, Craig -- [Viral] (http://www.craigwentdigital.com/2014/11/icm-final-project-proposal/)
 * Bojko, Daria -- [Mapping locations] (http://dariarosedesigns.com/icm-final-heat-maps/)
